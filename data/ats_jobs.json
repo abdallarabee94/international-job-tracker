@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-09T18:50:10.458467+00:00",
+  "fetched_at": "2026-12-09T18:51:18.270588+00:00",
   "companies_scanned": 162,
   "ats_boards_discovered": 45,
   "jobs_found": 0,
@@ -388,12 +388,6 @@
     }
   ],
   "api_errors": [
-    {
-      "company": "IKEA",
-      "provider": "SmartRecruiters",
-      "board": "IkanoRetail",
-      "error": "'str' object has no attribute 'get'"
-    },
     {
       "company": "Airbus",
       "provider": "Workday",
