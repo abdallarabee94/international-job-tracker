@@ -149,3 +149,41 @@ body.rtl .header-actions #date{margin-right:0;margin-left:8px}
  body.rtl .header-actions{margin-right:auto;margin-left:0}
  body.rtl .preference-row{align-items:flex-start}
 }
+
+/* CV Manager workspace */
+.cv-intro{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:15px;background:linear-gradient(120deg,var(--surface),color-mix(in srgb,var(--accent) 9%,var(--surface)))}
+.cv-intro h2,.cv-upload h2,.cv-editor h2,.cv-versions h2{font:800 17px Manrope;margin:7px 0}
+.cv-intro p,.cv-upload>p,.cv-versions>p{color:var(--muted);font-size:11px;line-height:1.65;max-width:650px}
+.cv-safe{border:1px solid color-mix(in srgb,var(--accent) 30%,var(--line));background:color-mix(in srgb,var(--accent) 8%,var(--surface));border-radius:12px;padding:14px 17px;color:var(--ink);font-size:11px;line-height:2;min-width:230px}
+.cv-grid{display:grid;grid-template-columns:minmax(260px,.85fr) minmax(380px,1.35fr);gap:15px;align-items:start}
+.cv-upload,.cv-editor,.cv-versions{padding:21px}
+.cv-drop{margin:16px 0 18px;min-height:145px;border:1.5px dashed color-mix(in srgb,var(--accent) 55%,var(--line));border-radius:13px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:color-mix(in srgb,var(--accent) 5%,var(--surface));cursor:pointer;text-align:center}
+.cv-drop:hover{background:color-mix(in srgb,var(--accent) 10%,var(--surface));border-color:var(--accent)}
+.cv-drop span{display:grid;place-items:center;width:35px;height:35px;border-radius:11px;background:var(--accent);color:white;font-size:23px}
+.cv-drop b{font-size:12px;color:var(--ink)}
+.cv-drop small{font-size:10px;color:var(--muted)}
+.cv-drop input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.cv-file,.cv-version{display:flex;align-items:center;gap:11px;padding:12px 0;border-bottom:1px solid var(--line)}
+.cv-file:last-child,.cv-version:last-child{border-bottom:0}
+.cv-file-icon{width:37px;height:40px;flex:none;display:grid;place-items:center;border-radius:8px;background:color-mix(in srgb,var(--accent) 14%,var(--surface));color:var(--accent2);font-size:10px;font-weight:800}
+.cv-file-info,.cv-version>div:first-child{display:flex;flex:1;min-width:0;flex-direction:column;gap:4px}
+.cv-file-info b,.cv-version b{font-size:11px;overflow-wrap:anywhere}
+.cv-file-info small,.cv-version small{font-size:9px;color:var(--muted);line-height:1.5}
+.cv-remove{border:1px solid var(--line);background:var(--surface2);color:var(--muted);width:29px;height:29px;border-radius:8px;cursor:pointer}
+.cv-remove:hover{color:#ef6464;border-color:#ef6464}
+.cv-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.cv-fields label{display:flex;flex-direction:column;gap:7px;color:var(--muted);font-size:10px;font-weight:700;min-width:0}
+.cv-fields .wide{grid-column:1/-1}
+.cv-fields input,.cv-fields select,.cv-fields textarea{width:100%;min-width:0;border:1px solid var(--line);border-radius:9px;background:var(--surface2);color:var(--ink);padding:11px 12px;font:11px "DM Sans",sans-serif;outline:none}
+.cv-fields input,.cv-fields select{min-height:42px}
+.cv-fields textarea{resize:vertical;min-height:250px;line-height:1.65}
+.cv-fields input:focus,.cv-fields select:focus,.cv-fields textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 15%,transparent)}
+.cv-actions,.cv-version-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cv-versions{margin-top:15px}
+.cv-version-list{margin-top:12px}
+.cv-version-actions .ghost{min-height:32px;padding:7px 10px;font-size:10px}
+body.rtl .cv-intro,body.rtl .cv-file,body.rtl .cv-version{direction:rtl}
+body.rtl .cv-fields label{text-align:right}
+body.rtl .cv-version-actions{direction:rtl}
+@media(max-width:900px){.cv-grid{grid-template-columns:1fr}.cv-intro{align-items:flex-start;flex-direction:column}.cv-safe{min-width:0;width:100%}}
+@media(max-width:600px){.cv-fields{grid-template-columns:1fr}.cv-fields .wide{grid-column:auto}.cv-upload,.cv-editor,.cv-versions{padding:15px}.cv-version{align-items:flex-start;flex-direction:column}.cv-version-actions{width:100%}}
