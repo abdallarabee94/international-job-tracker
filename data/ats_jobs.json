@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-09T19:01:06.925338+00:00",
+  "fetched_at": "2026-12-09T19:47:50.159609+00:00",
   "companies_scanned": 162,
   "ats_boards_discovered": 51,
   "jobs_found": 0,
@@ -468,265 +468,259 @@
       "company": "Airbus",
       "provider": "Workday",
       "board": "ag|wd3|Airbus",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "BBVA",
       "provider": "Workday",
       "board": "bbva|wd3|es",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "BP",
       "provider": "Workday",
       "board": "bpinternational|wd3|bpCareers",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Canadian Tire",
       "provider": "Workday",
       "board": "canadiantirecorporation|wd3|Enterprise_External_Careers_Site",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Chanel",
       "provider": "Workday",
       "board": "cc|wd3|ChanelCareers",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|EU_Theory",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|corporate_us_HelmutLang",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|graduates_au_Uniqlo",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|graduates_eu_Uniqlo",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|graduates_hk_Theory",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarter_roles_au_Uniqlo",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarter_roles_india_Uniqlo",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarter_roles_vn_Uniqlo",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_eu_Uniqlo",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_hk_GU",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_hk_Theory",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_hkm_Uniqlo",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_id_Uniqlo",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_my_Uniqlo",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_ph_Uniqlo",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_sg_Uniqlo",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_th_Uniqlo",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_us_FastRetailing",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_us_GU",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_useu_JBrand",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|retail_us_GU",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|retail_us_Theory",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|store_staff_au_Uniqlo",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|store_staff_eu_Uniqlo",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|store_staff_hk_Theory",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Fiskars",
       "provider": "Workday",
       "board": "fiskars|wd3|FiskarsGroup",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "KONE",
       "provider": "Workday",
       "board": "kone|wd3|Careers",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "LEGO",
       "provider": "Workday",
       "board": "lego|wd103|LEGO_External",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Lindt",
       "provider": "Workday",
       "board": "lindtspruengli|wd103|LindtSpruengliGroupCareers",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Metsa",
       "provider": "Workday",
       "board": "metsagroup|wd103|MetsaGroup_Careers",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "MUFG",
       "provider": "Workday",
       "board": "mufgub|wd3|MUFG-Careers",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Nike",
       "provider": "Workday",
       "board": "nike|wd1|nke",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Nike",
       "provider": "Workday",
       "board": "nike|wd1|nke2",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Novartis",
       "provider": "Workday",
       "board": "novartis|wd3|Novartis_Careers",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Santander",
       "provider": "Workday",
       "board": "santander|wd3|SantanderCareers",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Samsung",
       "provider": "Workday",
       "board": "sec|wd3|Samsung_Careers",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "TD Bank",
       "provider": "Workday",
       "board": "td|wd3|TD_Bank_Careers",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Toyota",
       "provider": "Workday",
       "board": "toyota|wd503|TMNA",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Unilever",
       "provider": "Workday",
       "board": "unilever|wd3|Unilever_Experienced_Professionals",
-      "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ]
 }
