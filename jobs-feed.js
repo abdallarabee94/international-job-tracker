@@ -20,7 +20,7 @@
  }
  async function load(){
   $("#feedMeta").textContent="Loading cached listings…";
-  try{const r=await fetch("data/jobs.json?ts="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("Feed is not available yet");const data=await r.json();records=Array.isArray(data.jobs)?data.jobs:[];$("#feedMeta").textContent=(data.job_count??records.length)+" listings · Last refresh: "+(data.fetched_at?new Date(data.fetched_at).toLocaleString():"not yet refreshed")+" · "+(data.errors?.length||0)+" source errors";render();}
+  try{const r=await fetch("https://raw.githubusercontent.com/abdallarabee94/international-job-tracker/main/data/jobs.json?ts="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("Feed is not available yet");const data=await r.json();records=Array.isArray(data.jobs)?data.jobs:[];$("#feedMeta").textContent=(data.job_count??records.length)+" listings · Last refresh: "+(data.fetched_at?new Date(data.fetched_at).toLocaleString():"not yet refreshed")+" · "+(data.errors?.length||0)+" source errors";render();}
   catch(e){$("#feedMeta").textContent=e.message;$("#feedList").innerHTML='<div class="feed-empty">The feed has not been generated. Run “Refresh public job feeds” in GitHub Actions.</div>';}
  }
  $("#feedRefresh").addEventListener("click",load);$("#feedSearch").addEventListener("input",render);$("#feedFit").addEventListener("change",render);
