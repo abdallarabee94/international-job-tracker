@@ -51,6 +51,9 @@ def board_refs(html, final_url):
         refs.add(("Workable", match.group(1), "global"))
     for match in re.finditer(r"https?://([a-z0-9_-]+)\.wd(\d+)\.myworkdayjobs\.com/([a-z]{2}-[A-Z]{2}/)?([a-zA-Z0-9_-]+)", text, re.I):
         refs.add(("Workday", "|".join((match.group(1), "wd"+match.group(2), match.group(4))), "global"))
+    # SuccessFactors career portals are recorded for manual review; tenant-specific APIs vary.
+    for match in re.finditer(r"https?://((?:career|jobs)\d*\.successfactors\.[a-z.]+)(/[^"'\s<>]*)?", text, re.I):
+        refs.add(("SAP SuccessFactors", match.group(1) + (match.group(2) or ""), "global"))
     for match in re.finditer(r"greenhouse\.io/embed/job_board\?[^\"'\s>]*for=([a-z0-9_-]+)", text, re.I):
         refs.add(("Greenhouse", match.group(1), "global"))
     return refs
@@ -298,6 +301,8 @@ def main():
             elif provider == "Workable": jobs.extend(fetch_workable(slug, company))
             elif provider == "Workday":
                 api_errors.append({"company": company, "provider": provider, "board": slug, "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."})
+            elif provider == "SAP SuccessFactors":
+                api_errors.append({"company": company, "provider": provider, "board": slug, "error": "Detected SAP SuccessFactors career portal; tenant-specific public APIs are not assumed. Kept for manual review; no authentication or access controls are bypassed."})
         except Exception as exc:
             api_errors.append({"company": company, "provider": provider, "board": slug, "error": clean(exc)[:200]})
         time.sleep(0.15)
