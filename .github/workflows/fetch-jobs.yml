@@ -1,5 +1,10 @@
 name: Refresh public job feeds
 on:
+  push:
+    paths:
+      - 'scripts/fetch_jobs.py'
+      - 'data/curated_jobs.json'
+      - '.github/workflows/fetch-jobs.yml'
   schedule:
     - cron: "17 5 * * *"
   workflow_dispatch:
