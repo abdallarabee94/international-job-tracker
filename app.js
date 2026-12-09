@@ -163,8 +163,8 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
   }catch(error){toast('Could not save CV: '+(error.message||'storage error'));}
  });
  const resetButton=byId('cvReset');if(resetButton)resetButton.addEventListener('click',()=>{editingVersionId=null;byId('cvJob').value='';byId('cvBase').value='';byId('cvVersionName').value='';byId('cvDraft').value='';saveButton.textContent='Save tailored version';toast('Ready for a new tailored CV');});
- const importButton=byId('cvImportBackup');if(importButton&&backupInput)importButton.addEventListener('click',()=>backupInput.click());
  const backupButton=byId('cvBackup'),backupInput=byId('cvBackupFile');
+ const importButton=byId('cvImportBackup');if(importButton&&backupInput)importButton.addEventListener('click',()=>backupInput.click());
  if(backupButton)backupButton.addEventListener('click',()=>{
   const backup={format:'CareerOS-CV-Backup',version:1,exportedAt:new Date().toISOString(),items:items.map(x=>({id:x.id,kind:x.kind,name:x.name,fileName:x.fileName||'',size:x.size||0,type:x.type||'',text:x.text||'',extractError:x.extractError||'',jobId:x.jobId||'',baseId:x.baseId||'',created:x.created||Date.now(),updated:x.updated||null}))};
   download(new Blob([JSON.stringify(backup,null,2)],{type:'application/json'}),'careeros-cv-backup.json');toast('CV text backup exported');
