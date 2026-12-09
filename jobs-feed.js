@@ -1,9 +1,16 @@
-/* Public feed viewer: import listings locally only after user action. */
+/* Daily public job feed + dashboard market pulse. */
 (() => {
  const host=document.querySelector("#jobs .page-heading"); if(!host)return;
  const panel=document.createElement("section"); panel.className="feed-panel";
- panel.innerHTML='<div class="feed-head"><div><div class="section-kicker">LIVE DISCOVERY FEED</div><h2>Fresh remote opportunities</h2><p>Daily public listings from Remotive, Remote OK, and Jobicy. Refresh loads the latest published cache; run a new source scan from GitHub Actions.</p></div><div class="feed-toolbar"><button class="ghost" id="feedRefresh" type="button">↻ Refresh listings</button><a class="feed-run" href="https://github.com/abdallarabee94/international-job-tracker/actions/workflows/fetch-jobs.yml" target="_blank" rel="noopener">Run new source scan ↗</a></div></div><div class="feed-meta" id="feedMeta">Loading cached listings…</div><div class="feed-filters"><input id="feedSearch" type="search" placeholder="Search title, company, skill…"><select id="feedFit"><option value="all">All feed listings</option><option value="qualified">Meets all saved criteria</option><option value="verify">Needs verification</option></select></div><div class="feed-list" id="feedList"><div class="feed-empty">Loading job feed…</div></div><p class="feed-foot">Imported listings are saved only in this browser. Confirm details on the original listing before applying. Sources: <a href="https://remotive.com/remote-jobs" target="_blank" rel="noopener">Remotive</a> · <a href="https://remoteok.com" target="_blank" rel="noopener">Remote OK</a> · <a href="https://jobicy.com/remote-jobs" target="_blank" rel="noopener">Jobicy</a>.</p>';
+ panel.innerHTML='<div class="feed-head"><div><div class="section-kicker">DAILY JOB FEED</div><h2>Fresh remote opportunities</h2><p>Daily cached listings from Remotive, Remote OK, and Jobicy. Import roles into your tracker only after reviewing the original employer listing.</p></div><div class="feed-toolbar"><button class="ghost" id="feedRefresh" type="button">↻ Refresh listings</button><a class="feed-run" href="https://github.com/abdallarabee94/international-job-tracker/actions/workflows/fetch-jobs.yml" target="_blank" rel="noopener">Run new source scan ↗</a></div></div><div class="feed-meta" id="feedMeta">Loading cached listings…</div><div class="feed-filters"><input id="feedSearch" type="search" placeholder="Search title, company, skill…"><select id="feedFit"><option value="all">All feed listings</option><option value="qualified">Meets all saved criteria</option><option value="verify">Needs verification</option></select></div><div class="feed-list" id="feedList"><div class="feed-empty">Loading job feed…</div></div><p class="feed-foot">Imported listings are saved only in this browser. Confirm details on the original listing before applying. Sources: <a href="https://remotive.com/remote-jobs" target="_blank" rel="noopener">Remotive</a> · <a href="https://remoteok.com" target="_blank" rel="noopener">Remote OK</a> · <a href="https://jobicy.com/remote-jobs" target="_blank" rel="noopener">Jobicy</a>.</p>';
  host.insertAdjacentElement("afterend",panel);
+ const overview=document.querySelector("#overview .target-strip");
+ if(overview){
+  const pulse=document.createElement("section");pulse.className="market-pulse";
+  pulse.innerHTML='<div class="market-pulse-head"><div><div class="section-kicker">SEARCH INTELLIGENCE</div><h2>Search activity</h2><p>Live status from the latest published job feed and employer scan.</p></div><button class="text-btn" type="button" id="pulseOpenJobs">Explore opportunities ↗</button></div><div class="market-pulse-grid"><article><span>Public listings</span><b id="pulseJobs">—</b><small>Latest cached feed</small></article><article><span>Companies scanned</span><b id="pulseCompanies">—</b><small>Employer directory scan</small></article><article><span>ATS boards found</span><b id="pulseBoards">—</b><small>Career systems discovered</small></article><article><span>ATS jobs imported</span><b id="pulseAtsJobs">—</b><small>Direct ATS job records</small></article></div><div class="market-pulse-foot" id="pulseFreshness">Loading source status…</div>';
+  overview.insertAdjacentElement("afterend",pulse);
+  document.getElementById("pulseOpenJobs").addEventListener("click",()=>document.querySelector('[data-page="jobs"]')?.click());
+ }
  let records=[]; const $=s=>panel.querySelector(s);
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  const qualifies=j=>j.work==="Fully remote"&&["Egypt accepted","Worldwide"].includes(j.eligibility)&&Number(j.salary_monthly_usd)>=600;
@@ -29,6 +36,9 @@
    if(!Array.isArray(data.jobs))throw new Error("The published feed has an unexpected format");
    records=data.jobs;
    $("#feedMeta").textContent=(data.job_count??records.length)+" listings · Last source scan: "+(data.fetched_at?new Date(data.fetched_at).toLocaleString():"not yet refreshed")+" · "+(data.errors?.length||0)+" source errors · Refreshed just now";
+   const pulseSet=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=value;};
+   pulseSet("pulseJobs",String(data.job_count??records.length));
+   pulseSet("pulseFreshness","Feed updated: "+(data.fetched_at?new Date(data.fetched_at).toLocaleString():"timestamp unavailable")+" · "+(data.errors?.length||0)+" upstream feed errors");
    render();
   }catch(e){
    $("#feedMeta").textContent="Refresh failed: "+e.message;
@@ -56,6 +66,9 @@
    set("atsBoards",String(ats.ats_boards_discovered??boards.length));
    set("atsJobs",String(ats.jobs_found??(ats.jobs||[]).length));
    set("atsErrors",String(scanIssues+blocked));
+   set("pulseCompanies",String(ats.companies_scanned??"—"));
+   set("pulseBoards",String(ats.ats_boards_discovered??boards.length));
+   set("pulseAtsJobs",String(ats.jobs_found??(ats.jobs||[]).length));
    set("atsUpdated","Last ATS scan: "+(ats.fetched_at?new Date(ats.fetched_at).toLocaleString():"not available")+" · Daily feed: "+(jobs.job_count??(jobs.jobs||[]).length)+" listings · "+((jobs.errors||[]).length)+" feed errors");
    set("atsProviders",Object.keys(providers).length?"Providers: "+Object.entries(providers).map(([name,count])=>name+" "+count).join(" · "):"No ATS providers detected yet.");
   }).catch(error=>{set("atsUpdated",error.message);set("atsProviders","The daily job feed remains available separately when its file loads.");});
