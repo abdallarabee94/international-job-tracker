@@ -347,3 +347,9 @@ button,input,select,textarea{max-width:100%;font:inherit}
 .cv-file-actions .ghost{min-height:30px;padding:6px 8px;font-size:10px}
 .cv-file-actions .cv-remove{flex:none}
 @media(max-width:600px){.cv-library-toolbar{align-items:flex-start;flex-direction:column}.cv-library-toolbar>div{width:100%}.cv-library-toolbar button{flex:1}.cv-file{flex-wrap:wrap}.cv-file-actions{width:100%;padding-left:45px}.cv-file-actions>*{flex:1}}
+
+.cv-version-main{display:flex;flex-direction:column;gap:5px;min-width:0}
+.cv-usage-count{display:inline-flex;align-self:flex-start;border:1px solid var(--line);background:var(--surface-2,var(--panel));border-radius:999px;padding:4px 9px;font-size:10px;font-weight:700;color:var(--accent)}
+.cv-version-actions{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.cv-version-actions button{white-space:nowrap}
+@media(max-width:600px){.cv-version{align-items:flex-start;flex-direction:column;gap:12px}.cv-version-actions{width:100%}.cv-version-actions button{flex:1}.cv-file-actions{display:flex;flex-wrap:wrap}.cv-file-actions button{flex:1}}
