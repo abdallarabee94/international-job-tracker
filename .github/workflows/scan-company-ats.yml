@@ -6,7 +6,7 @@ on:
       - 'data/companies.json'
       - '.github/workflows/scan-company-ats.yml'
   schedule:
-    - cron: "23 6 * * 1"
+    - cron: "23 6 * * *"
   workflow_dispatch:
 permissions:
   contents: write
