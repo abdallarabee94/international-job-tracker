@@ -8,7 +8,7 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
  const words={"CV Manager":"إدارة السير الذاتية","CAREER DOCUMENT LIBRARY":"مكتبة المستندات المهنية","Keep multiple CVs and tailor a truthful version for every opportunity.":"احتفظ بعدة سير ذاتية وجهّز نسخة مناسبة وصادقة لكل فرصة.","MULTI-CV WORKSPACE":"مساحة متعددة السير الذاتية","Your experience, presented for each role.":"اعرض خبراتك بالطريقة الأنسب لكل وظيفة.","Upload multiple CVs":"ارفع عدة سير ذاتية","Add PDF, DOCX, or TXT files. Files are stored in this browser on this device.":"أضف ملفات PDF أو DOCX أو TXT. تُحفظ الملفات في هذا المتصفح وعلى هذا الجهاز.","Choose CV files":"اختيار ملفات السيرة الذاتية","PDF · DOCX · TXT · Multiple files supported":"يدعم PDF وDOCX وTXT ورفع عدة ملفات","No CVs uploaded yet.":"لم ترفع أي سيرة ذاتية بعد.","JOB-SPECIFIC VERSION":"نسخة مخصصة لوظيفة","Tailor a CV for a job":"خصص سيرة ذاتية لوظيفة","Target opportunity":"الوظيفة المستهدفة","Choose a saved job…":"اختر وظيفة محفوظة…","Starting CV":"السيرة الذاتية الأساسية","Choose a CV…":"اختر سيرة ذاتية…","Version name":"اسم النسخة","CV content / editable draft":"محتوى السيرة الذاتية / مسودة قابلة للتعديل","Load selected CV text":"تحميل نص السيرة المختارة","Save tailored version":"حفظ النسخة المخصصة","TAILORED VERSIONS":"النسخ المخصصة","Versions linked to opportunities":"نسخ مرتبطة بالوظائف","No tailored CV versions yet.":"لا توجد نسخ مخصصة بعد.",
  "WORKSPACE":"مساحة العمل","Overview":"نظرة عامة","Job discovery":"اكتشاف الوظائف","Applications":"طلبات التوظيف","Companies":"الشركات","Job sources":"مصادر الوظائف","Search preferences":"تفضيلات البحث","Workspace":"مساحة العمل","YOUR SEARCH TARGET":"هدف البحث","Remote · $600+ / month":"عن بُعد · 600$+ شهريًا","Egypt eligible":"مصر مؤهلة","Career workspace":"مساحة المسار المهني","Egypt · Worldwide search":"مصر · بحث عالمي","YOUR CAREER COMMAND CENTER":"مركز إدارة مسارك المهني","Make your next move":"ابدأ خطوتك المهنية التالية","Find the right opportunity, stay organized, and move forward with confidence.":"اعثر على الفرصة المناسبة، ونظّم طلباتك، وتقدم بثقة.","Your target profile":"ملفك المستهدف","Fully remote":"عن بُعد بالكامل","Published salary ≥ $600/month":"راتب معلن لا يقل عن 600$ شهريًا","Global search":"بحث عالمي","ACTIVE":"نشط","Total opportunities":"إجمالي الفرص","Qualified roles":"الوظائف المطابقة","Applications sent":"طلبات التقديم المرسلة","Interviews":"المقابلات","Saved in your tracker":"محفوظة في متابعتك","Meet all target conditions":"تستوفي جميع الشروط","Applied and beyond":"تم التقديم وما بعده","Interview or offer stage":"مرحلة مقابلة أو عرض","LATEST ACTIVITY":"أحدث النشاطات","Recent opportunities":"أحدث الفرص","Your latest saved roles at a glance.":"آخر الوظائف التي حفظتها.","View all opportunities ↗":"عرض كل الفرص ↗","Your pipeline starts here":"تبدأ رحلتك من هنا","Add a genuine job listing to begin tracking your search.":"أضف إعلان وظيفة حقيقيًا لبدء متابعة بحثك.","＋ Add first opportunity":"＋ أضف أول وظيفة","APPLICATION TRACKING":"متابعة التقديمات","Pipeline overview":"نظرة عامة على مراحل التقديم","Keep every next step visible.":"تابع كل خطوة قادمة.","Quality over quantity":"الجودة أهم من الكمية","OPPORTUNITY DATABASE":"قاعدة بيانات الفرص","Job discovery.":"اكتشاف الوظائف.","Collect, qualify, and prioritize opportunities that fit your target profile.":"اجمع الفرص المناسبة، وتحقق منها، ورتب أولوياتك.","＋ Add opportunity":"＋ أضف فرصة","Search job title, company, location...":"ابحث بالمسمى الوظيفي أو الشركة أو الموقع...","All statuses":"كل الحالات","All eligibility":"كل مستويات الأهلية","Qualified only":"المؤهلة فقط","Needs verification / not qualified":"تحتاج تحقق / غير مؤهلة","POSITION":"المسمى الوظيفي","LOCATION":"الموقع","MONTHLY PAY":"الراتب الشهري","FIT CHECK":"مدى المطابقة","STAGE":"المرحلة","ACTIONS":"الإجراءات","Qualification is based on verified listing details.":"يعتمد التقييم على تفاصيل إعلان تم التحقق منها.","YOUR APPLICATION JOURNEY":"رحلة التقديم","A clear view of every opportunity you have pursued.":"عرض واضح لكل فرصة تقدمت إليها.","EMPLOYER DIRECTORY":"دليل الشركات","Employers represented in your saved opportunities.":"الشركات الموجودة في فرصك المحفوظة.","DISCOVERY NETWORK":"شبكة البحث","Start with employer-direct listings and remote-first job boards.":"ابدأ بإعلانات الشركات المباشرة ومنصات الوظائف عن بُعد.","Source directory — connected public job feeds":"دليل المصادر — ليس محرك جلب تلقائيًا حتى الآن","WORKSPACE CONFIGURATION":"إعدادات مساحة العمل","Your saved criteria for finding the right next role.":"معاييرك المحفوظة للعثور على الوظيفة المناسبة.","APPEARANCE & LANGUAGE":"المظهر واللغة","Personalize your workspace":"خصص مساحة العمل","Interface language":"لغة الواجهة","Accent color":"اللون الأساسي","Choose a language and accent color. Your preferences are saved on this device.":"اختر اللغة واللون الأساسي. سيتم حفظ تفضيلاتك على هذا الجهاز.","TARGET OPPORTUNITY PROFILE":"ملف الوظيفة المستهدفة","Candidate preferences":"تفضيلات المرشح","Candidate location":"موقع المرشح","Egypt":"مصر","Work arrangement":"نظام العمل","Fully remote only":"عن بُعد بالكامل فقط","Location eligibility":"الدول المؤهلة","Egypt explicitly accepted or worldwide including Egypt":"قبول مصر صراحة أو عمل عالمي يشمل مصر","Minimum compensation":"الحد الأدنى للراتب","Verified / published · USD 600 per month":"موثق / معلن · 600 دولار شهريًا","Target roles":"المسميات المستهدفة","Verification policy":"سياسة التحقق","OPPORTUNITY DETAILS":"تفاصيل الفرصة","Add an opportunity":"إضافة فرصة","Job title *":"المسمى الوظيفي *","Company *":"الشركة *","Location":"الموقع","Monthly salary (USD)":"الراتب الشهري (دولار)","Status":"الحالة","Original listing URL":"رابط الإعلان الأصلي","Egypt eligibility":"أهلية مصر","Notes":"ملاحظات","Cancel":"إلغاء","Save opportunity":"حفظ الفرصة","Export":"تصدير","Delete":"حذف","Saved":"محفوظة","Ready to apply":"جاهزة للتقديم","Applied":"تم التقديم","Interview":"مقابلة","Offer":"عرض عمل","Rejected":"مرفوضة","Not a fit":"غير مناسبة","Egypt accepted":"مصر مقبولة","Worldwide":"عالمي","Not eligible":"غير مؤهل","Hybrid":"هجين","On-site":"من مقر العمل","Unverified":"غير متحقق منه","Qualified":"مؤهلة","Verify":"تحقق","Not qualified":"غير مؤهلة","Salary unlisted":"الراتب غير معلن","No matching opportunities yet.":"لا توجد فرص مطابقة حاليًا.","Company profiles appear here after you add opportunities.":"ستظهر الشركات هنا بعد إضافة فرص."
  };
- Object.assign(words,{
+ Object.assign(words,{"Files stay in this browser on this device.":"تظل الملفات محفوظة في هذا المتصفح وعلى هذا الجهاز.","20 MB each":"20 ميجابايت لكل ملف","Export text backup":"تصدير نسخة احتياطية نصية","Import backup":"استيراد نسخة احتياطية","Your CV library is stored locally in this browser.":"مكتبة السير الذاتية محفوظة محليًا في هذا المتصفح.","Loading CV library…":"جارٍ تحميل مكتبة السير الذاتية…","Original":"الأصل","Use":"استخدم","Save tailored version":"حفظ النسخة المخصصة","Update tailored version":"تحديث النسخة المخصصة","New version":"نسخة جديدة","Loading saved CVs…":"جارٍ تحميل السير الذاتية المحفوظة…",
   "↻ Refresh":"↻ تحديث","↻ Refresh listings":"↻ تحديث الوظائف","↻ Refreshing…":"↻ جاري التحديث…",
   "Run new source scan ↗":"تشغيل بحث جديد ↗","Fresh remote opportunities":"وظائف عن بُعد جديدة",
   "Refresh loads the latest published cache; run a new source scan from GitHub Actions.":"زر التحديث يجلب أحدث بيانات منشورة؛ ويمكن تشغيل بحث جديد من GitHub Actions.",
@@ -75,33 +75,35 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
 })();
 
 
-/* Multi-CV library with browser-side PDF/DOCX/TXT text extraction */
+/* Multi-CV library: persistent originals, safe editing, exportable text backup */
 (function(){
  const DB_NAME='careeros.cv-library.v1';
  const byId=id=>document.getElementById(id);
- let db=null,items=[];
+ let db=null,items=[],editingVersionId=null;
  const MAX_FILE_SIZE=20*1024*1024;
- function openDB(){return new Promise((resolve,reject)=>{const req=indexedDB.open(DB_NAME,1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('items'))req.result.createObjectStore('items',{keyPath:'id'});};req.onsuccess=()=>{db=req.result;resolve();};req.onerror=()=>reject(req.error);});}
- function allItems(){return new Promise((resolve,reject)=>{const req=db.transaction('items','readonly').objectStore('items').getAll();req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);});}
- function saveItem(item){return new Promise((resolve,reject)=>{const req=db.transaction('items','readwrite').objectStore('items').put(item);req.onsuccess=()=>resolve();req.onerror=()=>reject(req.error);});}
- function deleteItem(id){return new Promise((resolve,reject)=>{const req=db.transaction('items','readwrite').objectStore('items').delete(id);req.onsuccess=()=>resolve();req.onerror=()=>reject(req.error);});}
- function makeId(){return crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random();}
- function safe(value){return String(value==null?'':value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+ const makeId=()=>crypto.randomUUID?crypto.randomUUID():String(Date.now())+'-'+Math.random().toString(36).slice(2);
+ const safe=value=>String(value==null?'':value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const download=(blob,name)=>{const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1200);};
+ function openDB(){return new Promise((resolve,reject)=>{const req=indexedDB.open(DB_NAME,1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('items'))req.result.createObjectStore('items',{keyPath:'id'});};req.onsuccess=()=>{db=req.result;resolve();};req.onerror=()=>reject(req.error||new Error('Could not open local CV storage'));req.onblocked=()=>reject(new Error('Close other CareerOS tabs and reload.'));});}
+ function request(store,method,value){return new Promise((resolve,reject)=>{const tx=db.transaction('items',method==='getAll'||method==='get'?'readonly':'readwrite'),os=tx.objectStore('items'),req=value===undefined?os[method]():os[method](value);req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error||new Error('CV storage request failed'));tx.onerror=()=>reject(tx.error||new Error('CV storage transaction failed'));});}
+ const allItems=()=>request('items','getAll');
+ const saveItem=item=>request('items','put',item);
+ const deleteItem=id=>request('items','delete',id);
  async function extractText(file){
   const name=file.name.toLowerCase(),buffer=await file.arrayBuffer();
-  if(name.endsWith('.txt'))return new TextDecoder('utf-8').decode(buffer);
+  if(name.endsWith('.txt'))return new TextDecoder('utf-8').decode(buffer).replace(/^\uFEFF/,'').trim();
   if(name.endsWith('.pdf')){
-   if(!window.pdfjsLib)throw new Error('PDF reader library did not load. Check your internet connection and reload.');
+   if(!window.pdfjsLib)throw new Error('PDF reader did not load. Check your connection and reload.');
    window.pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
    const pdf=await window.pdfjsLib.getDocument({data:new Uint8Array(buffer)}).promise,parts=[];
    for(let pageNo=1;pageNo<=pdf.numPages;pageNo++){const page=await pdf.getPage(pageNo),content=await page.getTextContent();parts.push(content.items.map(x=>x.str).join(' '));}
    return parts.join('\n\n').trim();
   }
   if(name.endsWith('.docx')){
-   if(!window.mammoth)throw new Error('DOCX reader library did not load. Check your internet connection and reload.');
+   if(!window.mammoth)throw new Error('DOCX reader did not load. Check your connection and reload.');
    const result=await window.mammoth.extractRawText({arrayBuffer:buffer});return (result.value||'').trim();
   }
-  throw new Error('Unsupported format. Upload PDF, DOCX, or TXT.');
+  throw new Error('Unsupported file type. Use PDF, DOCX, or TXT.');
  }
  function fillSelects(){
   const jobSelect=byId('cvJob'),baseSelect=byId('cvBase');if(!jobSelect||!baseSelect)return;
@@ -112,59 +114,93 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
  }
  function render(){
   const library=byId('cvLibrary'),versionsBox=byId('cvVersions');if(!library||!versionsBox)return;
-  const bases=items.filter(x=>x.kind==='base');
-  library.innerHTML=bases.length?bases.map(x=>'<div class="cv-file"><div class="cv-file-icon">CV</div><div class="cv-file-info"><b>'+safe(x.name)+'</b><small>'+safe(x.fileName)+' · '+Math.round(x.size/1024)+' KB · '+(x.text?x.text.length.toLocaleString()+' extracted characters':safe(x.extractError||'Text extraction unavailable'))+'</small></div><button class="ghost" data-cv-load="'+safe(x.id)+'" title="Load extracted text">Load</button><button class="cv-remove" data-cv-delete="'+safe(x.id)+'" title="Delete">×</button></div>').join(''):'<div class="empty">No CVs uploaded yet.</div>';
-  const versions=items.filter(x=>x.kind==='tailored').sort((a,b)=>b.created-a.created);
-  versionsBox.innerHTML=versions.length?versions.map(v=>{const job=jobs.find(j=>j.id===v.jobId),base=items.find(x=>x.id===v.baseId);return '<div class="cv-version"><div><b>'+safe(v.name)+'</b><small>'+safe(job?job.title+' · '+job.company:'Job not found')+' · Base: '+safe(base?base.name:'Unavailable')+'</small></div><div class="cv-version-actions"><button class="ghost" data-cv-open="'+safe(v.id)+'">Edit</button><button class="ghost" data-cv-download="'+safe(v.id)+'">Download TXT</button><button class="cv-remove" data-cv-delete="'+safe(v.id)+'">×</button></div></div>';}).join(''):'<div class="empty">No tailored CV versions yet.</div>';
+  const bases=items.filter(x=>x.kind==='base'),versions=items.filter(x=>x.kind==='tailored').sort((a,b)=>b.updated||b.created-a.created);
+  const summary=byId('cvSummary');if(summary)summary.textContent=bases.length+' original CVs · '+versions.length+' tailored versions';
+  library.innerHTML=bases.length?bases.map(x=>'<div class="cv-file"><div class="cv-file-icon">'+safe((x.fileName||'CV').split('.').pop().toUpperCase())+'</div><div class="cv-file-info"><b>'+safe(x.name)+'</b><small>'+safe(x.fileName||'Restored text backup')+' · '+(x.size?Math.round(x.size/1024)+' KB · ':'')+(x.text?x.text.length.toLocaleString()+' extracted characters':safe(x.extractError||'Text extraction unavailable'))+'</small></div><div class="cv-file-actions">'+(x.blob?'<button class="ghost" data-cv-original="'+safe(x.id)+'">Original</button>':'')+'<button class="ghost" data-cv-load="'+safe(x.id)+'">Use</button><button class="cv-remove" data-cv-delete="'+safe(x.id)+'" title="Delete">×</button></div></div>').join(''):'<div class="empty">No CVs uploaded yet.</div>';
+  versionsBox.innerHTML=versions.length?versions.map(v=>{const job=jobs.find(j=>j.id===v.jobId),base=items.find(x=>x.id===v.baseId);return '<div class="cv-version"><div><b>'+safe(v.name)+'</b><small>'+safe(job?job.title+' · '+job.company:'Job not found')+' · Base: '+safe(base?base.name:'Unavailable')+(v.updated?' · Updated':'')+'</small></div><div class="cv-version-actions"><button class="ghost" data-cv-open="'+safe(v.id)+'">Edit</button><button class="ghost" data-cv-download="'+safe(v.id)+'">Download TXT</button><button class="cv-remove" data-cv-delete="'+safe(v.id)+'">×</button></div></div>';}).join(''):'<div class="empty">No tailored CV versions yet.</div>';
   fillSelects();
  }
  async function reload(){items=await allItems();render();}
  const fileInput=byId('cvFiles');
- if(fileInput)fileInput.addEventListener('change',async function(event){
-  const files=Array.from(event.target.files||[]);event.target.value='';
+ if(fileInput)fileInput.addEventListener('change',async event=>{
+  const files=Array.from(event.target.files||[]);event.target.value='';if(!files.length)return;
+  const progress=byId('cvProgress');let done=0,added=0,errors=[];
+  if(progress)progress.textContent='Preparing '+files.length+' file(s)…';
   for(const file of files){
-   const name=file.name.toLowerCase();
-   if(!/\.(pdf|docx|txt)$/.test(name)){toast(file.name+': unsupported format');continue;}
-   if(file.size>MAX_FILE_SIZE){toast(file.name+': file exceeds 20 MB');continue;}
+   if(!/\.(pdf|docx|txt)$/i.test(file.name)){errors.push(file.name+': unsupported format');continue;}
+   if(file.size>MAX_FILE_SIZE){errors.push(file.name+': exceeds 20 MB');continue;}
    const item={id:makeId(),kind:'base',name:file.name.replace(/\.[^.]+$/,''),fileName:file.name,size:file.size,type:file.type,blob:file,text:'',created:Date.now()};
-   try{item.text=await extractText(file);item.extractedAt=Date.now();if(!item.text)item.extractError='No selectable text found (scanned PDFs need OCR).';}
+   try{item.text=await extractText(file);item.extractedAt=Date.now();if(!item.text)item.extractError='No selectable text found; scanned PDF may require OCR.';}
    catch(error){item.extractError=error.message||'Text extraction failed.';}
-   await saveItem(item);
+   try{await saveItem(item);added++;}catch(error){errors.push(file.name+': '+(error.message||'could not save'));}
+   done++;if(progress)progress.textContent='Processed '+done+' / '+files.length+' file(s)…';
   }
-  await reload();toast('CV upload finished. Check each file for extracted text.');
+  await reload();if(progress)progress.textContent=added+' CV file(s) saved.'+(errors.length?' '+errors.length+' issue(s).':'');
+  toast(added+' CV file(s) saved'+(errors.length?' · '+errors.length+' issue(s)':''));
  });
  const baseSelect=byId('cvBase');
- if(baseSelect)baseSelect.addEventListener('change',function(){
+ if(baseSelect)baseSelect.addEventListener('change',()=>{
   const item=items.find(x=>x.id===baseSelect.value);if(!item)return;
-  byId('cvVersionName').value=item.name+' — tailored';
+  if(!editingVersionId)byId('cvVersionName').value=item.name+' — tailored';
   if(item.text)byId('cvDraft').value=item.text;
  });
  const loadButton=byId('cvLoad');
- if(loadButton)loadButton.addEventListener('click',function(){
-  const item=items.find(x=>x.id===byId('cvBase').value);
-  if(!item){toast('Choose a starting CV first');return;}
-  if(item.text){byId('cvDraft').value=item.text;toast('Extracted CV text loaded');}
-  else toast(item.extractError||'No text available in this file.');
+ if(loadButton)loadButton.addEventListener('click',()=>{
+  const item=items.find(x=>x.id===byId('cvBase').value);if(!item){toast('Choose a starting CV first');return;}
+  if(item.text){byId('cvDraft').value=item.text;toast('CV text loaded');}else toast(item.extractError||'No extracted text available.');
  });
  const saveButton=byId('cvSave');
- if(saveButton)saveButton.addEventListener('click',async function(){
+ if(saveButton)saveButton.addEventListener('click',async()=>{
   const job=jobs.find(x=>x.id===byId('cvJob').value),base=items.find(x=>x.id===byId('cvBase').value),draft=byId('cvDraft').value.trim();
   if(!job||!base||!draft){toast('Choose a job, a base CV, and enter CV text');return;}
-  const version={id:makeId(),kind:'tailored',name:byId('cvVersionName').value.trim()||base.name+' — '+job.title,jobId:job.id,baseId:base.id,text:draft,created:Date.now()};
-  await saveItem(version);job.cvVersionId=version.id;localStorage.setItem(KEY,JSON.stringify(jobs));await reload();toast('Tailored CV saved and linked to this job');
+  const existing=editingVersionId?items.find(x=>x.id===editingVersionId):null;
+  const version={...(existing||{}),id:existing?existing.id:makeId(),kind:'tailored',name:byId('cvVersionName').value.trim()||base.name+' — '+job.title,jobId:job.id,baseId:base.id,text:draft,created:existing?existing.created:Date.now(),updated:Date.now()};
+  try{
+   await saveItem(version);
+   if(existing&&existing.jobId!==job.id){const previous=jobs.find(x=>x.id===existing.jobId);if(previous&&previous.cvVersionId===existing.id)delete previous.cvVersionId;}
+   job.cvVersionId=version.id;localStorage.setItem(KEY,JSON.stringify(jobs));
+   editingVersionId=null;saveButton.textContent='Save tailored version';await reload();toast(existing?'Tailored CV updated':'Tailored CV saved and linked to this job');
+  }catch(error){toast('Could not save CV: '+(error.message||'storage error'));}
  });
- document.addEventListener('click',async function(event){
+ const resetButton=byId('cvReset');if(resetButton)resetButton.addEventListener('click',()=>{editingVersionId=null;byId('cvJob').value='';byId('cvBase').value='';byId('cvVersionName').value='';byId('cvDraft').value='';saveButton.textContent='Save tailored version';toast('Ready for a new tailored CV');});
+ const importButton=byId('cvImportBackup');if(importButton&&backupInput)importButton.addEventListener('click',()=>backupInput.click());
+ const backupButton=byId('cvBackup'),backupInput=byId('cvBackupFile');
+ if(backupButton)backupButton.addEventListener('click',()=>{
+  const backup={format:'CareerOS-CV-Backup',version:1,exportedAt:new Date().toISOString(),items:items.map(x=>({id:x.id,kind:x.kind,name:x.name,fileName:x.fileName||'',size:x.size||0,type:x.type||'',text:x.text||'',extractError:x.extractError||'',jobId:x.jobId||'',baseId:x.baseId||'',created:x.created||Date.now(),updated:x.updated||null}))};
+  download(new Blob([JSON.stringify(backup,null,2)],{type:'application/json'}),'careeros-cv-backup.json');toast('CV text backup exported');
+ });
+ if(backupInput)backupInput.addEventListener('change',async event=>{
+  const file=event.target.files?.[0];event.target.value='';if(!file)return;
+  try{
+   const data=JSON.parse(await file.text());if(data.format!=='CareerOS-CV-Backup'||!Array.isArray(data.items))throw new Error('This is not a CareerOS CV backup.');
+   let count=0;for(const raw of data.items){if(!raw||!['base','tailored'].includes(raw.kind)||typeof raw.text!=='string')continue;const prior=items.find(x=>x.id===raw.id);await saveItem({...raw,blob:prior?.blob||null});count++;}
+   await reload();toast(count+' CV backup item(s) restored. Original binary files are not included in text backups.');
+  }catch(error){toast('Backup import failed: '+(error.message||'invalid file'));}
+ });
+ document.addEventListener('click',async event=>{
   const load=event.target.closest('[data-cv-load]');
-  if(load){const item=items.find(x=>x.id===load.dataset.cvLoad);if(item){byId('cvBase').value=item.id;if(item.text){byId('cvDraft').value=item.text;byId('cvVersionName').value=item.name+' — tailored';toast('Extracted text loaded into the editor');}else toast(item.extractError||'No extracted text available.');}}
+  if(load){const item=items.find(x=>x.id===load.dataset.cvLoad);if(item){byId('cvBase').value=item.id;byId('cvJob').value='';editingVersionId=null;saveButton.textContent='Save tailored version';byId('cvVersionName').value=item.name+' — tailored';if(item.text){byId('cvDraft').value=item.text;toast('CV text loaded into editor');}else toast(item.extractError||'No extracted text available.');}}
+  const original=event.target.closest('[data-cv-original]');
+  if(original){const item=items.find(x=>x.id===original.dataset.cvOriginal);if(item?.blob)download(item.blob,item.fileName||item.name);}
   const remove=event.target.closest('[data-cv-delete]');
-  if(remove&&confirm('Delete this CV item?')){await deleteItem(remove.dataset.cvDelete);await reload();}
+  if(remove){
+   const item=items.find(x=>x.id===remove.dataset.cvDelete);if(!item)return;
+   const linked=item.kind==='base'?items.filter(x=>x.kind==='tailored'&&x.baseId===item.id):[];
+   const prompt=linked.length?'This CV is used by '+linked.length+' tailored version(s). Delete it and those versions?':'Delete this CV item?';
+   if(confirm(prompt)){
+    try{for(const v of linked){await deleteItem(v.id);const j=jobs.find(x=>x.id===v.jobId);if(j?.cvVersionId===v.id)delete j.cvVersionId;}
+     await deleteItem(item.id);if(item.kind==='tailored'){const j=jobs.find(x=>x.id===item.jobId);if(j?.cvVersionId===item.id)delete j.cvVersionId;}
+     localStorage.setItem(KEY,JSON.stringify(jobs));if(editingVersionId===item.id)editingVersionId=null;await reload();toast('CV item deleted');
+    }catch(error){toast('Delete failed: '+(error.message||'storage error'));}
+   }
+  }
   const open=event.target.closest('[data-cv-open]');
-  if(open){const v=items.find(x=>x.id===open.dataset.cvOpen);if(v){byId('cvJob').value=v.jobId;byId('cvBase').value=v.baseId;byId('cvVersionName').value=v.name;byId('cvDraft').value=v.text;switchPage('cvs');}}
-  const download=event.target.closest('[data-cv-download]');
-  if(download){const v=items.find(x=>x.id===download.dataset.cvDownload);if(v){const blob=new Blob([v.text],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=v.name.replace(/[^a-z0-9-_ ]/gi,'_')+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}}
+  if(open){const v=items.find(x=>x.id===open.dataset.cvOpen);if(v){editingVersionId=v.id;byId('cvJob').value=v.jobId;byId('cvBase').value=v.baseId;byId('cvVersionName').value=v.name;byId('cvDraft').value=v.text;saveButton.textContent='Update tailored version';switchPage('cvs');}}
+  const downloadVersion=event.target.closest('[data-cv-download]');
+  if(downloadVersion){const v=items.find(x=>x.id===downloadVersion.dataset.cvDownload);if(v)download(new Blob([v.text],{type:'text/plain;charset=utf-8'}),v.name.replace(/[^a-z0-9-_ ]/gi,'_')+'.txt');}
  });
  document.querySelector('[data-page="cvs"]')?.addEventListener('click',fillSelects);
- openDB().then(reload).catch(()=>toast('Local CV storage is unavailable in this browser'));
+ openDB().then(reload).catch(error=>{const progress=byId('cvProgress');if(progress)progress.textContent=error.message||'Local CV storage is unavailable.';toast('CV storage unavailable. Check browser storage permissions.');});
 })();
 
 /* Import public-feed listings into the browser-local tracker only after user action. */
