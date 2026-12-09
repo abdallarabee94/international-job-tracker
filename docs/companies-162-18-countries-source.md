@@ -18,5 +18,10 @@ Saudi Arabia, Canada, Denmark, Taiwan, India, Spain, Finland, Sweden, Switzerlan
 ## Source notes
 The supplied PDF lists the official career-site links alongside each company name. Some links may lead to regional career pages rather than a centralized global careers portal. The PDF is the source of truth for the company names and URLs; verify live vacancy details on the employer's site before adding a job.
 
+## Verification (2026-12-09)
+The PDF was parsed and compared entry by entry with `data/companies.json`: all 162 company names and all 162 careers URLs match, in the same order, 9 companies per country. The PDF states its list comes from an Instagram carousel (@atlasgeohstry, 9 Dec 2026).
+
+`sector` in `data/companies.json` is a manual classification from public company information; it is not in the PDF. `workType` is not stated by the source, so it is recorded as "check each listing".
+
 ## Original source file
-The original PDF is provided in the ChatGPT conversation. This repository note records its metadata and intended use; it is not a replacement for the original PDF binary.
+The original PDF is kept in the project owner's files, not in this public repository. This repository note records its metadata and intended use; it is not a replacement for the original PDF binary.

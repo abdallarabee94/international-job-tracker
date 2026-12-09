@@ -16,7 +16,7 @@ A bilingual (English / Arabic), responsive personal job-search workspace for an 
 - Add, edit status, search, filter, and delete saved opportunities.
 - Track Saved, Ready to apply, Applied, Interview, Offer, Rejected, and Not a fit.
 - Qualification check based on remote status, Egypt eligibility, and normalized monthly salary.
-- Company directory (162 employers across 18 countries), discovered ATS board links, and a searchable employer-direct ATS vacancy feed.
+- Company directory (162 employers across 18 countries, verified against the source PDF, with sector and sector filter), discovered ATS board links, and a searchable employer-direct ATS vacancy feed.
 - CSV export of tracked opportunities.
 - Multiple CV library for PDF, DOCX, and TXT files (stored locally in the browser using IndexedDB).
 - Browser-side PDF / DOCX text extraction where supported; scanned PDFs may require OCR.
@@ -28,9 +28,22 @@ A bilingual (English / Arabic), responsive personal job-search workspace for an 
 
 ## Automated discovery
 
-### Daily public job feeds
+### Daily scan at 08:00 Cairo time
 
-GitHub Actions runs `scripts/fetch_jobs.py` daily and normalizes public listings from:
+`.github/workflows/daily-pipeline.yml` runs every day at **08:00 Africa/Cairo**. GitHub cron uses UTC, so the workflow has two triggers (05:00 and 06:00 UTC) and a gate job that only lets the one equal to 08:00 Cairo run: 06:00 UTC in winter (UTC+2) and 05:00 UTC during Egyptian summer time (UTC+3). In one run it:
+
+1. Scans company ATS boards (`scripts/fetch_ats_jobs.py`; a blocked site does not stop the run).
+2. Fetches the public feeds and qualifies every listing (`scripts/fetch_jobs.py` + `scripts/qualify.py`).
+3. Commits `data/jobs.json`, `data/job_history.json` and `data/daily_summary.json`.
+4. Deploys GitHub Pages (commits made by the workflow token do not trigger `deploy.yml`, so the pipeline deploys itself).
+
+Each listing gets: Egypt eligibility with the evidence sentence, salary normalized to monthly USD with the stated assumption (annual / 12, hourly x 173.33), a qualification result with reasons, a conservative match score (Strong / Possible / Weak) with strengths, weaknesses and missing skills, and first-seen / last-seen dates. A listing is "new" only on the first day it is seen. Listings that disappear from a source that answered are marked `not_listed` in the history (a signal to re-check, not proof of closure). If a source fails, its previous listings are kept and marked stale.
+
+`data/daily_summary.json` holds the day's counts and up to 20 new qualified listings. If nothing qualifies, it says 0.
+
+### Public job feeds
+
+`scripts/fetch_jobs.py` normalizes public listings from:
 
 - Remotive
 - Remote OK
@@ -40,9 +53,9 @@ GitHub Actions runs `scripts/fetch_jobs.py` daily and normalizes public listings
 
 The app loads the published `data/jobs.json` cache. Users can refresh the cache in the UI or manually run the workflow. Feed records preserve original listing URLs and source attribution.
 
-### Daily company ATS discovery
+### Company ATS discovery
 
-A separate workflow runs `scripts/fetch_ats_jobs.py` weekly and checks the official career pages in `data/companies.json` (162 employers). Automated public job imports support Greenhouse, Lever, Ashby, SmartRecruiters, and Workable. Workday and SAP SuccessFactors career portals are also discovered and recorded for manual review when access is blocked or tenant APIs are not standardized; the scanner does not bypass anti-bot or authentication controls.
+The daily pipeline runs `scripts/fetch_ats_jobs.py` and checks the official career pages in `data/companies.json` (162 employers). Automated public job imports support Greenhouse, Lever, Ashby, SmartRecruiters, and Workable. Workday and SAP SuccessFactors career portals are also discovered and recorded for manual review when access is blocked or tenant APIs are not standardized; the scanner does not bypass anti-bot or authentication controls.
 
 The Sources page reports the latest scan timestamp, companies scanned, boards discovered, ATS jobs imported, and scan issues / blocked boards.
 
@@ -74,10 +87,11 @@ Then visit http://localhost:8000.
 
 ## Workflows
 
-- `deploy.yml`: publish the web app to GitHub Pages.
-- `fetch-jobs.yml`: daily public job-feed refresh.
-- `scan-company-ats.yml`: weekly company ATS discovery.
-- `validate.yml`: JavaScript, Python, and JSON checks on pushes and pull requests.
+- `daily-pipeline.yml`: 08:00 Cairo daily scan, qualify, commit, deploy.
+- `deploy.yml`: publish the web app to GitHub Pages after code pushes.
+- `fetch-jobs.yml`: manual public job-feed refresh.
+- `scan-company-ats.yml`: manual company ATS discovery.
+- `validate.yml`: JavaScript, Python, JSON checks and unit tests (`tests/`) on pushes and pull requests.
 
 ## Privacy and security
 
