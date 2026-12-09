@@ -51,6 +51,20 @@ def inspect_company(company):
     except Exception as exc:
         return company, set(), clean(exc)[:180]
 
+def salary_from_description(description):
+    text = plain(description)
+    patterns = [
+        r"(?:salary|compensation|pay|base pay|base salary)[^.$]{0,80}(?:US\$|\$)\s*[\d,]+(?:\.\d+)?(?:\s*k)?[^.\n]{0,100}",
+        r"(?:US\$|\$)\s*[\d,]+(?:\.\d+)?(?:\s*k)?\s*(?:-|–|to)\s*(?:US\$|\$)?\s*[\d,]+(?:\.\d+)?(?:\s*k)?[^.\n]{0,60}"
+    ]
+    for pattern in patterns:
+        match = re.search(pattern, text, re.I)
+        if match:
+            snippet = match.group(0).strip()
+            if re.search(r"\b(USD|per year|annual|annually|per month|monthly|hourly|per hour)\b|\$", snippet, re.I):
+                return snippet[:180]
+    return ""
+
 def salary_monthly(raw):
     text = clean(raw)
     if not text:
@@ -110,6 +124,7 @@ def normalize(company, provider, title, location, description, url, date, salary
         return None
     if not is_fully_remote(location, description, workplace):
         return None
+    salary = clean(salary) or salary_from_description(description)
     monthly = salary_monthly(salary)
     return {
         "id": f"ats-{provider.lower()}-{job_id or abs(hash(url))}",
