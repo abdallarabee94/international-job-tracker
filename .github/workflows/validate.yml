@@ -1,0 +1,34 @@
+name: Validate CareerOS
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check JavaScript syntax
+        run: |
+          node --check app.js
+          node --check jobs-feed.js
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile Python scripts
+        run: python -m py_compile scripts/*.py
+      - name: Validate JSON data
+        run: |
+          python -m json.tool data/companies.json > /dev/null
+          python -m json.tool data/jobs.json > /dev/null
+          python -m json.tool data/ats_jobs.json > /dev/null
+          python -m json.tool data/curated_jobs.json > /dev/null
