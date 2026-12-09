@@ -366,3 +366,16 @@ button,input,select,textarea{max-width:100%;font:inherit}
 .company-card-actions .company-search-link{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:var(--surface2);color:var(--accent2)}
 .company-card-actions .company-search-link:hover{border-color:var(--accent);text-decoration:none}
 @media(max-width:700px){.company-card-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}.company-card-actions a{font-size:10px;overflow-wrap:anywhere}.company-card-actions .company-search-link{justify-content:center;text-align:center}}
+
+/* Source health panel */
+.source-health{margin:18px 0 22px;padding:22px}
+.source-health h2{font:800 18px Manrope;margin:8px 0}
+.source-health-sub,.source-health-meta{color:var(--muted);font-size:11px;line-height:1.6}
+.source-health-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.source-health-grid>div{padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--surface2)}
+.source-health-grid b{display:block;font:800 23px Manrope;color:var(--accent2);font-variant-numeric:tabular-nums}
+.source-health-grid small{display:block;color:var(--muted);font-size:10px;margin-top:5px}
+.source-health-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-size:11px;font-weight:700}
+.source-health-links a{color:var(--accent2);text-decoration:none}
+.source-health-links a:hover{text-decoration:underline}
+@media(max-width:700px){.source-health-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.source-health{padding:16px}}
