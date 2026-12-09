@@ -86,10 +86,12 @@ def salary_monthly(raw):
     if not re.search(r"\bUSD\b|US\$|\$", text, re.I):
         return None
     nums = []
-    for m in re.finditer(r"(?:US\$|\$)\s*([\d,]+(?:\.\d+)?)\s*(k)?", text, re.I):
-        n = float(m.group(1).replace(",", "")) * (1000 if m.group(2) else 1)
-        if n > 0:
-            nums.append(n)
+    patterns = (r"(?:US\$|\$)\s*([\d,]+(?:\.\d+)?)\s*(k)?", r"\bUSD\s*([\d,]+(?:\.\d+)?)\s*(k)?")
+    for pattern in patterns:
+        for m in re.finditer(pattern, text, re.I):
+            n = float(m.group(1).replace(",", "")) * (1000 if m.group(2) else 1)
+            if n > 0:
+                nums.append(n)
     if not nums:
         return None
     low = text.lower()
@@ -225,7 +227,16 @@ def fetch_workable(slug, company):
         remote = item.get("telecommuting") is True
         if remote: location = "Remote"
         salary = item.get("salary") or {}
-        salary_text = " ".join(str(v) for v in salary.values()) if isinstance(salary, dict) else str(salary or "")
+        if isinstance(salary, dict):
+            currency = clean(salary.get("salary_currency") or salary.get("currency")).upper()
+            low, high = salary.get("salary_from"), salary.get("salary_to")
+            period = salary.get("salary_unit") or salary.get("period") or ""
+            if currency == "USD" and low:
+                salary_text = f"US$ {low} - US$ {high or low} {period}"
+            else:
+                salary_text = " ".join(str(v) for v in salary.values())
+        else:
+            salary_text = str(salary or "")
         desc = item.get("description") or item.get("full_description") or item.get("short_description") or ""
         url = item.get("url") or item.get("application_url")
         rec = normalize(company, "Workable", item.get("title"), location, desc, url, item.get("created_at"), salary_text, "Remote" if remote else "", item.get("shortcode") or item.get("id"))
