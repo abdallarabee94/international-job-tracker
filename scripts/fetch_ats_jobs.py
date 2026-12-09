@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urlparse, parse_qs
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
+from urllib.error import HTTPError, URLError
 
 ROOT = Path(__file__).resolve().parents[1]
 COMPANIES = ROOT / "data" / "companies.json"
@@ -14,15 +15,38 @@ OUT = ROOT / "data" / "ats_jobs.json"
 KEYWORDS = ("customer support","technical support","fintech","trading support","it support","help desk","service desk","customer operations","kyc","onboarding","back office","operations analyst","rtm analyst","reporting analyst","data analyst","application support","cloud support","system administrator","devops","technical account manager","customer service","support specialist","support engineer")
 HEADERS = {"User-Agent": "CareerOS-International-Job-Tracker/1.0 (+public job-board discovery)"}
 
+def request_with_retry(req, timeout=15, attempts=4):
+    last_error = None
+    for attempt in range(attempts):
+        try:
+            with urlopen(req, timeout=timeout) as response:
+                return response.read()
+        except HTTPError as exc:
+            last_error = exc
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == attempts - 1:
+                raise
+            retry_after = exc.headers.get("Retry-After", "")
+            try:
+                delay = min(30, max(1, int(retry_after)))
+            except (TypeError, ValueError):
+                delay = min(20, 2 ** attempt)
+            time.sleep(delay)
+        except (URLError, TimeoutError) as exc:
+            last_error = exc
+            if attempt == attempts - 1:
+                raise
+            time.sleep(min(12, 2 ** attempt))
+    raise last_error
+
 def get(url, timeout=15):
     req = Request(url, headers=HEADERS)
-    with urlopen(req, timeout=timeout) as response:
-        return response.read().decode("utf-8", "replace"), response.geturl()
+    raw = request_with_retry(req, timeout=timeout)
+    return raw.decode("utf-8", "replace"), url
 
 def post_json(url, payload, timeout=15):
     req = Request(url, data=json.dumps(payload).encode("utf-8"), headers={**HEADERS, "Content-Type":"application/json", "Accept":"application/json"}, method="POST")
-    with urlopen(req, timeout=timeout) as response:
-        return json.loads(response.read().decode("utf-8", "replace"))
+    raw = request_with_retry(req, timeout=timeout)
+    return json.loads(raw.decode("utf-8", "replace"))
 
 def clean(value):
     return re.sub(r"\s+", " ", str(value or "")).strip()
@@ -307,7 +331,8 @@ def main():
                 api_errors.append({"company": company, "provider": provider, "board": slug, "error": "Detected SAP SuccessFactors career portal; tenant-specific public APIs are not assumed. Kept for manual review; no authentication or access controls are bypassed."})
         except Exception as exc:
             api_errors.append({"company": company, "provider": provider, "board": slug, "error": clean(exc)[:200]})
-        time.sleep(0.15)
+        # Workday tenants commonly rate-limit public CXS endpoints; stagger requests.
+        time.sleep(1.0 if provider == "Workday" else 0.25)
     unique = {}
     for job in jobs:
         key = (job["company"].lower(), job["title"].lower(), job["url"])
