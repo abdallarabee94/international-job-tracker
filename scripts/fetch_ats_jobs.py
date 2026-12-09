@@ -116,7 +116,10 @@ def salary_monthly(raw):
     patterns = (r"(?:US\$|\$)\s*([\d,]+(?:\.\d+)?)\s*(k)?", r"\bUSD\s*([\d,]+(?:\.\d+)?)\s*(k)?")
     for pattern in patterns:
         for m in re.finditer(pattern, text, re.I):
-            n = float(m.group(1).replace(",", "")) * (1000 if m.group(2) else 1)
+            digits = m.group(1).replace(",", "")
+            if not re.search(r"\d", digits):
+                continue
+            n = float(digits) * (1000 if m.group(2) else 1)
             if n > 0:
                 nums.append(n)
     if not nums:

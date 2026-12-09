@@ -1,23 +1,109 @@
 {
   "description": "Remote-friendly employers with public ATS job boards, added to widen the search beyond the 162-company directory (most of those large employers rarely hire fully remote from Egypt). Each board is checked live on every scan; a board that does not answer is reported in board_status and contributes no jobs. Being on this list says nothing about Egypt eligibility: every listing still goes through the same qualification rules.",
   "boards": [
-    {"company": "Coinbase", "provider": "Greenhouse", "slug": "coinbase", "sector": "Crypto / FinTech"},
-    {"company": "Gemini", "provider": "Greenhouse", "slug": "gemini", "sector": "Crypto / FinTech"},
-    {"company": "Chainalysis", "provider": "Greenhouse", "slug": "chainalysis", "sector": "Crypto / FinTech"},
-    {"company": "Paxos", "provider": "Greenhouse", "slug": "paxos", "sector": "Crypto / FinTech"},
-    {"company": "BitGo", "provider": "Greenhouse", "slug": "bitgo", "sector": "Crypto / FinTech"},
-    {"company": "Consensys", "provider": "Greenhouse", "slug": "consensys", "sector": "Crypto / FinTech"},
-    {"company": "Binance", "provider": "Lever", "slug": "binance", "sector": "Crypto / FinTech"},
-    {"company": "Ledger", "provider": "Lever", "slug": "ledger", "sector": "Crypto / FinTech"},
-    {"company": "Kraken", "provider": "Ashby", "slug": "kraken.com", "sector": "Crypto / FinTech"},
-    {"company": "Deel", "provider": "Ashby", "slug": "deel", "sector": "HR / Payments"},
-    {"company": "Remote", "provider": "Greenhouse", "slug": "remotecom", "sector": "HR / Payments"},
-    {"company": "GitLab", "provider": "Greenhouse", "slug": "gitlab", "sector": "Software (remote-first)"},
-    {"company": "Canonical", "provider": "Greenhouse", "slug": "canonical", "sector": "Software (remote-first)"},
-    {"company": "Wikimedia Foundation", "provider": "Greenhouse", "slug": "wikimedia", "sector": "Non-profit tech (remote-first)"},
-    {"company": "Mozilla", "provider": "Greenhouse", "slug": "mozilla", "sector": "Software"},
-    {"company": "Zapier", "provider": "Ashby", "slug": "zapier", "sector": "Software (remote-first)"},
-    {"company": "1Password", "provider": "Ashby", "slug": "1password", "sector": "Software"},
-    {"company": "DuckDuckGo", "provider": "Ashby", "slug": "duck-duck-go", "sector": "Software (remote-first)"}
+    {
+      "company": "Coinbase",
+      "provider": "Greenhouse",
+      "slug": "coinbase",
+      "sector": "Crypto / FinTech"
+    },
+    {
+      "company": "Gemini",
+      "provider": "Greenhouse",
+      "slug": "gemini",
+      "sector": "Crypto / FinTech"
+    },
+    {
+      "company": "BitGo",
+      "provider": "Greenhouse",
+      "slug": "bitgo",
+      "sector": "Crypto / FinTech"
+    },
+    {
+      "company": "Consensys",
+      "provider": "Greenhouse",
+      "slug": "consensys",
+      "sector": "Crypto / FinTech"
+    },
+    {
+      "company": "Binance",
+      "provider": "Lever",
+      "slug": "binance",
+      "sector": "Crypto / FinTech"
+    },
+    {
+      "company": "Kraken",
+      "provider": "Ashby",
+      "slug": "kraken.com",
+      "sector": "Crypto / FinTech"
+    },
+    {
+      "company": "Deel",
+      "provider": "Ashby",
+      "slug": "deel",
+      "sector": "HR / Payments"
+    },
+    {
+      "company": "Remote",
+      "provider": "Greenhouse",
+      "slug": "remotecom",
+      "sector": "HR / Payments"
+    },
+    {
+      "company": "GitLab",
+      "provider": "Greenhouse",
+      "slug": "gitlab",
+      "sector": "Software (remote-first)"
+    },
+    {
+      "company": "Canonical",
+      "provider": "Greenhouse",
+      "slug": "canonical",
+      "sector": "Software (remote-first)"
+    },
+    {
+      "company": "Wikimedia Foundation",
+      "provider": "Greenhouse",
+      "slug": "wikimedia",
+      "sector": "Non-profit tech (remote-first)"
+    },
+    {
+      "company": "Mozilla",
+      "provider": "Greenhouse",
+      "slug": "mozilla",
+      "sector": "Software"
+    },
+    {
+      "company": "Zapier",
+      "provider": "Ashby",
+      "slug": "zapier",
+      "sector": "Software (remote-first)"
+    },
+    {
+      "company": "1Password",
+      "provider": "Ashby",
+      "slug": "1password",
+      "sector": "Software"
+    },
+    {
+      "company": "DuckDuckGo",
+      "provider": "Ashby",
+      "slug": "duck-duck-go",
+      "sector": "Software (remote-first)"
+    }
+  ],
+  "removed": [
+    {
+      "company": "Chainalysis",
+      "reason": "Board slug returned HTTP 404 on 2026-12-09; removed rather than guessed."
+    },
+    {
+      "company": "Paxos",
+      "reason": "Board slug returned HTTP 404 on 2026-12-09; removed rather than guessed."
+    },
+    {
+      "company": "Ledger",
+      "reason": "Board slug returned HTTP 404 on 2026-12-09; removed rather than guessed."
+    }
   ]
 }
