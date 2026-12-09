@@ -29,11 +29,13 @@ def eligibility(location, description):
         return "Not eligible"
     if re.search(r"\begypt(ian)?\b",loc) or re.search(r"\b(based in|located in|residents? of|applicants? from|applicants? in|hire in) egypt\b",desc):
         return "Egypt accepted"
-    if any(x in loc for x in ("worldwide","anywhere","global","any location")) or re.search(r"\b(worldwide|work from anywhere|anywhere in the world|global remote)\b",desc):
+    if any(x in loc for x in ("worldwide","anywhere","global","any location")):
         return "Worldwide"
     restricted_regions = ("united states","usa","u.s.","canada","united kingdom","uk","europe","european union","oceania","australia","latin america","latam","north america","asia")
     if any(x in loc for x in restricted_regions):
         return "Not eligible"
+    if re.search(r"\b(worldwide|work from anywhere|anywhere in the world|global remote)\b",desc):
+        return "Worldwide"
     return "Unverified"
 
 def monthly_salary(raw, source):
