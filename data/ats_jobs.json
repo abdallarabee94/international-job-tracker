@@ -1,11 +1,47 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-09T18:58:14.545377+00:00",
+  "fetched_at": "2026-12-09T19:01:06.925338+00:00",
   "companies_scanned": 162,
-  "ats_boards_discovered": 45,
+  "ats_boards_discovered": 51,
   "jobs_found": 0,
   "jobs": [],
   "discovered_boards": [
+    {
+      "provider": "SAP SuccessFactors",
+      "board": "career10.successfactors.com",
+      "region": "global",
+      "company": "Acer"
+    },
+    {
+      "provider": "SAP SuccessFactors",
+      "board": "career2.successfactors.eu",
+      "region": "global",
+      "company": "Carlsberg"
+    },
+    {
+      "provider": "SAP SuccessFactors",
+      "board": "career2.successfactors.eu/career",
+      "region": "global",
+      "company": "Carlsberg"
+    },
+    {
+      "provider": "SAP SuccessFactors",
+      "board": "career5.successfactors.eu",
+      "region": "global",
+      "company": "Bombardier"
+    },
+    {
+      "provider": "SAP SuccessFactors",
+      "board": "career5.successfactors.eu/career",
+      "region": "global",
+      "company": "Almarai"
+    },
+    {
+      "provider": "SAP SuccessFactors",
+      "board": "career5.successfactors.eu/careers",
+      "region": "global",
+      "company": "Heineken"
+    },
     {
       "provider": "SmartRecruiters",
       "board": "IkanoRetail",
@@ -392,6 +428,42 @@
     }
   ],
   "api_errors": [
+    {
+      "company": "Acer",
+      "provider": "SAP SuccessFactors",
+      "board": "career10.successfactors.com",
+      "error": "Detected SAP SuccessFactors career portal; tenant-specific public APIs are not assumed. Kept for manual review; no authentication or access controls are bypassed."
+    },
+    {
+      "company": "Carlsberg",
+      "provider": "SAP SuccessFactors",
+      "board": "career2.successfactors.eu",
+      "error": "Detected SAP SuccessFactors career portal; tenant-specific public APIs are not assumed. Kept for manual review; no authentication or access controls are bypassed."
+    },
+    {
+      "company": "Carlsberg",
+      "provider": "SAP SuccessFactors",
+      "board": "career2.successfactors.eu/career",
+      "error": "Detected SAP SuccessFactors career portal; tenant-specific public APIs are not assumed. Kept for manual review; no authentication or access controls are bypassed."
+    },
+    {
+      "company": "Bombardier",
+      "provider": "SAP SuccessFactors",
+      "board": "career5.successfactors.eu",
+      "error": "Detected SAP SuccessFactors career portal; tenant-specific public APIs are not assumed. Kept for manual review; no authentication or access controls are bypassed."
+    },
+    {
+      "company": "Almarai",
+      "provider": "SAP SuccessFactors",
+      "board": "career5.successfactors.eu/career",
+      "error": "Detected SAP SuccessFactors career portal; tenant-specific public APIs are not assumed. Kept for manual review; no authentication or access controls are bypassed."
+    },
+    {
+      "company": "Heineken",
+      "provider": "SAP SuccessFactors",
+      "board": "career5.successfactors.eu/careers",
+      "error": "Detected SAP SuccessFactors career portal; tenant-specific public APIs are not assumed. Kept for manual review; no authentication or access controls are bypassed."
+    },
     {
       "company": "Airbus",
       "provider": "Workday",
