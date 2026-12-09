@@ -195,10 +195,10 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
 
 /* Import public-feed listings into the browser-local tracker only after user action. */
 window.addEventListener("careeros:import-job", event => {
- const item=event.detail||{};
- if(!item.url||jobs.some(j=>j.url===item.url)){toast("This listing is already in your tracker");return;}
+ const item=event.detail||{},sourceId=String(item.id||"");
+ if(!item.url||jobs.some(j=>j.url===item.url||(sourceId&&j.sourceId===sourceId))){toast("This listing is already in your tracker");return;}
  jobs.unshift({
-  id:crypto.randomUUID?.()||String(Date.now()),title:item.title||"Untitled role",
+  id:crypto.randomUUID?.()||String(Date.now()),sourceId,title:item.title||"Untitled role",
   company:item.company||"Unknown company",location:item.location||"Remote",
   salary:item.salary_monthly_usd?Number(item.salary_monthly_usd):"",
   work:item.work||"Unverified",eligibility:item.eligibility||"Unverified",
@@ -206,38 +206,5 @@ window.addEventListener("careeros:import-job", event => {
   publishedAt:item.published_at||"",created:Date.now(),
   notes:["Imported from "+(item.source||"public job feed"),"Published salary: "+(item.salary_text||"not supplied"),item.description_excerpt||""].filter(Boolean).join(" · ")
  });
- persist();toast("Listing added to your tracker");
-});
-
-// Import reviewed records from the public and employer ATS feeds into the personal tracker.
-// Imported records always start as Saved; importing is not an application submission.
-window.addEventListener("careeros:import-job", (event) => {
-  const source = event.detail || {};
-  if (!source.id || !source.title || !source.company) return;
-  const id = String(source.id);
-  const existing = jobs.find((item) => item.sourceId === id || item.id === id);
-  if (existing) {
-    toast("This opportunity is already in your tracker");
-    return;
-  }
-  const salary = source.salary_monthly_usd;
-  const record = {
-    id: "feed-" + id,
-    sourceId: id,
-    title: String(source.title),
-    company: String(source.company),
-    location: String(source.location || "Not specified"),
-    salary: Number.isFinite(Number(salary)) && Number(salary) > 0 ? Number(salary) : "",
-    work: String(source.work || "Unverified"),
-    eligibility: String(source.eligibility || "Unverified"),
-    status: "Saved",
-    url: String(source.url || ""),
-    source: String(source.source || "Job feed"),
-    notes: [source.salary_text || "", source.description_excerpt || "", "Source: " + String(source.source || "Job feed")].filter(Boolean).join("\\n"),
-    created: Date.now()
-  };
-  jobs.unshift(record);
-  persist();
-  toast("Opportunity added to your tracker");
-  switchPage("jobs");
+ persist();document.dispatchEvent(new Event("careeros:jobs-updated"));toast("Listing added to your tracker");switchPage("jobs");
 });
