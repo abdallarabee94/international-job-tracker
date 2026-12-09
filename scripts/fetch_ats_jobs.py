@@ -289,7 +289,8 @@ def main():
             elif provider == "Ashby": jobs.extend(fetch_ashby(slug, company))
             elif provider == "SmartRecruiters": jobs.extend(fetch_smartrecruiters(slug, company))
             elif provider == "Workable": jobs.extend(fetch_workable(slug, company))
-            elif provider == "Workday": jobs.extend(fetch_workday(slug, company))
+            elif provider == "Workday":
+                api_errors.append({"company": company, "provider": provider, "board": slug, "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."})
         except Exception as exc:
             api_errors.append({"company": company, "provider": provider, "board": slug, "error": clean(exc)[:200]})
         time.sleep(0.15)
