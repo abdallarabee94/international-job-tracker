@@ -1,6 +1,6 @@
 # CareerOS — International Job Tracker
 
-A bilingual (English / Arabic), responsive personal job-search workspace for an Egypt-based candidate. The project is a static web app hosted on GitHub Pages.
+A bilingual (English / Arabic), responsive personal job-search workspace for an Egypt-based candidate. The project is a static web app hosted on GitHub Pages. Every code update is checked by the repository validation workflow before release review.
 
 ## Search criteria
 
