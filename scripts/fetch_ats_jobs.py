@@ -7,10 +7,10 @@ from pathlib import Path
 from urllib.parse import urlparse, parse_qs
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
-from urllib.error import HTTPError, URLError
 
 ROOT = Path(__file__).resolve().parents[1]
 COMPANIES = ROOT / "data" / "companies.json"
+WATCHLIST = ROOT / "data" / "ats_watchlist.json"
 OUT = ROOT / "data" / "ats_jobs.json"
 KEYWORDS = ("customer support","technical support","fintech","trading support","it support","help desk","service desk","customer operations","kyc","onboarding","back office","operations analyst","rtm analyst","reporting analyst","data analyst","application support","cloud support","system administrator","devops","technical account manager","customer service","support specialist","support engineer")
 HEADERS = {"User-Agent": "CareerOS-International-Job-Tracker/1.0 (+public job-board discovery)"}
@@ -165,10 +165,13 @@ def is_fully_remote(location, description, workplace=None):
 
 def normalize(company, provider, title, location, description, url, date, salary, workplace=None, job_id=""):
     title, description = clean(title), plain(description)
-    if not title or not url or not role_match(title, description):
+    # Match on the job title only: employer descriptions often mention "fintech" for every role.
+    if not title or not url or not role_match(title, ""):
         return None
     if not is_fully_remote(location, description, workplace):
         return None
+    if isinstance(date, (int, float)) or (isinstance(date, str) and date.isdigit()):
+        date = datetime.fromtimestamp(int(date) / 1000, timezone.utc).isoformat()  # Lever uses epoch ms
     salary = clean(salary) or salary_from_description(description)
     monthly = salary_monthly(salary)
     return {
@@ -315,8 +318,16 @@ def main():
                 discovered.setdefault(key, company.get("name", ""))
             if error:
                 scan_errors.append({"company": company.get("name"), "error": error})
-    jobs, api_errors = [], []
+    origin = {key: "Company directory (162)" for key in discovered}
+    if WATCHLIST.exists():
+        for board in json.loads(WATCHLIST.read_text(encoding="utf-8")).get("boards", []):
+            key = (board["provider"], board["slug"], board.get("region", "global"))
+            if key not in discovered:
+                discovered[key] = board["company"]
+                origin[key] = "Remote-friendly watchlist"
+    jobs, api_errors, board_status = [], [], []
     for (provider, slug, region), company in sorted(discovered.items()):
+        before = len(jobs)
         try:
             if provider == "Greenhouse": jobs.extend(fetch_greenhouse(slug, company))
             elif provider == "Lever": jobs.extend(fetch_lever(slug, company, region))
@@ -329,8 +340,11 @@ def main():
                 jobs.extend(fetch_workday(slug, company))
             elif provider == "SAP SuccessFactors":
                 api_errors.append({"company": company, "provider": provider, "board": slug, "error": "Detected SAP SuccessFactors career portal; tenant-specific public APIs are not assumed. Kept for manual review; no authentication or access controls are bypassed."})
+            ok = provider != "SAP SuccessFactors"
+            board_status.append({"company": company, "provider": provider, "board": slug, "origin": origin.get((provider, slug, region)), "ok": ok, "matching_jobs": len(jobs) - before})
         except Exception as exc:
             api_errors.append({"company": company, "provider": provider, "board": slug, "error": clean(exc)[:200]})
+            board_status.append({"company": company, "provider": provider, "board": slug, "origin": origin.get((provider, slug, region)), "ok": False, "matching_jobs": 0, "error": clean(exc)[:120]})
         # Workday tenants commonly rate-limit public CXS endpoints; stagger requests.
         time.sleep(1.0 if provider == "Workday" else 0.25)
     unique = {}
@@ -342,7 +356,8 @@ def main():
         "companies_scanned": len(companies), "ats_boards_discovered": len(discovered),
         "jobs_found": len(unique), "jobs": sorted(unique.values(), key=lambda x: x.get("published_at", ""), reverse=True),
         "discovered_boards": [{"provider": p, "board": slug, "region": region, "company": name} for (p, slug, region), name in sorted(discovered.items())],
-        "scan_errors": scan_errors[:100], "api_errors": api_errors
+        "scan_errors": scan_errors[:100], "api_errors": api_errors, "board_status": board_status,
+        "checked_at_by_company": {c.get("name"): datetime.now(timezone.utc).isoformat() for c in companies}
     }
     OUT.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Scanned {len(companies)} companies; found {len(discovered)} ATS boards and {len(unique)} matching fully remote jobs; errors: {len(scan_errors)} page scans, {len(api_errors)} ATS APIs")

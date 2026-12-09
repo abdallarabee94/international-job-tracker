@@ -77,7 +77,7 @@
    set("pulseBoards",String(ats.ats_boards_discovered??boards.length));
    set("pulseAtsJobs",String(ats.jobs_found??(ats.jobs||[]).length));
    set("atsUpdated","Last ATS scan: "+(ats.fetched_at?new Date(ats.fetched_at).toLocaleString():"not available")+" · Daily feed: "+(jobs.job_count??(jobs.jobs||[]).length)+" listings · "+((jobs.errors||[]).length)+" feed errors");
-   set("atsProviders",Object.keys(providers).length?"Providers: "+Object.entries(providers).map(([name,count])=>name+" "+count).join(" · "):"No ATS providers detected yet.");
+   set("atsProviders",Object.keys(providers).length?"Providers: "+Object.entries(providers).map(([name,count])=>name+" "+count).join(" · "):"No ATS providers detected yet.");const wl=(ats.board_status||[]).filter(b=>b.origin==="Remote-friendly watchlist");if(wl.length){const p=document.createElement("p");p.className="source-health-meta";p.textContent="Remote-friendly watchlist: "+wl.filter(b=>b.ok).length+" of "+wl.length+" boards answered · "+wl.reduce((a,b)=>a+(b.matching_jobs||0),0)+" matching remote roles";document.getElementById("atsProviders")?.insertAdjacentElement("afterend",p);}
   }).catch(error=>{set("atsUpdated",error.message);set("atsProviders","The daily job feed remains available separately when its file loads.");});
  }
 })();
