@@ -75,17 +75,34 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
 })();
 
 
-/* Multi-CV library and job-linked tailored drafts (stored locally in IndexedDB) */
+/* Multi-CV library with browser-side PDF/DOCX/TXT text extraction */
 (function(){
- const DB_NAME='careeros.cv-library.v1';
+ const DB_NAME='careeros.cv-library.v2';
  const byId=id=>document.getElementById(id);
- let db=null, items=[];
+ let db=null,items=[];
+ const MAX_FILE_SIZE=20*1024*1024;
  function openDB(){return new Promise((resolve,reject)=>{const req=indexedDB.open(DB_NAME,1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('items'))req.result.createObjectStore('items',{keyPath:'id'});};req.onsuccess=()=>{db=req.result;resolve();};req.onerror=()=>reject(req.error);});}
  function allItems(){return new Promise((resolve,reject)=>{const req=db.transaction('items','readonly').objectStore('items').getAll();req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);});}
  function saveItem(item){return new Promise((resolve,reject)=>{const req=db.transaction('items','readwrite').objectStore('items').put(item);req.onsuccess=()=>resolve();req.onerror=()=>reject(req.error);});}
  function deleteItem(id){return new Promise((resolve,reject)=>{const req=db.transaction('items','readwrite').objectStore('items').delete(id);req.onsuccess=()=>resolve();req.onerror=()=>reject(req.error);});}
- function makeId(){return (crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random());}
- function safe(value){return String(value==null?'':value).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+ function makeId(){return crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random();}
+ function safe(value){return String(value==null?'':value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+ async function extractText(file){
+  const name=file.name.toLowerCase(),buffer=await file.arrayBuffer();
+  if(name.endsWith('.txt'))return new TextDecoder('utf-8').decode(buffer);
+  if(name.endsWith('.pdf')){
+   if(!window.pdfjsLib)throw new Error('PDF reader library did not load. Check your internet connection and reload.');
+   window.pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+   const pdf=await window.pdfjsLib.getDocument({data:new Uint8Array(buffer)}).promise,parts=[];
+   for(let pageNo=1;pageNo<=pdf.numPages;pageNo++){const page=await pdf.getPage(pageNo),content=await page.getTextContent();parts.push(content.items.map(x=>x.str).join(' '));}
+   return parts.join('\n\n').trim();
+  }
+  if(name.endsWith('.docx')){
+   if(!window.mammoth)throw new Error('DOCX reader library did not load. Check your internet connection and reload.');
+   const result=await window.mammoth.extractRawText({arrayBuffer:buffer});return (result.value||'').trim();
+  }
+  throw new Error('Unsupported format. Upload PDF, DOCX, or TXT.');
+ }
  function fillSelects(){
   const jobSelect=byId('cvJob'),baseSelect=byId('cvBase');if(!jobSelect||!baseSelect)return;
   const oldJob=jobSelect.value,oldBase=baseSelect.value;
@@ -96,7 +113,7 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
  function render(){
   const library=byId('cvLibrary'),versionsBox=byId('cvVersions');if(!library||!versionsBox)return;
   const bases=items.filter(x=>x.kind==='base');
-  library.innerHTML=bases.length?bases.map(x=>'<div class="cv-file"><div class="cv-file-icon">CV</div><div class="cv-file-info"><b>'+safe(x.name)+'</b><small>'+safe(x.fileName)+' · '+Math.round(x.size/1024)+' KB</small></div><button class="cv-remove" data-cv-delete="'+safe(x.id)+'" title="Delete">×</button></div>').join(''):'<div class="empty">No CVs uploaded yet.</div>';
+  library.innerHTML=bases.length?bases.map(x=>'<div class="cv-file"><div class="cv-file-icon">CV</div><div class="cv-file-info"><b>'+safe(x.name)+'</b><small>'+safe(x.fileName)+' · '+Math.round(x.size/1024)+' KB · '+(x.text?x.text.length.toLocaleString()+' extracted characters':safe(x.extractError||'Text extraction unavailable'))+'</small></div><button class="ghost" data-cv-load="'+safe(x.id)+'" title="Load extracted text">Load</button><button class="cv-remove" data-cv-delete="'+safe(x.id)+'" title="Delete">×</button></div>').join(''):'<div class="empty">No CVs uploaded yet.</div>';
   const versions=items.filter(x=>x.kind==='tailored').sort((a,b)=>b.created-a.created);
   versionsBox.innerHTML=versions.length?versions.map(v=>{const job=jobs.find(j=>j.id===v.jobId),base=items.find(x=>x.id===v.baseId);return '<div class="cv-version"><div><b>'+safe(v.name)+'</b><small>'+safe(job?job.title+' · '+job.company:'Job not found')+' · Base: '+safe(base?base.name:'Unavailable')+'</small></div><div class="cv-version-actions"><button class="ghost" data-cv-open="'+safe(v.id)+'">Edit</button><button class="ghost" data-cv-download="'+safe(v.id)+'">Download TXT</button><button class="cv-remove" data-cv-delete="'+safe(v.id)+'">×</button></div></div>';}).join(''):'<div class="empty">No tailored CV versions yet.</div>';
   fillSelects();
@@ -104,12 +121,17 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
  async function reload(){items=await allItems();render();}
  const fileInput=byId('cvFiles');
  if(fileInput)fileInput.addEventListener('change',async function(event){
-  for(const file of Array.from(event.target.files)){
-   const isText=file.type==='text/plain'||file.name.toLowerCase().endsWith('.txt');
-   const item={id:makeId(),kind:'base',name:file.name.replace(/\.[^.]+$/,''),fileName:file.name,size:file.size,type:file.type,blob:file,text:isText?await file.text():'',created:Date.now()};
+  const files=Array.from(event.target.files||[]);event.target.value='';
+  for(const file of files){
+   const name=file.name.toLowerCase();
+   if(!/\.(pdf|docx|txt)$/.test(name)){toast(file.name+': unsupported format');continue;}
+   if(file.size>MAX_FILE_SIZE){toast(file.name+': file exceeds 20 MB');continue;}
+   const item={id:makeId(),kind:'base',name:file.name.replace(/\.[^.]+$/,''),fileName:file.name,size:file.size,type:file.type,blob:file,text:'',created:Date.now()};
+   try{item.text=await extractText(file);item.extractedAt=Date.now();if(!item.text)item.extractError='No selectable text found (scanned PDFs need OCR).';}
+   catch(error){item.extractError=error.message||'Text extraction failed.';}
    await saveItem(item);
   }
-  event.target.value='';await reload();toast('CV files added to your local library');
+  await reload();toast('CV upload finished. Check each file for extracted text.');
  });
  const baseSelect=byId('cvBase');
  if(baseSelect)baseSelect.addEventListener('change',function(){
@@ -121,8 +143,8 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
  if(loadButton)loadButton.addEventListener('click',function(){
   const item=items.find(x=>x.id===byId('cvBase').value);
   if(!item){toast('Choose a starting CV first');return;}
-  if(item.text){byId('cvDraft').value=item.text;toast('CV text loaded');}
-  else toast('Original file is saved. Paste its text into the editor to tailor it.');
+  if(item.text){byId('cvDraft').value=item.text;toast('Extracted CV text loaded');}
+  else toast(item.extractError||'No text available in this file.');
  });
  const saveButton=byId('cvSave');
  if(saveButton)saveButton.addEventListener('click',async function(){
@@ -132,17 +154,18 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
   await saveItem(version);job.cvVersionId=version.id;localStorage.setItem(KEY,JSON.stringify(jobs));await reload();toast('Tailored CV saved and linked to this job');
  });
  document.addEventListener('click',async function(event){
+  const load=event.target.closest('[data-cv-load]');
+  if(load){const item=items.find(x=>x.id===load.dataset.cvLoad);if(item){byId('cvBase').value=item.id;if(item.text){byId('cvDraft').value=item.text;byId('cvVersionName').value=item.name+' — tailored';toast('Extracted text loaded into the editor');}else toast(item.extractError||'No extracted text available.');}}
   const remove=event.target.closest('[data-cv-delete]');
   if(remove&&confirm('Delete this CV item?')){await deleteItem(remove.dataset.cvDelete);await reload();}
   const open=event.target.closest('[data-cv-open]');
   if(open){const v=items.find(x=>x.id===open.dataset.cvOpen);if(v){byId('cvJob').value=v.jobId;byId('cvBase').value=v.baseId;byId('cvVersionName').value=v.name;byId('cvDraft').value=v.text;switchPage('cvs');}}
   const download=event.target.closest('[data-cv-download]');
-  if(download){const v=items.find(x=>x.id===download.dataset.cvDownload);if(v){const blob=new Blob([v.text],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=v.name.replace(/[^a-z0-9-_ ]/gi,'_')+'.txt';a.click();URL.revokeObjectURL(url);}}
+  if(download){const v=items.find(x=>x.id===download.dataset.cvDownload);if(v){const blob=new Blob([v.text],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=v.name.replace(/[^a-z0-9-_ ]/gi,'_')+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}}
  });
  document.querySelector('[data-page="cvs"]')?.addEventListener('click',fillSelects);
  openDB().then(reload).catch(()=>toast('Local CV storage is unavailable in this browser'));
 })();
-
 
 /* Import public-feed listings into the browser-local tracker only after user action. */
 window.addEventListener("careeros:import-job", event => {
