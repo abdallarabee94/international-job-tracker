@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Discover public Greenhouse, Lever and Ashby boards from the company directory and import remote roles."""
 import concurrent.futures, json, re, time
+from html import unescape
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse, parse_qs
@@ -34,7 +35,7 @@ def role_match(title, description):
     return any(word in text for word in KEYWORDS)
 
 def board_refs(html, final_url):
-    text = html + "\n" + final_url
+    text = unescape(html).replace("\\/", "/").replace("\\u002F", "/") + "\n" + final_url
     refs = set()
     for match in re.finditer(r"https?://(?:job-boards|boards)(?:\.eu)?\.greenhouse\.io/([a-z0-9_-]+)", text, re.I):
         refs.add(("Greenhouse", match.group(1), "global"))
@@ -199,6 +200,8 @@ def fetch_smartrecruiters(slug, company):
     payload = json.loads(get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=100&offset=0")[0])
     out = []
     for item in payload.get("content", []):
+        if not role_match(item.get("name"), ""):
+            continue
         try:
             detail = json.loads(get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings/{item.get('id')}")[0])
         except Exception:
