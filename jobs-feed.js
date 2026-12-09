@@ -38,4 +38,26 @@
  $("#feedRefresh").addEventListener("click",load);$("#feedSearch").addEventListener("input",render);$("#feedFit").addEventListener("change",render);
  $("#feedList").addEventListener("click",e=>{const b=e.target.closest("[data-import]");if(!b)return;const job=records.find(x=>x.id===b.dataset.import);if(!job)return;window.dispatchEvent(new CustomEvent("careeros:import-job",{detail:job}));localStorage.setItem("careeros.imported."+job.id,"1");render();});
  load();
+ // Show real ATS discovery health separately from the daily public feed.
+ const sourceHost=document.querySelector("#sources .source-callout");
+ if(sourceHost){
+  const health=document.createElement("section");health.className="source-health panel";
+  health.innerHTML='<div class="section-kicker">AUTOMATED SOURCE MONITOR</div><h2>Company ATS scan status</h2><p class="source-health-sub">Weekly discovery of public employer career boards. Workday sites are recorded for manual review when automated access is blocked.</p><div class="source-health-grid"><div><b id="atsCompanies">—</b><small>Companies scanned</small></div><div><b id="atsBoards">—</b><small>ATS boards found</small></div><div><b id="atsJobs">—</b><small>Jobs imported from ATS</small></div><div><b id="atsErrors">—</b><small>Scan issues / blocked boards</small></div></div><p id="atsUpdated" class="source-health-meta">Loading scan status…</p><p id="atsProviders" class="source-health-meta"></p><div class="source-health-links"><a href="https://github.com/abdallarabee94/international-job-tracker/actions/workflows/scan-company-ats.yml" target="_blank" rel="noopener">Run company ATS scan ↗</a><a href="https://github.com/abdallarabee94/international-job-tracker/actions/workflows/fetch-jobs.yml" target="_blank" rel="noopener">Run daily feed refresh ↗</a></div>';
+  sourceHost.insertAdjacentElement("afterend",health);
+  const set=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=value;};
+  Promise.all([
+   fetch("data/ats_jobs.json?ts="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("ATS status unavailable");return r.json()}),
+   fetch("data/jobs.json?ts="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Job feed unavailable");return r.json()})
+  ]).then(([ats,jobs])=>{
+   const boards=Array.isArray(ats.discovered_boards)?ats.discovered_boards:[];
+   const providers=boards.reduce((a,b)=>(a[b.provider]=(a[b.provider]||0)+1,a),{});
+   const scanIssues=(ats.scan_errors||[]).length,blocked=(ats.api_errors||[]).length;
+   set("atsCompanies",String(ats.companies_scanned??"—"));
+   set("atsBoards",String(ats.ats_boards_discovered??boards.length));
+   set("atsJobs",String(ats.jobs_found??(ats.jobs||[]).length));
+   set("atsErrors",String(scanIssues+blocked));
+   set("atsUpdated","Last ATS scan: "+(ats.fetched_at?new Date(ats.fetched_at).toLocaleString():"not available")+" · Daily feed: "+(jobs.job_count??(jobs.jobs||[]).length)+" listings · "+((jobs.errors||[]).length)+" feed errors");
+   set("atsProviders",Object.keys(providers).length?"Providers: "+Object.entries(providers).map(([name,count])=>name+" "+count).join(" · "):"No ATS providers detected yet.");
+  }).catch(error=>{set("atsUpdated",error.message);set("atsProviders","The daily job feed remains available separately when its file loads.");});
+ }
 })();
