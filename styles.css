@@ -94,3 +94,58 @@ body.light .sidebar{box-shadow:5px 0 24px rgba(15,23,42,.06)}
  .panel{padding:16px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* User-selectable accent and appearance settings */
+:root{--accent:#8175f5;--accent2:#a69dff}
+.primary{background:linear-gradient(135deg,var(--accent2),var(--accent));border-color:var(--accent);box-shadow:0 6px 18px color-mix(in srgb,var(--accent) 25%,transparent)}
+.outline{border-color:var(--accent);color:var(--accent2)}
+.nav.active,.nav:hover{box-shadow:inset 3px 0 var(--accent2)}
+.hero h1 span,.page-heading h1 span,.eyebrow,.section-kicker,.text-btn,td a,.source-card a{color:var(--accent2)}
+.track i{background:linear-gradient(90deg,var(--accent),#36c6b0)}
+.brand i{background:linear-gradient(140deg,var(--accent2),var(--accent))}
+.icon-btn:focus-visible,.ghost:focus-visible,.primary:focus-visible,.nav:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 38%,transparent);outline-offset:2px}
+.appearance-panel{max-width:850px;margin-bottom:16px}
+.appearance-panel h2{margin:8px 0 18px}
+.appearance-controls{display:flex;align-items:end;gap:18px;flex-wrap:wrap}
+.appearance-controls label{display:grid;gap:8px;color:var(--muted);font-size:11px;font-weight:700;min-width:180px}
+.appearance-controls select{height:42px;border:1px solid var(--line);border-radius:10px;background:var(--surface2);color:var(--ink);padding:0 12px;font:12px "DM Sans",sans-serif}
+.appearance-controls input[type=color]{width:64px;height:42px;padding:4px;border:1px solid var(--line);border-radius:10px;background:var(--surface);cursor:pointer}
+.swatches{display:flex;align-items:center;gap:9px;padding-bottom:2px}
+.swatches button{width:25px;height:25px;border-radius:50%;border:2px solid var(--surface);outline:1px solid var(--line);background:var(--swatch);cursor:pointer;transition:transform .15s,outline .15s}
+.swatches button:nth-child(1){--swatch:#8175f5}.swatches button:nth-child(2){--swatch:#3b82f6}.swatches button:nth-child(3){--swatch:#06b6d4}.swatches button:nth-child(4){--swatch:#10b981}.swatches button:nth-child(5){--swatch:#f97316}.swatches button:nth-child(6){--swatch:#ec4899}.swatches button:nth-child(7){--swatch:#eab308}
+.swatches button:hover{transform:scale(1.12)}
+.swatches button.selected{outline:2px solid var(--accent);outline-offset:3px}
+.appearance-panel .hint{margin-bottom:0}
+body.rtl{direction:rtl;font-family:"DM Sans",Tahoma,Arial,sans-serif}
+body.rtl main{margin-left:0;margin-right:252px}
+body.rtl .sidebar{inset:0 0 0 auto;border-right:0;border-left:1px solid #26334a}
+body.rtl .nav{text-align:right}
+body.rtl .nav.active,body.rtl .nav:hover{box-shadow:inset -3px 0 var(--accent2)}
+body.rtl .brand,body.rtl .user-mini,body.rtl .target-strip,body.rtl .bottom-note{direction:rtl}
+body.rtl .page-heading,body.rtl .hero,body.rtl .panel-heading,body.rtl .header-actions,body.rtl .preference-row{direction:rtl}
+body.rtl .page-heading h1,body.rtl .page-heading p,body.rtl .hero h1,body.rtl .hero p,body.rtl .panel,body.rtl .settings{text-align:right}
+body.rtl .target-strip .active-tag{margin-left:0!important;margin-right:auto!important}
+body.rtl .searchbox{direction:rtl}
+body.rtl .filterbar select,body.rtl .formgrid select{background-position:left 13px center;padding-left:38px;padding-right:13px}
+body.rtl th,body.rtl td{text-align:right}
+body.rtl .modalhead,body.rtl .modalactions{direction:rtl}
+body.rtl .modalactions{justify-content:flex-start}
+body.rtl .table-footer{direction:rtl}
+body.rtl .preference-row span{text-align:left}
+body.rtl .swatches{direction:ltr}
+body.rtl .toast{right:auto;left:20px}
+body.rtl .hero-mark{margin-right:0;margin-left:45px}
+body.rtl .header-actions #date{margin-right:0;margin-left:8px}
+@media(max-width:1100px){
+ body.rtl main{margin-right:218px;margin-left:0}
+}
+@media(max-width:700px){
+ body.rtl main{margin:0}
+ body.rtl .sidebar{width:auto;position:static}
+ body.rtl .nav.active,body.rtl .nav:hover{box-shadow:inset 0 -2px var(--accent2)}
+ body.rtl .hero-mark{margin:0 10px 0 0}
+ body.rtl .page-heading{align-items:stretch}
+ body.rtl .header-actions{margin-right:auto;margin-left:0}
+ body.rtl .preference-row{align-items:flex-start}
+}
