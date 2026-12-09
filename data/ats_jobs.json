@@ -1,14 +1,283 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-09T18:46:56.468962+00:00",
+  "fetched_at": "2026-12-09T18:48:58.993892+00:00",
   "companies_scanned": 162,
-  "ats_boards_discovered": 0,
+  "ats_boards_discovered": 44,
   "jobs_found": 0,
   "jobs": [],
-  "discovered_boards": [],
+  "discovered_boards": [
+    {
+      "provider": "Workday",
+      "board": "ag|wd3|Airbus",
+      "region": "global",
+      "company": "Airbus"
+    },
+    {
+      "provider": "Workday",
+      "board": "bbva|wd3|es",
+      "region": "global",
+      "company": "BBVA"
+    },
+    {
+      "provider": "Workday",
+      "board": "bpinternational|wd3|bpCareers",
+      "region": "global",
+      "company": "BP"
+    },
+    {
+      "provider": "Workday",
+      "board": "canadiantirecorporation|wd3|Enterprise_External_Careers_Site",
+      "region": "global",
+      "company": "Canadian Tire"
+    },
+    {
+      "provider": "Workday",
+      "board": "cc|wd3|ChanelCareers",
+      "region": "global",
+      "company": "Chanel"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|EU_Theory",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|corporate_us_HelmutLang",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|graduates_au_Uniqlo",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|graduates_eu_Uniqlo",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|graduates_hk_Theory",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarter_roles_au_Uniqlo",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarter_roles_india_Uniqlo",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarter_roles_vn_Uniqlo",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_eu_Uniqlo",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_hk_GU",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_hk_Theory",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_hkm_Uniqlo",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_id_Uniqlo",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_my_Uniqlo",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_ph_Uniqlo",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_sg_Uniqlo",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_th_Uniqlo",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_us_FastRetailing",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_us_GU",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_useu_JBrand",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|retail_us_GU",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|retail_us_Theory",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|store_staff_au_Uniqlo",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|store_staff_eu_Uniqlo",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fastretailing|wd3|store_staff_hk_Theory",
+      "region": "global",
+      "company": "Uniqlo"
+    },
+    {
+      "provider": "Workday",
+      "board": "fiskars|wd3|FiskarsGroup",
+      "region": "global",
+      "company": "Fiskars"
+    },
+    {
+      "provider": "Workday",
+      "board": "kone|wd3|Careers",
+      "region": "global",
+      "company": "KONE"
+    },
+    {
+      "provider": "Workday",
+      "board": "lego|wd103|LEGO_External",
+      "region": "global",
+      "company": "LEGO"
+    },
+    {
+      "provider": "Workday",
+      "board": "lindtspruengli|wd103|LindtSpruengliGroupCareers",
+      "region": "global",
+      "company": "Lindt"
+    },
+    {
+      "provider": "Workday",
+      "board": "metsagroup|wd103|MetsaGroup_Careers",
+      "region": "global",
+      "company": "Metsa"
+    },
+    {
+      "provider": "Workday",
+      "board": "mufgub|wd3|MUFG-Careers",
+      "region": "global",
+      "company": "MUFG"
+    },
+    {
+      "provider": "Workday",
+      "board": "nike|wd1|nke",
+      "region": "global",
+      "company": "Nike"
+    },
+    {
+      "provider": "Workday",
+      "board": "nike|wd1|nke2",
+      "region": "global",
+      "company": "Nike"
+    },
+    {
+      "provider": "Workday",
+      "board": "novartis|wd3|Novartis_Careers",
+      "region": "global",
+      "company": "Novartis"
+    },
+    {
+      "provider": "Workday",
+      "board": "santander|wd3|SantanderCareers",
+      "region": "global",
+      "company": "Santander"
+    },
+    {
+      "provider": "Workday",
+      "board": "sec|wd3|Samsung_Careers",
+      "region": "global",
+      "company": "Samsung"
+    },
+    {
+      "provider": "Workday",
+      "board": "td|wd3|TD_Bank_Careers",
+      "region": "global",
+      "company": "TD Bank"
+    },
+    {
+      "provider": "Workday",
+      "board": "toyota|wd503|TMNA",
+      "region": "global",
+      "company": "Toyota"
+    },
+    {
+      "provider": "Workday",
+      "board": "unilever|wd3|Unilever_Experienced_Professionals",
+      "region": "global",
+      "company": "Unilever"
+    }
+  ],
   "scan_errors": [
     {
       "company": "Saudi Aramco",
+      "error": "The read operation timed out"
+    },
+    {
+      "company": "Maersk",
       "error": "The read operation timed out"
     },
     {
@@ -17,10 +286,6 @@
     },
     {
       "company": "Orsted",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "company": "TSMC",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -54,6 +319,10 @@
     {
       "company": "Electrolux",
       "error": "The read operation timed out"
+    },
+    {
+      "company": "Skanska",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "company": "Nestle",
@@ -92,6 +361,14 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "company": "Dior",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "EDF",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "company": "LG",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -120,5 +397,264 @@
       "error": "HTTP Error 403: Forbidden"
     }
   ],
-  "api_errors": []
+  "api_errors": [
+    {
+      "company": "Airbus",
+      "provider": "Workday",
+      "board": "ag|wd3|Airbus",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "BBVA",
+      "provider": "Workday",
+      "board": "bbva|wd3|es",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "BP",
+      "provider": "Workday",
+      "board": "bpinternational|wd3|bpCareers",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Canadian Tire",
+      "provider": "Workday",
+      "board": "canadiantirecorporation|wd3|Enterprise_External_Careers_Site",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Chanel",
+      "provider": "Workday",
+      "board": "cc|wd3|ChanelCareers",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|EU_Theory",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|corporate_us_HelmutLang",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|graduates_au_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|graduates_eu_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|graduates_hk_Theory",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarter_roles_au_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarter_roles_india_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarter_roles_vn_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_eu_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_hk_GU",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_hk_Theory",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_hkm_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_id_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_my_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_ph_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_sg_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_th_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_us_FastRetailing",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_us_GU",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_useu_JBrand",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|retail_us_GU",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|retail_us_Theory",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|store_staff_au_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|store_staff_eu_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|store_staff_hk_Theory",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Fiskars",
+      "provider": "Workday",
+      "board": "fiskars|wd3|FiskarsGroup",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "KONE",
+      "provider": "Workday",
+      "board": "kone|wd3|Careers",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "LEGO",
+      "provider": "Workday",
+      "board": "lego|wd103|LEGO_External",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Lindt",
+      "provider": "Workday",
+      "board": "lindtspruengli|wd103|LindtSpruengliGroupCareers",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Metsa",
+      "provider": "Workday",
+      "board": "metsagroup|wd103|MetsaGroup_Careers",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "MUFG",
+      "provider": "Workday",
+      "board": "mufgub|wd3|MUFG-Careers",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Nike",
+      "provider": "Workday",
+      "board": "nike|wd1|nke",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Nike",
+      "provider": "Workday",
+      "board": "nike|wd1|nke2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Novartis",
+      "provider": "Workday",
+      "board": "novartis|wd3|Novartis_Careers",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Santander",
+      "provider": "Workday",
+      "board": "santander|wd3|SantanderCareers",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Samsung",
+      "provider": "Workday",
+      "board": "sec|wd3|Samsung_Careers",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "TD Bank",
+      "provider": "Workday",
+      "board": "td|wd3|TD_Bank_Careers",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Unilever",
+      "provider": "Workday",
+      "board": "unilever|wd3|Unilever_Experienced_Professionals",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
