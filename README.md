@@ -31,10 +31,10 @@ Then visit http://localhost:8000.
 4. Find the public URL in Settings → Pages.
 
 ## Scope and safety
-This MVP is a tracker, **not a live job scraper** and it does not submit applications. Add only genuine job postings and keep the original employer/ATS URL. Do not mark a job qualified unless its original listing confirms all target criteria. Job and application data is stored in localStorage; CV files and tailored drafts are stored in IndexedDB in the current browser. Neither syncs between devices. Uploaded CVs are not sent to a server. PDF/DOCX files are preserved as originals, but their text is not automatically extracted in this MVP; paste the CV text into the editor to tailor it. Tailored drafts currently download as TXT. Never store passwords, API keys, passport details, or sensitive application documents in this public repository.
+The site includes a scheduled public-feed importer for Remotive and Remote OK (refreshed once daily by GitHub Actions). It filters by target job-family keywords, preserves original listing links and source attribution, normalizes clearly stated USD salaries where possible, and labels country/salary uncertainty instead of treating it as eligible. It does not scrape employer websites or guarantee every vacancy is current. It does not submit applications. Add only genuine job postings and keep the original employer/ATS URL. Do not mark a job qualified unless its original listing confirms all target criteria. Job and application data is stored in localStorage; CV files and tailored drafts are stored in IndexedDB in the current browser. Neither syncs between devices. Uploaded CVs are not sent to a server. PDF/DOCX files are preserved as originals, but their text is not automatically extracted in this MVP; paste the CV text into the editor to tailor it. Tailored drafts currently download as TXT. Never store passwords, API keys, passport details, or sensitive application documents in this public repository.
 
 ## Planned next steps
-- Verified job-source ingestion and duplicate detection.
+- Expand verified job-source ingestion to additional providers and employer ATS feeds.
 - CV/job-description matching with evidence.
 - Automatic PDF/DOCX text extraction and polished DOCX/PDF export.\n- AI-assisted job-to-CV matching and evidence-based tailoring suggestions.
 - Secure backend and cross-device synchronization.
