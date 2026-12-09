@@ -4,6 +4,7 @@ on:
     branches: ["main"]
     paths:
       - ".github/workflows/fetch-jobs.yml"
+      - "scripts/fetch_jobs.py"
   schedule:
     - cron: "17 5 * * *"
   workflow_dispatch:
