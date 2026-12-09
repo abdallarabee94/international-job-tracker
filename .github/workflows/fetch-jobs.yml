@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - 'scripts/fetch_jobs.py'
+      - 'scripts/fetch_ats_jobs.py'
+      - 'data/companies.json'
       - 'data/curated_jobs.json'
       - '.github/workflows/fetch-jobs.yml'
   schedule:
@@ -23,6 +25,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Discover company ATS boards and fetch published jobs
+        run: python scripts/fetch_ats_jobs.py
       - name: Fetch and normalize public listings
         run: python scripts/fetch_jobs.py
       - name: Commit refreshed feed
