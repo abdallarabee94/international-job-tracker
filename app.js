@@ -136,3 +136,20 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
  document.querySelector('[data-page="cvs"]')?.addEventListener('click',fillSelects);
  openDB().then(reload).catch(()=>toast('Local CV storage is unavailable in this browser'));
 })();
+
+
+/* Import public-feed listings into the browser-local tracker only after user action. */
+window.addEventListener("careeros:import-job", event => {
+ const item=event.detail||{};
+ if(!item.url||jobs.some(j=>j.url===item.url)){toast("This listing is already in your tracker");return;}
+ jobs.unshift({
+  id:crypto.randomUUID?.()||String(Date.now()),title:item.title||"Untitled role",
+  company:item.company||"Unknown company",location:item.location||"Remote",
+  salary:item.salary_monthly_usd?Number(item.salary_monthly_usd):"",
+  work:item.work||"Unverified",eligibility:item.eligibility||"Unverified",
+  status:"Saved",url:item.url,source:item.source||"",
+  publishedAt:item.published_at||"",created:Date.now(),
+  notes:["Imported from "+(item.source||"public job feed"),"Published salary: "+(item.salary_text||"not supplied"),item.description_excerpt||""].filter(Boolean).join(" · ")
+ });
+ persist();toast("Listing added to your tracker");
+});
