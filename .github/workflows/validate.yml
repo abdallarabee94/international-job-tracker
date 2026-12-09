@@ -12,24 +12,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: "22"
       - name: Check JavaScript syntax
         run: |
           node --check app.js
           node --check jobs-feed.js
+          node --check applications.js
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Compile Python scripts
         run: python -m py_compile scripts/*.py
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
       - name: Validate JSON data
         run: |
           python -m json.tool data/companies.json > /dev/null
           python -m json.tool data/jobs.json > /dev/null
           python -m json.tool data/ats_jobs.json > /dev/null
           python -m json.tool data/curated_jobs.json > /dev/null
+          for f in data/job_history.json data/daily_summary.json; do [ -f "$f" ] && python -m json.tool "$f" > /dev/null; done; true

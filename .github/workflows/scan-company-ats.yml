@@ -1,26 +1,20 @@
-name: Scan company ATS boards
+name: Scan company ATS boards (manual)
 on:
-  push:
-    paths:
-      - 'scripts/fetch_ats_jobs.py'
-      - 'data/companies.json'
-      - '.github/workflows/scan-company-ats.yml'
-  schedule:
-    - cron: "23 6 * * *"
+  # Scheduled runs happen in daily-pipeline.yml (08:00 Cairo). Use this for a manual refresh.
   workflow_dispatch:
 permissions:
   contents: write
 concurrency:
-  group: company-ats-scan
-  cancel-in-progress: true
+  group: daily-pipeline
+  cancel-in-progress: false
 jobs:
   scan:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Discover public company ATS boards
