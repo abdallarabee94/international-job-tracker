@@ -104,6 +104,14 @@ def main():
     for name,fn in (("Remotive",fetch_remotive),("Remote OK",fetch_remoteok),("Jobicy",fetch_jobicy)):
         try: jobs.extend(fn())
         except Exception as exc: errors.append({"source":name,"error":str(exc)[:240]})
+    # Public ATS jobs discovered from the 162-company directory.
+    ats_path = ROOT / "data" / "ats_jobs.json"
+    if ats_path.exists():
+        try:
+            ats_payload = json.loads(ats_path.read_text(encoding="utf-8"))
+            jobs.extend(ats_payload.get("jobs", []))
+        except Exception as exc:
+            errors.append({"source":"Company ATS feeds","error":str(exc)[:240]})
     # Curated employer/ATS listings are maintained separately so daily feed refreshes never erase them.
     curated_path = ROOT / "data" / "curated_jobs.json"
     if curated_path.exists():
