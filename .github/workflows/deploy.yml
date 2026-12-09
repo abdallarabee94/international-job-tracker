@@ -26,6 +26,8 @@ jobs:
         with:
           path: .
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Wait for artifact registration
+        run: sleep 12
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
