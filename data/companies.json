@@ -1,0 +1,979 @@
+{
+  "source": "companies-162-18-countries-674dc529.pdf",
+  "total": 162,
+  "countryCount": 18,
+  "companies": [
+    {
+      "id": 1,
+      "name": "Saudi Aramco",
+      "country": "Saudi Arabia",
+      "careersUrl": "https://www.aramco.com/en/careers"
+    },
+    {
+      "id": 2,
+      "name": "SABIC",
+      "country": "Saudi Arabia",
+      "careersUrl": "https://jobs.sabic.com"
+    },
+    {
+      "id": 3,
+      "name": "stc",
+      "country": "Saudi Arabia",
+      "careersUrl": "https://careers.stc.com.sa"
+    },
+    {
+      "id": 4,
+      "name": "Al Rajhi Bank",
+      "country": "Saudi Arabia",
+      "careersUrl": "https://www.alrajhibank.com.sa/en/careers"
+    },
+    {
+      "id": 5,
+      "name": "Saudia",
+      "country": "Saudi Arabia",
+      "careersUrl": "https://careers.saudia.com"
+    },
+    {
+      "id": 6,
+      "name": "Almarai",
+      "country": "Saudi Arabia",
+      "careersUrl": "https://www.almarai.com/en/careers"
+    },
+    {
+      "id": 7,
+      "name": "Ma'aden",
+      "country": "Saudi Arabia",
+      "careersUrl": "https://careers.maaden.com/gb/en/home"
+    },
+    {
+      "id": 8,
+      "name": "ACWA Power",
+      "country": "Saudi Arabia",
+      "careersUrl": "https://careers.acwapower.com/viewalljobs"
+    },
+    {
+      "id": 9,
+      "name": "Roshn",
+      "country": "Saudi Arabia",
+      "careersUrl": "https://www.roshn.sa/en/careers"
+    },
+    {
+      "id": 10,
+      "name": "RBC",
+      "country": "Canada",
+      "careersUrl": "https://jobs.rbc.com"
+    },
+    {
+      "id": 11,
+      "name": "TD Bank",
+      "country": "Canada",
+      "careersUrl": "https://careers.td.com"
+    },
+    {
+      "id": 12,
+      "name": "Scotiabank",
+      "country": "Canada",
+      "careersUrl": "https://www.scotiabank.com/careers/en/careers.html"
+    },
+    {
+      "id": 13,
+      "name": "Shopify",
+      "country": "Canada",
+      "careersUrl": "https://www.shopify.com/careers"
+    },
+    {
+      "id": 14,
+      "name": "Bombardier",
+      "country": "Canada",
+      "careersUrl": "https://bombardier.com/en/careers"
+    },
+    {
+      "id": 15,
+      "name": "Cirque du Soleil",
+      "country": "Canada",
+      "careersUrl": "https://www.cirquedusoleil.com/careers"
+    },
+    {
+      "id": 16,
+      "name": "Lululemon",
+      "country": "Canada",
+      "careersUrl": "https://careers.lululemon.com"
+    },
+    {
+      "id": 17,
+      "name": "Canadian Tire",
+      "country": "Canada",
+      "careersUrl": "https://corp.canadiantire.ca/careers"
+    },
+    {
+      "id": 18,
+      "name": "Tim Hortons",
+      "country": "Canada",
+      "careersUrl": "https://www.careers.timhortons.ca/en-CA"
+    },
+    {
+      "id": 19,
+      "name": "LEGO",
+      "country": "Denmark",
+      "careersUrl": "https://www.lego.com/en-us/careers"
+    },
+    {
+      "id": 20,
+      "name": "Novo Nordisk",
+      "country": "Denmark",
+      "careersUrl": "https://www.novonordisk.com/careers.html"
+    },
+    {
+      "id": 21,
+      "name": "Maersk",
+      "country": "Denmark",
+      "careersUrl": "https://www.maersk.com/careers"
+    },
+    {
+      "id": 22,
+      "name": "Carlsberg",
+      "country": "Denmark",
+      "careersUrl": "https://www.carlsberggroup.com/careers"
+    },
+    {
+      "id": 23,
+      "name": "Arla",
+      "country": "Denmark",
+      "careersUrl": "https://careers.arla.com"
+    },
+    {
+      "id": 24,
+      "name": "Vestas",
+      "country": "Denmark",
+      "careersUrl": "https://www.vestas.com/en/careers"
+    },
+    {
+      "id": 25,
+      "name": "Bang & Olufsen",
+      "country": "Denmark",
+      "careersUrl": "https://www.bang-olufsen.com/en/int/story/careers"
+    },
+    {
+      "id": 26,
+      "name": "Orsted",
+      "country": "Denmark",
+      "careersUrl": "https://orsted.com/en/careers"
+    },
+    {
+      "id": 27,
+      "name": "Danske Bank",
+      "country": "Denmark",
+      "careersUrl": "https://danskebank.com/careers"
+    },
+    {
+      "id": 28,
+      "name": "TSMC",
+      "country": "Taiwan",
+      "careersUrl": "https://careers.tsmc.com"
+    },
+    {
+      "id": 29,
+      "name": "Foxconn",
+      "country": "Taiwan",
+      "careersUrl": "https://recruit.foxconn.com/isite-web/mbMain.changeLang.do?selLang=EN"
+    },
+    {
+      "id": 30,
+      "name": "ASUS",
+      "country": "Taiwan",
+      "careersUrl": "https://careers.asus.com"
+    },
+    {
+      "id": 31,
+      "name": "Acer",
+      "country": "Taiwan",
+      "careersUrl": "https://careers.acer.com"
+    },
+    {
+      "id": 32,
+      "name": "Pegatron",
+      "country": "Taiwan",
+      "careersUrl": "https://pegaservice-japan.pegatroncorp.com/static/PJHomePage/en/recruitment/job-list.html"
+    },
+    {
+      "id": 33,
+      "name": "MediaTek",
+      "country": "Taiwan",
+      "careersUrl": "https://i.mediatek.com/join-the-team"
+    },
+    {
+      "id": 34,
+      "name": "HTC",
+      "country": "Taiwan",
+      "careersUrl": "https://careers.htc.com"
+    },
+    {
+      "id": 35,
+      "name": "Giant",
+      "country": "Taiwan",
+      "careersUrl": "https://www.giant-bicycles.com/us/job-openings"
+    },
+    {
+      "id": 36,
+      "name": "EVA Air",
+      "country": "Taiwan",
+      "careersUrl": "https://www.evaair.com/en-global/about-eva-air/careers"
+    },
+    {
+      "id": 37,
+      "name": "Tata",
+      "country": "India",
+      "careersUrl": "https://www.tata.com/careers"
+    },
+    {
+      "id": 38,
+      "name": "Reliance",
+      "country": "India",
+      "careersUrl": "https://www.ril.com/careers"
+    },
+    {
+      "id": 39,
+      "name": "Infosys",
+      "country": "India",
+      "careersUrl": "https://www.infosys.com/careers"
+    },
+    {
+      "id": 40,
+      "name": "HCLTech",
+      "country": "India",
+      "careersUrl": "https://www.hcltech.com/en-us/careers/all-career-opportunities"
+    },
+    {
+      "id": 41,
+      "name": "Wipro",
+      "country": "India",
+      "careersUrl": "https://careers.wipro.com"
+    },
+    {
+      "id": 42,
+      "name": "Airtel",
+      "country": "India",
+      "careersUrl": "https://www.airtel.in/about/careers"
+    },
+    {
+      "id": 43,
+      "name": "SBI",
+      "country": "India",
+      "careersUrl": "https://sbi.co.in/web/careers"
+    },
+    {
+      "id": 44,
+      "name": "Adani",
+      "country": "India",
+      "careersUrl": "https://www.adani.com/careers"
+    },
+    {
+      "id": 45,
+      "name": "Mahindra",
+      "country": "India",
+      "careersUrl": "https://www.mahindra.com/careers"
+    },
+    {
+      "id": 46,
+      "name": "Inditex",
+      "country": "Spain",
+      "careersUrl": "https://www.inditex.com/itxcomweb/en/careers"
+    },
+    {
+      "id": 47,
+      "name": "SEAT",
+      "country": "Spain",
+      "careersUrl": "https://www.seat.com/company/human-resources/overview"
+    },
+    {
+      "id": 48,
+      "name": "Iberia",
+      "country": "Spain",
+      "careersUrl": "https://grupo.iberia.com/jobs"
+    },
+    {
+      "id": 49,
+      "name": "Telefonica",
+      "country": "Spain",
+      "careersUrl": "https://www.telefonica.com/en/employment"
+    },
+    {
+      "id": 50,
+      "name": "Santander",
+      "country": "Spain",
+      "careersUrl": "https://www.santander.com/en/careers"
+    },
+    {
+      "id": 51,
+      "name": "BBVA",
+      "country": "Spain",
+      "careersUrl": "https://www.bbva.com/en/careers"
+    },
+    {
+      "id": 52,
+      "name": "Mapfre",
+      "country": "Spain",
+      "careersUrl": "https://www.mapfre.com/en/careers"
+    },
+    {
+      "id": 53,
+      "name": "Melia Hotels",
+      "country": "Spain",
+      "careersUrl": "https://careers.melia.com"
+    },
+    {
+      "id": 54,
+      "name": "DIA",
+      "country": "Spain",
+      "careersUrl": "https://diacorporate.com/en/people-team-dia"
+    },
+    {
+      "id": 55,
+      "name": "Nokia",
+      "country": "Finland",
+      "careersUrl": "https://www.nokia.com/careers"
+    },
+    {
+      "id": 56,
+      "name": "KONE",
+      "country": "Finland",
+      "careersUrl": "https://www.kone.com/en/careers"
+    },
+    {
+      "id": 57,
+      "name": "Supercell",
+      "country": "Finland",
+      "careersUrl": "https://supercell.com/en/careers"
+    },
+    {
+      "id": 58,
+      "name": "Metso",
+      "country": "Finland",
+      "careersUrl": "https://www.metso.com/careers"
+    },
+    {
+      "id": 59,
+      "name": "Neste",
+      "country": "Finland",
+      "careersUrl": "https://www.neste.com/careers"
+    },
+    {
+      "id": 60,
+      "name": "Marimekko",
+      "country": "Finland",
+      "careersUrl": "https://careers.marimekko.com"
+    },
+    {
+      "id": 61,
+      "name": "Fiskars",
+      "country": "Finland",
+      "careersUrl": "https://www.fiskarsgroup.com/careers"
+    },
+    {
+      "id": 62,
+      "name": "Valio",
+      "country": "Finland",
+      "careersUrl": "https://www.valio.com/careers"
+    },
+    {
+      "id": 63,
+      "name": "Metsa",
+      "country": "Finland",
+      "careersUrl": "https://www.metsagroup.com/careers"
+    },
+    {
+      "id": 64,
+      "name": "IKEA",
+      "country": "Sweden",
+      "careersUrl": "https://jobs.ikea.com/en/search_jobs"
+    },
+    {
+      "id": 65,
+      "name": "Volvo",
+      "country": "Sweden",
+      "careersUrl": "https://www.volvogroup.com/en/careers.html"
+    },
+    {
+      "id": 66,
+      "name": "H&M",
+      "country": "Sweden",
+      "careersUrl": "https://career.hm.com"
+    },
+    {
+      "id": 67,
+      "name": "Ericsson",
+      "country": "Sweden",
+      "careersUrl": "https://www.ericsson.com/en/careers"
+    },
+    {
+      "id": 68,
+      "name": "Spotify",
+      "country": "Sweden",
+      "careersUrl": "https://www.lifeatspotify.com"
+    },
+    {
+      "id": 69,
+      "name": "Electrolux",
+      "country": "Sweden",
+      "careersUrl": "https://career.electroluxgroup.com/global/en/home"
+    },
+    {
+      "id": 70,
+      "name": "Skanska",
+      "country": "Sweden",
+      "careersUrl": "https://www.skanska.com/careers"
+    },
+    {
+      "id": 71,
+      "name": "Tetra Pak",
+      "country": "Sweden",
+      "careersUrl": "https://www.tetrapak.com/careers"
+    },
+    {
+      "id": 72,
+      "name": "SKF",
+      "country": "Sweden",
+      "careersUrl": "https://career.skf.com"
+    },
+    {
+      "id": 73,
+      "name": "Nestle",
+      "country": "Switzerland",
+      "careersUrl": "https://www.nestle.com/jobs"
+    },
+    {
+      "id": 74,
+      "name": "Rolex",
+      "country": "Switzerland",
+      "careersUrl": "https://www.carrieres-rolex.com"
+    },
+    {
+      "id": 75,
+      "name": "Swatch",
+      "country": "Switzerland",
+      "careersUrl": "https://www.swatchgroup.com/en/careers-swatch-group"
+    },
+    {
+      "id": 76,
+      "name": "Novartis",
+      "country": "Switzerland",
+      "careersUrl": "https://www.novartis.com/careers"
+    },
+    {
+      "id": 77,
+      "name": "Roche",
+      "country": "Switzerland",
+      "careersUrl": "https://careers.roche.com"
+    },
+    {
+      "id": 78,
+      "name": "UBS",
+      "country": "Switzerland",
+      "careersUrl": "https://www.ubs.com/global/en/careers.html"
+    },
+    {
+      "id": 79,
+      "name": "Lindt",
+      "country": "Switzerland",
+      "careersUrl": "https://www.lindt-spruengli.com/careers"
+    },
+    {
+      "id": 80,
+      "name": "Omega",
+      "country": "Switzerland",
+      "careersUrl": "https://www.omegawatches.com/en-us/careers"
+    },
+    {
+      "id": 81,
+      "name": "Chopard",
+      "country": "Switzerland",
+      "careersUrl": "https://www.chopard.com/en-us/careers.html"
+    },
+    {
+      "id": 82,
+      "name": "Ferrari",
+      "country": "Italy",
+      "careersUrl": "https://jobs.ferrari.com"
+    },
+    {
+      "id": 83,
+      "name": "Lamborghini",
+      "country": "Italy",
+      "careersUrl": "https://www.lamborghini.com/en-en/careers"
+    },
+    {
+      "id": 84,
+      "name": "Gucci",
+      "country": "Italy",
+      "careersUrl": "https://careers.gucci.com"
+    },
+    {
+      "id": 85,
+      "name": "Prada",
+      "country": "Italy",
+      "careersUrl": "https://jobs.pradagroup.com"
+    },
+    {
+      "id": 86,
+      "name": "Versace",
+      "country": "Italy",
+      "careersUrl": "https://www.versace.com/us/en/about-us/careers.html"
+    },
+    {
+      "id": 87,
+      "name": "Fiat",
+      "country": "Italy",
+      "careersUrl": "https://www.stellantis.com/en/careers"
+    },
+    {
+      "id": 88,
+      "name": "Pirelli",
+      "country": "Italy",
+      "careersUrl": "https://jobs.pirelli.com"
+    },
+    {
+      "id": 89,
+      "name": "Lavazza",
+      "country": "Italy",
+      "careersUrl": "https://jobs.lavazza.com"
+    },
+    {
+      "id": 90,
+      "name": "Eni",
+      "country": "Italy",
+      "careersUrl": "https://www.eni.com/en-IT/careers.html"
+    },
+    {
+      "id": 91,
+      "name": "Philips",
+      "country": "Netherlands",
+      "careersUrl": "https://www.careers.philips.com"
+    },
+    {
+      "id": 92,
+      "name": "ASML",
+      "country": "Netherlands",
+      "careersUrl": "https://www.asml.com/en/careers"
+    },
+    {
+      "id": 93,
+      "name": "ING",
+      "country": "Netherlands",
+      "careersUrl": "https://www.ing.jobs"
+    },
+    {
+      "id": 94,
+      "name": "Heineken",
+      "country": "Netherlands",
+      "careersUrl": "https://careers.theheinekencompany.com"
+    },
+    {
+      "id": 95,
+      "name": "KPN",
+      "country": "Netherlands",
+      "careersUrl": "https://jobs.kpn.com"
+    },
+    {
+      "id": 96,
+      "name": "NXP",
+      "country": "Netherlands",
+      "careersUrl": "https://www.nxp.com/company/about-nxp/careers"
+    },
+    {
+      "id": 97,
+      "name": "Ahold Delhaize",
+      "country": "Netherlands",
+      "careersUrl": "https://www.aholddelhaize.com/careers"
+    },
+    {
+      "id": 98,
+      "name": "AkzoNobel",
+      "country": "Netherlands",
+      "careersUrl": "https://www.akzonobel.com/en/careers"
+    },
+    {
+      "id": 99,
+      "name": "Shell",
+      "country": "Netherlands",
+      "careersUrl": "https://www.shell.com/careers.html"
+    },
+    {
+      "id": 100,
+      "name": "Rolls-Royce",
+      "country": "United Kingdom",
+      "careersUrl": "https://careers.rolls-royce.com/en/jobs"
+    },
+    {
+      "id": 101,
+      "name": "Bentley",
+      "country": "United Kingdom",
+      "careersUrl": "https://www.bentleymotors.com/en/about-bentley/careers.html"
+    },
+    {
+      "id": 102,
+      "name": "Burberry",
+      "country": "United Kingdom",
+      "careersUrl": "https://www.burberryplc.com/en/careers.html"
+    },
+    {
+      "id": 103,
+      "name": "Dyson",
+      "country": "United Kingdom",
+      "careersUrl": "https://careers.dyson.com"
+    },
+    {
+      "id": 104,
+      "name": "HSBC",
+      "country": "United Kingdom",
+      "careersUrl": "https://www.hsbc.com/careers"
+    },
+    {
+      "id": 105,
+      "name": "Unilever",
+      "country": "United Kingdom",
+      "careersUrl": "https://careers.unilever.com"
+    },
+    {
+      "id": 106,
+      "name": "AstraZeneca",
+      "country": "United Kingdom",
+      "careersUrl": "https://careers.astrazeneca.com"
+    },
+    {
+      "id": 107,
+      "name": "BP",
+      "country": "United Kingdom",
+      "careersUrl": "https://careers.bp.com"
+    },
+    {
+      "id": 108,
+      "name": "Vodafone",
+      "country": "United Kingdom",
+      "careersUrl": "https://careers.vodafone.com"
+    },
+    {
+      "id": 109,
+      "name": "Louis Vuitton",
+      "country": "France",
+      "careersUrl": "https://www.lvmh.com/en/join-us"
+    },
+    {
+      "id": 110,
+      "name": "Chanel",
+      "country": "France",
+      "careersUrl": "https://www.chanel.com/us/careers"
+    },
+    {
+      "id": 111,
+      "name": "Hermes",
+      "country": "France",
+      "careersUrl": "https://www.hermes.com/us/en/content/221096-join-hermes"
+    },
+    {
+      "id": 112,
+      "name": "Dior",
+      "country": "France",
+      "careersUrl": "https://www.dior.com/carrieres/index.html"
+    },
+    {
+      "id": 113,
+      "name": "L'Oreal",
+      "country": "France",
+      "careersUrl": "https://careers.loreal.com"
+    },
+    {
+      "id": 114,
+      "name": "Renault",
+      "country": "France",
+      "careersUrl": "https://www.renaultgroup.com/en/careers"
+    },
+    {
+      "id": 115,
+      "name": "Airbus",
+      "country": "France",
+      "careersUrl": "https://www.airbus.com/en/careers"
+    },
+    {
+      "id": 116,
+      "name": "Danone",
+      "country": "France",
+      "careersUrl": "https://www.danone.com/careers.html"
+    },
+    {
+      "id": 117,
+      "name": "EDF",
+      "country": "France",
+      "careersUrl": "https://www.edf.fr/edf-recrute"
+    },
+    {
+      "id": 118,
+      "name": "Samsung",
+      "country": "South Korea",
+      "careersUrl": "https://www.samsung.com/us/careers"
+    },
+    {
+      "id": 119,
+      "name": "Hyundai",
+      "country": "South Korea",
+      "careersUrl": "https://talent.hyundai.com/main/main.hc"
+    },
+    {
+      "id": 120,
+      "name": "LG",
+      "country": "South Korea",
+      "careersUrl": "https://www.lg.com/global/careers"
+    },
+    {
+      "id": 121,
+      "name": "Kia",
+      "country": "South Korea",
+      "careersUrl": "https://career.kia.com/eng/main/main.kc"
+    },
+    {
+      "id": 122,
+      "name": "SK hynix",
+      "country": "South Korea",
+      "careersUrl": "https://talent.skhynix.com/hub/en/apply/job"
+    },
+    {
+      "id": 123,
+      "name": "Naver",
+      "country": "South Korea",
+      "careersUrl": "https://recruit.navercorp.com"
+    },
+    {
+      "id": 124,
+      "name": "CJ",
+      "country": "South Korea",
+      "careersUrl": "https://www.cj.net/en/careers"
+    },
+    {
+      "id": 125,
+      "name": "Lotte",
+      "country": "South Korea",
+      "careersUrl": "https://recruit.lotte.co.kr"
+    },
+    {
+      "id": 126,
+      "name": "Kakao",
+      "country": "South Korea",
+      "careersUrl": "https://careers.kakao.com"
+    },
+    {
+      "id": 127,
+      "name": "Mercedes-Benz",
+      "country": "Germany",
+      "careersUrl": "https://group.mercedes-benz.com/careers"
+    },
+    {
+      "id": 128,
+      "name": "BMW",
+      "country": "Germany",
+      "careersUrl": "https://www.bmwgroup.jobs"
+    },
+    {
+      "id": 129,
+      "name": "Volkswagen",
+      "country": "Germany",
+      "careersUrl": "https://www.volkswagen-careers.com"
+    },
+    {
+      "id": 130,
+      "name": "Porsche",
+      "country": "Germany",
+      "careersUrl": "https://www.porsche.com/international/aboutporsche/jobs"
+    },
+    {
+      "id": 131,
+      "name": "Adidas",
+      "country": "Germany",
+      "careersUrl": "https://careers.adidas-group.com"
+    },
+    {
+      "id": 132,
+      "name": "Bosch",
+      "country": "Germany",
+      "careersUrl": "https://www.bosch.com/careers"
+    },
+    {
+      "id": 133,
+      "name": "Siemens",
+      "country": "Germany",
+      "careersUrl": "https://www.siemens.com/global/en/company/jobs.html"
+    },
+    {
+      "id": 134,
+      "name": "SAP",
+      "country": "Germany",
+      "careersUrl": "https://jobs.sap.com/en"
+    },
+    {
+      "id": 135,
+      "name": "DHL",
+      "country": "Germany",
+      "careersUrl": "https://careers.dhl.com"
+    },
+    {
+      "id": 136,
+      "name": "Toyota",
+      "country": "Japan",
+      "careersUrl": "https://www.toyota.com/careers"
+    },
+    {
+      "id": 137,
+      "name": "Sony",
+      "country": "Japan",
+      "careersUrl": "https://www.sony.com/en/SonyInfo/Careers"
+    },
+    {
+      "id": 138,
+      "name": "Nintendo",
+      "country": "Japan",
+      "careersUrl": "https://careers.nintendo.com"
+    },
+    {
+      "id": 139,
+      "name": "Honda",
+      "country": "Japan",
+      "careersUrl": "https://global.honda/jp/jobs"
+    },
+    {
+      "id": 140,
+      "name": "Canon",
+      "country": "Japan",
+      "careersUrl": "https://global.canon/ja/employ"
+    },
+    {
+      "id": 141,
+      "name": "Panasonic",
+      "country": "Japan",
+      "careersUrl": "https://holdings.panasonic/global/corporate/careers.html"
+    },
+    {
+      "id": 142,
+      "name": "Uniqlo",
+      "country": "Japan",
+      "careersUrl": "https://www.fastretailing.com/employment/en"
+    },
+    {
+      "id": 143,
+      "name": "ASICS",
+      "country": "Japan",
+      "careersUrl": "https://corp.asics.com/career"
+    },
+    {
+      "id": 144,
+      "name": "MUFG",
+      "country": "Japan",
+      "careersUrl": "https://www.mufg.jp/english/careers"
+    },
+    {
+      "id": 145,
+      "name": "Huawei",
+      "country": "China",
+      "careersUrl": "https://career.huawei.com/en"
+    },
+    {
+      "id": 146,
+      "name": "Alibaba",
+      "country": "China",
+      "careersUrl": "https://talent.alibaba.com"
+    },
+    {
+      "id": 147,
+      "name": "TikTok",
+      "country": "China",
+      "careersUrl": "https://careers.tiktok.com"
+    },
+    {
+      "id": 148,
+      "name": "Tencent",
+      "country": "China",
+      "careersUrl": "https://careers.tencent.com/en-us/home.html"
+    },
+    {
+      "id": 149,
+      "name": "Xiaomi",
+      "country": "China",
+      "careersUrl": "https://career.mi.com/jobs"
+    },
+    {
+      "id": 150,
+      "name": "BYD",
+      "country": "China",
+      "careersUrl": "https://careers.byd.com"
+    },
+    {
+      "id": 151,
+      "name": "Lenovo",
+      "country": "China",
+      "careersUrl": "https://jobs.lenovo.com"
+    },
+    {
+      "id": 152,
+      "name": "JD.com",
+      "country": "China",
+      "careersUrl": "https://zhaopin.jd.com"
+    },
+    {
+      "id": 153,
+      "name": "Haier",
+      "country": "China",
+      "careersUrl": "https://www.haier.com/careers"
+    },
+    {
+      "id": 154,
+      "name": "Apple",
+      "country": "United States",
+      "careersUrl": "https://www.apple.com/careers"
+    },
+    {
+      "id": 155,
+      "name": "Google",
+      "country": "United States",
+      "careersUrl": "https://careers.google.com"
+    },
+    {
+      "id": 156,
+      "name": "Microsoft",
+      "country": "United States",
+      "careersUrl": "https://careers.microsoft.com"
+    },
+    {
+      "id": 157,
+      "name": "Amazon",
+      "country": "United States",
+      "careersUrl": "https://www.amazon.jobs"
+    },
+    {
+      "id": 158,
+      "name": "Nike",
+      "country": "United States",
+      "careersUrl": "https://jobs.nike.com"
+    },
+    {
+      "id": 159,
+      "name": "Coca-Cola",
+      "country": "United States",
+      "careersUrl": "https://www.coca-colacompany.com/careers"
+    },
+    {
+      "id": 160,
+      "name": "McDonald's",
+      "country": "United States",
+      "careersUrl": "https://careers.mcdonalds.com"
+    },
+    {
+      "id": 161,
+      "name": "Disney",
+      "country": "United States",
+      "careersUrl": "https://jobs.disneycareers.com"
+    },
+    {
+      "id": 162,
+      "name": "Meta",
+      "country": "United States",
+      "careersUrl": "https://www.metacareers.com"
+    }
+  ]
+}
