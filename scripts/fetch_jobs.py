@@ -31,6 +31,9 @@ def eligibility(location, description):
         return "Egypt accepted"
     if any(x in loc for x in ("worldwide","anywhere","global","any location")) or re.search(r"\b(worldwide|work from anywhere|anywhere in the world|global remote)\b",desc):
         return "Worldwide"
+    restricted_regions = ("united states","usa","u.s.","canada","united kingdom","uk","europe","european union","oceania","australia","latin america","latam","north america","asia")
+    if any(x in loc for x in restricted_regions):
+        return "Not eligible"
     return "Unverified"
 
 def monthly_salary(raw, source):
@@ -75,9 +78,28 @@ def fetch_remoteok():
         if x: out.append(x)
     return out
 
+def fetch_jobicy():
+    data=get_json("https://jobicy.com/api/jobs?count=100")
+    out=[]
+    for j in data.get("jobs",[]):
+        currency=clean(j.get("salaryCurrency")).upper()
+        period=clean(j.get("salaryPeriod")).lower()
+        smin=j.get("salaryMin")
+        smax=j.get("salaryMax")
+        salary=""
+        if currency=="USD" and smin:
+            salary=f"$ {smin} - $ {smax or smin} {period}"
+        tags=(j.get("jobIndustry") or [])+(j.get("jobType") or [])+[j.get("jobLevel","")]
+        description=j.get("jobDescription") or j.get("jobExcerpt") or ""
+        x=make("Jobicy",j.get("jobTitle"),j.get("companyName"),j.get("jobGeo"),salary,j.get("url"),j.get("pubDate"),description,tags,j.get("id"))
+        if x:
+            x["source_home"]="https://jobicy.com"
+            out.append(x)
+    return out
+
 def main():
     jobs=[]; errors=[]
-    for name,fn in (("Remotive",fetch_remotive),("Remote OK",fetch_remoteok)):
+    for name,fn in (("Remotive",fetch_remotive),("Remote OK",fetch_remoteok),("Jobicy",fetch_jobicy)):
         try: jobs.extend(fn())
         except Exception as exc: errors.append({"source":name,"error":str(exc)[:240]})
     unique={}
@@ -89,7 +111,7 @@ def main():
         if old is None or score>old_score: unique[key]=job
     final=sorted(unique.values(),key=lambda x:x.get("published_at",""),reverse=True)
     payload={"schema_version":1,"fetched_at":datetime.now(timezone.utc).isoformat(),"job_count":len(final),
-      "sources":[{"name":"Remotive","url":"https://remotive.com/remote-jobs"},{"name":"Remote OK","url":"https://remoteok.com"}],
+      "sources":[{"name":"Remotive","url":"https://remotive.com/remote-jobs"},{"name":"Remote OK","url":"https://remoteok.com"},{"name":"Jobicy","url":"https://jobicy.com/remote-jobs"}],
       "errors":errors,"jobs":final[:1200]}
     OUT.parent.mkdir(parents=True,exist_ok=True)
     OUT.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8")
