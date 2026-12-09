@@ -392,3 +392,12 @@ button,input,select,textarea{max-width:100%;font:inherit}
 .market-pulse-foot{font-size:10px;color:var(--muted);margin-top:12px}
 @media(max-width:900px){.market-pulse-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.market-pulse{padding:15px}.market-pulse-head{align-items:flex-start;flex-direction:column}.market-pulse-grid{gap:8px}.market-pulse-grid article{padding:11px}.market-pulse-grid b{font-size:22px}}
+
+/* Employer ATS feed and discovered company board details */
+.ats-feed-panel{margin:18px 0 22px;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.ats-feed-panel .feed-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px}
+.company-card-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.company-card-actions a{font-size:10px}
+.company .company-card-actions .company-search-link{color:var(--accent2)}
+.ats-feed-panel .feed-filters{margin:14px 0}
+@media(max-width:700px){.ats-feed-panel{padding:13px}.ats-feed-panel .feed-head{display:block}.ats-feed-panel .feed-head>.feed-run{display:inline-block;margin-top:10px}.company-card-actions{flex-direction:column;align-items:flex-start}}
