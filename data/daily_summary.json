@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-09T20:48:42.214474+00:00",
+  "cairo_date": "2026-12-09",
+  "cairo_time": "22:48",
+  "total_listings": 133,
+  "qualified": 0,
+  "new_listings": 21,
+  "new_qualified": 0,
+  "no_longer_listed_since_last_run": 0,
+  "by_source": {
+    "12twenty — Official Greenhouse ATS": 1,
+    "Ashby — Official ATS": 1,
+    "Bamboo Works — Official ATS": 1,
+    "Greenhouse — Official ATS": 20,
+    "Jobicy": 45,
+    "Remote OK": 58,
+    "Remotive": 7
+  },
+  "by_eligibility": {
+    "Not eligible": 123,
+    "Unverified": 9,
+    "Worldwide": 1
+  },
+  "by_match": {
+    "Possible Match": 2,
+    "Strong Match": 1,
+    "Weak Match": 130
+  },
+  "top_new_qualified": [],
+  "no_longer_listed": [],
+  "source_errors": [],
+  "note": "New listings are counted once, on the first day they are seen. Zero qualified means no listing met all three rules."
+}
