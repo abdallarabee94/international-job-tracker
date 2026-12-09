@@ -208,3 +208,36 @@ window.addEventListener("careeros:import-job", event => {
  });
  persist();toast("Listing added to your tracker");
 });
+
+// Import reviewed records from the public and employer ATS feeds into the personal tracker.
+// Imported records always start as Saved; importing is not an application submission.
+window.addEventListener("careeros:import-job", (event) => {
+  const source = event.detail || {};
+  if (!source.id || !source.title || !source.company) return;
+  const id = String(source.id);
+  const existing = jobs.find((item) => item.sourceId === id || item.id === id);
+  if (existing) {
+    toast("This opportunity is already in your tracker");
+    return;
+  }
+  const salary = source.salary_monthly_usd;
+  const record = {
+    id: "feed-" + id,
+    sourceId: id,
+    title: String(source.title),
+    company: String(source.company),
+    location: String(source.location || "Not specified"),
+    salary: Number.isFinite(Number(salary)) && Number(salary) > 0 ? Number(salary) : "",
+    work: String(source.work || "Unverified"),
+    eligibility: String(source.eligibility || "Unverified"),
+    status: "Saved",
+    url: String(source.url || ""),
+    source: String(source.source || "Job feed"),
+    notes: [source.salary_text || "", source.description_excerpt || "", "Source: " + String(source.source || "Job feed")].filter(Boolean).join("\\n"),
+    created: Date.now()
+  };
+  jobs.unshift(record);
+  persist();
+  toast("Opportunity added to your tracker");
+  switchPage("jobs");
+});
