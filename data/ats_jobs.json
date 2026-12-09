@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-09T19:47:50.159609+00:00",
+  "fetched_at": "2026-12-09T20:03:10.738108+00:00",
   "companies_scanned": 162,
   "ats_boards_discovered": 51,
   "jobs_found": 0,
@@ -363,6 +363,10 @@
       "error": "The read operation timed out"
     },
     {
+      "company": "Skanska",
+      "error": "The read operation timed out"
+    },
+    {
       "company": "Nestle",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -509,12 +513,6 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|graduates_au_Uniqlo",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
       "board": "fastretailing|wd3|graduates_eu_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -522,12 +520,6 @@
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|graduates_hk_Theory",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
-      "board": "fastretailing|wd3|headquarter_roles_au_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -551,31 +543,7 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_hk_GU",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_hk_Theory",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_id_Uniqlo",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_my_Uniqlo",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_ph_Uniqlo",
+      "board": "fastretailing|wd3|headquarters_hkm_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -623,12 +591,6 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|store_staff_au_Uniqlo",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
       "board": "fastretailing|wd3|store_staff_eu_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -669,12 +631,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "company": "MUFG",
-      "provider": "Workday",
-      "board": "mufgub|wd3|MUFG-Careers",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "company": "Nike",
       "provider": "Workday",
       "board": "nike|wd1|nke",
@@ -708,12 +664,6 @@
       "company": "TD Bank",
       "provider": "Workday",
       "board": "td|wd3|TD_Bank_Careers",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Toyota",
-      "provider": "Workday",
-      "board": "toyota|wd503|TMNA",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
