@@ -40,7 +40,7 @@ GitHub Actions runs `scripts/fetch_jobs.py` daily and normalizes public listings
 
 The app loads the published `data/jobs.json` cache. Users can refresh the cache in the UI or manually run the workflow. Feed records preserve original listing URLs and source attribution.
 
-### Weekly company ATS discovery
+### Daily company ATS discovery
 
 A separate workflow runs `scripts/fetch_ats_jobs.py` weekly and checks the official career pages in `data/companies.json` (162 employers). Automated public job imports support Greenhouse, Lever, Ashby, SmartRecruiters, and Workable. Workday and SAP SuccessFactors career portals are also discovered and recorded for manual review when access is blocked or tenant APIs are not standardized; the scanner does not bypass anti-bot or authentication controls.
 
