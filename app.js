@@ -12,7 +12,8 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
   "↻ Refresh":"↻ تحديث","↻ Refresh listings":"↻ تحديث الوظائف","↻ Refreshing…":"↻ جاري التحديث…",
   "Run new source scan ↗":"تشغيل بحث جديد ↗","Fresh remote opportunities":"وظائف عن بُعد جديدة",
   "Refresh loads the latest published cache; run a new source scan from GitHub Actions.":"زر التحديث يجلب أحدث بيانات منشورة؛ ويمكن تشغيل بحث جديد من GitHub Actions.",
-  "Refreshing…":"جاري التحديث…"
+  "Refreshing…":"جاري التحديث…",
+  "AUTOMATED SOURCE MONITOR":"مراقبة مصادر الوظائف الآلية","Company ATS scan status":"حالة فحص أنظمة التوظيف بالشركات","Weekly discovery of public employer career boards. Workday sites are recorded for manual review when automated access is blocked.":"اكتشاف أسبوعي لصفحات التوظيف العامة للشركات. تُسجل صفحات Workday للمراجعة اليدوية عند تعذر الوصول الآلي.","Companies scanned":"عدد الشركات التي تم فحصها","ATS boards found":"لوحات التوظيف المكتشفة","Jobs imported from ATS":"وظائف مستوردة من أنظمة الشركات","Scan issues / blocked boards":"مشكلات الفحص / اللوحات المحجوبة","Loading scan status…":"جارٍ تحميل حالة الفحص…","No ATS providers detected yet.":"لم يتم اكتشاف مزودي ATS بعد.","Connected job discovery network":"شبكة بحث وظائف متصلة","Daily public job feeds are refreshed automatically. Company ATS boards are scanned separately each week. Every listing still requires employer-level verification of Egypt eligibility, remote status, salary, and freshness.":"يتم تحديث مصادر الوظائف العامة يوميًا تلقائيًا، وفحص لوحات الشركات أسبوعيًا بشكل منفصل. يظل كل إعلان بحاجة للتحقق من قبول مصر والعمل عن بُعد والراتب وحداثة الإعلان.","Run company ATS scan ↗":"تشغيل فحص أنظمة الشركات ↗","Run daily feed refresh ↗":"تشغيل تحديث الوظائف اليومي ↗"
  });
  let lang=localStorage.getItem(LK)==="ar"?"ar":"en";
  let accent=localStorage.getItem(CK)||"#8175f5";
