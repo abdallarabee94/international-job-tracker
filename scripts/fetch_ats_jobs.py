@@ -210,8 +210,15 @@ def fetch_smartrecruiters(slug, company):
             detail = item
         loc_obj = detail.get("location") or item.get("location") or {}
         location = loc_obj.get("fullLocation") or ", ".join(str(loc_obj.get(k,"")) for k in ("city","region","country")) or ""
-        sections = (detail.get("jobAd") or {}).get("sections") or []
-        desc = " ".join(str(x.get("text","")) for x in sections) or detail.get("description") or ""
+        job_ad = detail.get("jobAd") or {}
+        if isinstance(job_ad, dict):
+            sections = job_ad.get("sections") or []
+            desc = " ".join(str(x.get("text","") if isinstance(x, dict) else x) for x in sections)
+        elif isinstance(job_ad, str):
+            desc = job_ad
+        else:
+            desc = ""
+        desc = desc or detail.get("description") or detail.get("jobDescription") or ""
         salary = detail.get("salary") or detail.get("compensation") or ""
         url = detail.get("applyUrl") or detail.get("jobAdUrl") or item.get("applyUrl") or item.get("jobAdUrl")
         rec = normalize(company, "SmartRecruiters", detail.get("name") or item.get("name"), location, desc, url, detail.get("releasedDate") or item.get("releasedDate"), salary, job_id=item.get("id"))
