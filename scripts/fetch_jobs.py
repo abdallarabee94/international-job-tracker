@@ -24,9 +24,10 @@ def role_match(title, description, tags):
 def eligibility(location, description):
     loc=clean(location).lower()
     desc=re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",description or "")).lower()
-    if any(x in desc for x in ("not available in egypt","excluding egypt","cannot hire in egypt","not eligible in egypt","us residents only","only available in the united states")):
+    excluded_regions = ("us only","usa only","united states only","canada only","uk only","united kingdom only","europe only","european union only","oceania only","australia only","latin america only","latam only","asia only","north america only")
+    if any(x in loc for x in excluded_regions) or any(x in desc for x in ("not available in egypt","excluding egypt","cannot hire in egypt","not eligible in egypt","us residents only","only available in the united states")):
         return "Not eligible"
-    if re.search(r"\begypt(ian)?\b",loc) or re.search(r"\begypt(ian)?\b",desc):
+    if re.search(r"\begypt(ian)?\b",loc) or re.search(r"\b(based in|located in|residents? of|applicants? from|applicants? in|hire in) egypt\b",desc):
         return "Egypt accepted"
     if any(x in loc for x in ("worldwide","anywhere","global","any location")) or re.search(r"\b(worldwide|work from anywhere|anywhere in the world|global remote)\b",desc):
         return "Worldwide"
