@@ -1,41 +1,87 @@
 # CareerOS — International Job Tracker
 
-A responsive personal job-search dashboard for an Egypt-based candidate.
+A bilingual (English / Arabic), responsive personal job-search workspace for an Egypt-based candidate. The project is a static web app hosted on GitHub Pages.
 
-## Target criteria
-- Fully remote roles only (exclude hybrid and on-site).
-- Employer explicitly accepts applicants based in Egypt, or explicitly states worldwide eligibility including Egypt.
-- Published/verified compensation of at least **USD 600 per month**.
+## Search criteria
 
-## MVP features
-- Dashboard statistics and application pipeline.
-- Add, search, filter, and delete job opportunities.
+- Fully remote roles only.
+- Employer explicitly accepts applicants residing in Egypt, or clearly states worldwide eligibility that includes Egypt.
+- Published / verified compensation of at least **USD 600 per month**.
+- Target roles include Customer Support, Technical Support, FinTech / Trading Platform Support, IT Support, Help Desk / Service Desk, Customer Operations, KYC / Onboarding, Back Office, Operations / RTM / Reporting Analyst, Application Support, Cloud Support, Junior System Administrator, and Junior DevOps.
+- Unverified listings are kept separate from qualified opportunities. The tracker does not submit applications.
+
+## Application workspace
+
+- Dashboard with opportunity counts and application pipeline.
+- Add, edit status, search, filter, and delete saved opportunities.
 - Track Saved, Ready to apply, Applied, Interview, Offer, Rejected, and Not a fit.
-- Qualification indicator based on remote status, Egypt eligibility, and monthly salary.
-- Company directory and CSV export.\n- Multi-CV library for PDF, DOCX, and TXT originals (stored locally in the browser with IndexedDB).\n- Job-specific tailored CV drafts linked to saved opportunities, with editable text and TXT export.
-- Browser-local persistence with localStorage.
-- Responsive desktop and mobile interface.
+- Qualification check based on remote status, Egypt eligibility, and normalized monthly salary.
+- Company directory (162 employers) with official career links and ATS search shortcuts.
+- CSV export of tracked opportunities.
+- Multiple CV library for PDF, DOCX, and TXT files (stored locally in the browser using IndexedDB).
+- Browser-side PDF / DOCX text extraction where supported; scanned PDFs may require OCR.
+- Job-specific CV drafts linked to opportunities. Original CVs remain unchanged; users edit and verify every claim.
+- CV previews can be printed or saved as PDF using the browser print dialog. Original uploaded files can be downloaded.
+- CV text backup and restore. The JSON backup does not include original binary file contents.
+- English / Arabic interface, RTL / LTR layout, dark / light themes, and accent-color customization.
+- Application counts per tailored CV version.
+
+## Automated discovery
+
+### Daily public job feeds
+
+GitHub Actions runs `scripts/fetch_jobs.py` daily and normalizes public listings from:
+
+- Remotive
+- Remote OK
+- Jobicy
+- Employer ATS results stored in `data/ats_jobs.json`
+- Manually reviewed employer listings stored in `data/curated_jobs.json`
+
+The app loads the published `data/jobs.json` cache. Users can refresh the cache in the UI or manually run the workflow. Feed records preserve original listing URLs and source attribution.
+
+### Weekly company ATS discovery
+
+A separate workflow runs `scripts/fetch_ats_jobs.py` weekly and checks the official career pages in `data/companies.json` (162 employers). Supported public ATS integrations include Greenhouse, Lever, Ashby, SmartRecruiters, and Workable. Workday boards are discovered and recorded for manual review when automated public access is blocked; the scanner does not bypass anti-bot controls.
+
+The Sources page reports the latest scan timestamp, companies scanned, boards discovered, ATS jobs imported, and scan issues / blocked boards.
+
+### Important verification limits
+
+- A discovered ATS board is not proof that it contains a suitable vacancy.
+- A remote label alone does not prove that Egypt is an eligible work location.
+- Salary must be published or independently verified before a listing can qualify.
+- Feed freshness and availability depend on the upstream source and scheduled workflow.
+- The system does not promise a fixed number of qualifying jobs. It must show zero when no listing meets all rules.
+- No job application is submitted automatically. Review each employer page and apply manually.
 
 ## Run locally
-Open `index.html` in a modern browser. Optional local server:
+
+Open `index.html` in a modern browser, or start a local server:
 
 ```bash
 python -m http.server 8000
 ```
+
 Then visit http://localhost:8000.
 
-## Deploy with GitHub Pages
+## GitHub Pages deployment
+
 1. Open repository **Settings → Pages**.
-2. Under Build and deployment, select **GitHub Actions**.
-3. The included workflow deploys the static site after pushes to `main`.
-4. Find the public URL in Settings → Pages.
+2. Select **GitHub Actions** as the deployment source.
+3. The workflow in `.github/workflows/deploy.yml` publishes the static site after pushes to `main`.
+4. Open the repository's **Actions** tab to inspect deployment status.
 
-## Scope and safety
-The site includes a scheduled public-feed importer for Remotive, Remote OK, and Jobicy (refreshed once daily by GitHub Actions). It filters by target job-family keywords, preserves original listing links and source attribution, normalizes clearly stated USD salaries where possible, and labels country/salary uncertainty instead of treating it as eligible. It does not scrape employer websites or guarantee every vacancy is current. It does not submit applications. Add only genuine job postings and keep the original employer/ATS URL. Do not mark a job qualified unless its original listing confirms all target criteria. Job and application data is stored in localStorage; CV files and tailored drafts are stored in IndexedDB in the current browser. Neither syncs between devices. Uploaded CVs are not sent to a server. PDF, DOCX, and TXT text is extracted in the browser using PDF.js and Mammoth where selectable text is available; scanned PDFs require OCR. Original files and tailored drafts are stored locally in IndexedDB. Tailored drafts currently download as TXT. Never store passwords, API keys, passport details, or sensitive application documents in this public repository.
+## Workflows
 
-## Planned next steps
-- Expand verified job-source ingestion to additional providers and employer ATS feeds.
-- CV/job-description matching with evidence.
-- Automatic PDF/DOCX text extraction and polished DOCX/PDF export.\n- AI-assisted job-to-CV matching and evidence-based tailoring suggestions.
-- Secure backend and cross-device synchronization.
-- Human-confirmed application workflow; never submit without explicit approval.
+- `deploy.yml`: publish the web app to GitHub Pages.
+- `fetch-jobs.yml`: daily public job-feed refresh.
+- `scan-company-ats.yml`: weekly company ATS discovery.
+- `validate.yml`: JavaScript, Python, and JSON checks on pushes and pull requests.
+
+## Privacy and security
+
+- CV files, extracted CV text, and application notes are stored in the user's browser, not committed to this public repository.
+- Do not put passwords, API keys, passport details, or sensitive identity documents in the repository.
+- Browser-local CV data is device / browser specific. Export a text backup before clearing browser storage or changing devices.
+- External job links open the original employer or job-board listing. Always verify the role before sharing personal information.
