@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "fetched_at": "2026-12-09T18:46:56.468962+00:00",
+  "companies_scanned": 162,
+  "ats_boards_discovered": 0,
+  "jobs_found": 0,
+  "jobs": [],
+  "discovered_boards": [],
+  "scan_errors": [
+    {
+      "company": "Saudi Aramco",
+      "error": "The read operation timed out"
+    },
+    {
+      "company": "Arla",
+      "error": "<urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)>"
+    },
+    {
+      "company": "Orsted",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "TSMC",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "EVA Air",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "Infosys",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "Iberia",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "DIA",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "Marimekko",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "company": "H&M",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "Ericsson",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "Electrolux",
+      "error": "The read operation timed out"
+    },
+    {
+      "company": "Nestle",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "Swatch",
+      "error": "The read operation timed out"
+    },
+    {
+      "company": "UBS",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "Omega",
+      "error": "The read operation timed out"
+    },
+    {
+      "company": "Versace",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "Fiat",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "NXP",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Bentley",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "Hermes",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "LG",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "BMW",
+      "error": "The read operation timed out"
+    },
+    {
+      "company": "Porsche",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "Sony",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "Panasonic",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "Xiaomi",
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "company": "McDonald's",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "api_errors": []
+}
