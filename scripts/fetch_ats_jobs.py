@@ -52,7 +52,7 @@ def board_refs(html, final_url):
     for match in re.finditer(r"https?://([a-z0-9_-]+)\.wd(\d+)\.myworkdayjobs\.com/([a-z]{2}-[A-Z]{2}/)?([a-zA-Z0-9_-]+)", text, re.I):
         refs.add(("Workday", "|".join((match.group(1), "wd"+match.group(2), match.group(4))), "global"))
     # SuccessFactors career portals are recorded for manual review; tenant-specific APIs vary.
-    for match in re.finditer(r"https?://((?:career|jobs)\d*\.successfactors\.[a-z.]+)(/[^"'\s<>]*)?", text, re.I):
+    for match in re.finditer(r"https?://((?:career|jobs)\d*\.successfactors\.[a-z.]+)(/[\w./-]*)?", text, re.I):
         refs.add(("SAP SuccessFactors", match.group(1) + (match.group(2) or ""), "global"))
     for match in re.finditer(r"greenhouse\.io/embed/job_board\?[^\"'\s>]*for=([a-z0-9_-]+)", text, re.I):
         refs.add(("Greenhouse", match.group(1), "global"))
