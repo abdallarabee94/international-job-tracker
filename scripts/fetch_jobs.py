@@ -104,6 +104,14 @@ def main():
     for name,fn in (("Remotive",fetch_remotive),("Remote OK",fetch_remoteok),("Jobicy",fetch_jobicy)):
         try: jobs.extend(fn())
         except Exception as exc: errors.append({"source":name,"error":str(exc)[:240]})
+    # Curated employer/ATS listings are maintained separately so daily feed refreshes never erase them.
+    curated_path = ROOT / "data" / "curated_jobs.json"
+    if curated_path.exists():
+        try:
+            curated = json.loads(curated_path.read_text(encoding="utf-8"))
+            jobs.extend(curated.get("jobs", []))
+        except Exception as exc:
+            errors.append({"source":"Curated employer listings","error":str(exc)[:240]})
     unique={}
     for job in jobs:
         key=re.sub(r"[^a-z0-9]+","",(job["company"]+job["title"]).lower())
