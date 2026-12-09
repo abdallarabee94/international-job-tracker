@@ -1,32 +1,46 @@
 {
-  "generated_at": "2026-12-09T20:48:42.214474+00:00",
+  "generated_at": "2026-12-09T21:24:33.584507+00:00",
   "cairo_date": "2026-12-09",
-  "cairo_time": "22:48",
-  "total_listings": 133,
-  "qualified": 0,
-  "new_listings": 21,
-  "new_qualified": 0,
+  "cairo_time": "23:24",
+  "total_listings": 139,
+  "qualified": 1,
+  "new_listings": 6,
+  "new_qualified": 1,
   "no_longer_listed_since_last_run": 0,
   "by_source": {
     "12twenty — Official Greenhouse ATS": 1,
-    "Ashby — Official ATS": 1,
+    "360dialog — Official Workable ATS": 1,
+    "Ashby — Official ATS": 2,
     "Bamboo Works — Official ATS": 1,
+    "Boosta — Official Greenhouse ATS": 1,
+    "FinSet — Official JOIN listing": 1,
     "Greenhouse — Official ATS": 20,
     "Jobicy": 45,
-    "Remote OK": 58,
+    "PrimeXBT — Official Greenhouse ATS": 1,
+    "Remote OK": 59,
     "Remotive": 7
   },
   "by_eligibility": {
-    "Not eligible": 123,
-    "Unverified": 9,
-    "Worldwide": 1
+    "Not eligible": 125,
+    "Unverified": 11,
+    "Worldwide": 3
   },
   "by_match": {
-    "Possible Match": 2,
-    "Strong Match": 1,
-    "Weak Match": 130
+    "Possible Match": 5,
+    "Strong Match": 2,
+    "Weak Match": 132
   },
-  "top_new_qualified": [],
+  "top_new_qualified": [
+    {
+      "id": "360dialog-support-specialist-emea-2026-12",
+      "title": "Support Specialist (EMEA)",
+      "company": "360dialog",
+      "url": "https://apply.workable.com/360dialog-gmbh/j/6F7D195A92/",
+      "salary_monthly_usd": 1890.0,
+      "eligibility": "Worldwide",
+      "match_score": 57
+    }
+  ],
   "no_longer_listed": [],
   "source_errors": [],
   "note": "New listings are counted once, on the first day they are seen. Zero qualified means no listing met all three rules."

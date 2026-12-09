@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "fetched_at": "2026-12-09T20:48:42.214474+00:00",
-  "job_count": 133,
-  "qualified_count": 0,
-  "new_count": 21,
+  "fetched_at": "2026-12-09T21:24:33.584507+00:00",
+  "job_count": 139,
+  "qualified_count": 1,
+  "new_count": 6,
   "sources": [
     {
       "name": "Remotive",
@@ -20,6 +20,67 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "360dialog-support-specialist-emea-2026-12",
+      "title": "Support Specialist (EMEA)",
+      "company": "360dialog",
+      "location": "Remote — anywhere in the world (employer: listed countries are for system requirements only)",
+      "salary_text": "EUR 1,800–2,500 per month (contract)",
+      "salary_monthly_usd": 1890.0,
+      "salary_range_monthly_usd": {
+        "min": 1890.0,
+        "max": 2625.0
+      },
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "Official Workable posting: 'We are a fully remote company and welcome applicants from anywhere in the world—please disregard the listed countries, which are included only due to system requirements.'",
+      "salary_assumption": "EUR→USD at 1.05 (assumption, check rate on the day)",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "url": "https://apply.workable.com/360dialog-gmbh/j/6F7D195A92/",
+      "source": "360dialog — Official Workable ATS",
+      "source_home": "https://apply.workable.com/360dialog-gmbh/",
+      "source_id": "6F7D195A92",
+      "description_excerpt": "Contract technical support role for a WhatsApp Business API platform. Requires 2–3 years technical support and fluent English (C1); rotating weekend shift about once a month. Form asks about REST API/webhook experience and has two questions marked 'do not use AI'.",
+      "tags": [
+        "Technical Support",
+        "Customer Support",
+        "WhatsApp API",
+        "EMEA",
+        "Workable"
+      ],
+      "review_reason": "Meets all rules: worldwide eligibility and monthly budget published by employer. Applicant must upload CV file and answer the no-AI questions personally.",
+      "qualification": {
+        "qualified": true,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": true,
+          "salary_ok": true
+        },
+        "reasons": []
+      },
+      "match": {
+        "score": 57,
+        "decision": "Possible Match",
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support, technical support.",
+          "Location eligibility: Worldwide.",
+          "Published pay ≈ $1,890/month."
+        ],
+        "weaknesses": [],
+        "missing_skills": [
+          "API / REST debugging"
+        ],
+        "matched_skills": [
+          "customer support",
+          "technical support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": true
+    },
     {
       "id": "bamboo-works-customer-support-fintech-crypto-2026-12",
       "title": "Customer Support Specialist (Fintech & Crypto Payments)",
@@ -91,8 +152,199 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
+    },
+    {
+      "id": "primexbt-customer-service-representative-english",
+      "title": "Customer Service Representative (English)",
+      "company": "PrimeXBT",
+      "location": "Remote — no country restriction stated",
+      "salary_text": "Not published (employer: competitive salary; form asks expected monthly USD)",
+      "salary_monthly_usd": null,
+      "salary_range_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "Official Greenhouse posting says Remote and '100% remote job at any place you wish'. No explicit country list.",
+      "published_at": "2026-10-08T00:00:00+00:00",
+      "url": "https://job-boards.greenhouse.io/primexbt/jobs/5000283101",
+      "source": "PrimeXBT — Official Greenhouse ATS",
+      "source_home": "https://job-boards.greenhouse.io/primexbt",
+      "source_id": "5000283101",
+      "description_excerpt": "Customer support for a crypto/forex trading platform via email, chat and phone. Requires forex/crypto fintech experience and 1+ year online support. Shifts 2/2, 4am–4pm GMT.",
+      "tags": [
+        "Customer Support",
+        "Forex",
+        "Crypto",
+        "FinTech",
+        "Greenhouse"
+      ],
+      "review_reason": "Very strong background match, but pay is not published so it does not meet the ≥600 USD verified-salary rule.",
+      "salary_assumption": "Manually reviewed listing; see salary_text.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Unverified.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 70,
+        "decision": "Strong Match",
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support, fintech, forex / cfd, crypto, live chat, email support.",
+          "FinTech / trading / crypto / payments sector matches your 8+ years."
+        ],
+        "weaknesses": [
+          "Egypt eligibility is not confirmed.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support",
+          "fintech",
+          "forex / cfd",
+          "crypto",
+          "live chat",
+          "email support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": true
+    },
+    {
+      "id": "finset-technical-onboarding-payments-support",
+      "title": "Technical Onboarding & Payments Support Specialist",
+      "company": "FinSet",
+      "location": "Remote (Europe, Middle East & Africa) — 'candidates can be based anywhere'",
+      "salary_text": "Not published",
+      "salary_monthly_usd": null,
+      "salary_range_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "Official JOIN posting: 'This is a fully remote position, and candidates can be based anywhere'; Eastern European / Middle Eastern business hours.",
+      "published_at": "2026-10-30T00:00:00+00:00",
+      "url": "https://join.com/companies/fin-setcom/16999667-technical-onboarding-and-payments-support-specialist",
+      "source": "FinSet — Official JOIN listing",
+      "source_home": "https://join.com/companies/fin-setcom",
+      "source_id": "16999667",
+      "description_excerpt": "Merchant onboarding and payments support: PSP integrations, REST APIs, webhooks, live payment troubleshooting; high-risk verticals (forex, CFDs, crypto) a plus.",
+      "tags": [
+        "Payments",
+        "Technical Support",
+        "PSP",
+        "APIs",
+        "EMEA"
+      ],
+      "review_reason": "Location fits, but pay not published and PSP/API integration experience is not on the candidate's CVs.",
+      "salary_assumption": "Manually reviewed listing; see salary_text.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Unverified.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 67,
+        "decision": "Possible Match",
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support, technical support, fintech, forex / cfd, crypto, kyc / aml.",
+          "FinTech / trading / crypto / payments sector matches your 8+ years."
+        ],
+        "weaknesses": [
+          "Egypt eligibility is not confirmed.",
+          "Salary not published."
+        ],
+        "missing_skills": [
+          "API / REST debugging"
+        ],
+        "matched_skills": [
+          "customer support",
+          "technical support",
+          "fintech",
+          "forex / cfd",
+          "crypto",
+          "kyc / aml"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": true
+    },
+    {
+      "id": "boosta-brainer-support-agent-freelance",
+      "title": "Support Agent (Freelance, Evening Shifts) | Brainer",
+      "company": "Boosta",
+      "location": "Remote, Global; Remote, Ukraine",
+      "salary_text": "Not published",
+      "salary_monthly_usd": null,
+      "salary_range_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "Official Greenhouse posting location: 'Remote, Global'.",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "url": "https://job-boards.greenhouse.io/boosta/jobs/5059870101",
+      "source": "Boosta — Official Greenhouse ATS",
+      "source_home": "https://job-boards.greenhouse.io/boosta",
+      "source_id": "5059870101",
+      "description_excerpt": "Freelance email support for an online brain-training platform, 2/2 shifts 14:00–02:00, refunds and bug escalation. Junior level (3 months–1 year).",
+      "tags": [
+        "Customer Support",
+        "Freelance",
+        "Email Support",
+        "Greenhouse"
+      ],
+      "review_reason": "Global eligibility confirmed, but pay not published and seniority is below the candidate's level.",
+      "salary_assumption": "Manually reviewed listing; see salary_text.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": true,
+          "salary_ok": false
+        },
+        "reasons": [
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 54,
+        "decision": "Possible Match",
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support, email support, complaint handling.",
+          "Location eligibility: Worldwide."
+        ],
+        "weaknesses": [
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support",
+          "email support",
+          "complaint handling"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": true
     },
     {
       "id": "remotive-2091045",
@@ -147,7 +399,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -215,7 +467,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -270,8 +522,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "remotive-2091168",
@@ -329,7 +581,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -386,8 +638,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8160097",
@@ -443,8 +695,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "remote-ok-1138770",
@@ -506,7 +758,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -565,7 +817,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -624,7 +876,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -681,7 +933,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -738,7 +990,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -793,7 +1045,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -849,8 +1101,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8244259",
@@ -907,8 +1159,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8220780",
@@ -962,8 +1214,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "remote-ok-1138717",
@@ -1027,7 +1279,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1082,7 +1334,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1138,7 +1390,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1198,7 +1450,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1258,7 +1510,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1311,7 +1563,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1370,7 +1622,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1429,7 +1681,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1484,7 +1736,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1542,7 +1794,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1600,7 +1852,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1657,7 +1909,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1718,7 +1970,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1776,7 +2028,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1832,7 +2084,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1888,7 +2140,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1943,7 +2195,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -1999,7 +2251,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2055,7 +2307,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2111,7 +2363,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2164,7 +2416,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2217,7 +2469,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2272,7 +2524,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2327,7 +2579,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2385,7 +2637,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2443,7 +2695,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2501,7 +2753,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2553,7 +2805,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2611,7 +2863,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2663,7 +2915,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2721,7 +2973,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2773,7 +3025,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2825,7 +3077,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2882,7 +3134,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2938,7 +3190,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -2993,7 +3245,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3051,7 +3303,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3104,7 +3356,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3160,7 +3412,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3218,7 +3470,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3276,7 +3528,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3334,7 +3586,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3394,7 +3646,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3447,7 +3699,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3499,7 +3751,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3553,7 +3805,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3607,7 +3859,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3661,7 +3913,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3711,7 +3963,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3777,7 +4029,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3832,7 +4084,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3883,7 +4135,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3934,7 +4186,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -3985,7 +4237,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4035,7 +4287,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4085,7 +4337,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4135,7 +4387,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4186,7 +4438,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4237,7 +4489,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4287,7 +4539,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4339,7 +4591,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4393,7 +4645,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4447,7 +4699,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4502,7 +4754,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4553,7 +4805,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4603,7 +4855,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4653,7 +4905,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4708,7 +4960,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4759,7 +5011,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4813,7 +5065,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4867,7 +5119,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4921,7 +5173,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -4972,7 +5224,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5022,7 +5274,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5072,7 +5324,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5122,7 +5374,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5173,7 +5425,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5224,7 +5476,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5275,7 +5527,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5325,7 +5577,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5375,7 +5627,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5425,7 +5677,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5491,7 +5743,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5559,7 +5811,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5609,7 +5861,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5659,7 +5911,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5722,7 +5974,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5775,7 +6027,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5825,7 +6077,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5881,7 +6133,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5932,7 +6184,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -5983,7 +6235,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -6033,7 +6285,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -6083,7 +6335,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -6133,7 +6385,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -6183,7 +6435,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -6238,7 +6490,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -6288,7 +6540,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -6338,8 +6590,59 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
+    },
+    {
+      "id": "remote-ok-1138627",
+      "title": "Technology Operations Specialist",
+      "company": "How to Manage a Small Law Firm",
+      "location": "US Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-05T15:00:04+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1138627",
+      "description_excerpt": " How To Manage A Small Law Firm (HTM) | Full-Time | Remote + In-Person Executive Support Are you the person everyone calls when technology breaks, access needs to be granted, or something just doesnât add up? At How To Manage A Small Law Firm (HTM) , we move fast. New platforms get adopted quickly, developers need access yesterday, and our leaders rely on technology to keep the business moving. We're looking for a Technology Operations Specialist who thrives on organization, security, problem-",
+      "tags": [
+        "devops"
+      ],
+      "eligibility_evidence": "Location is restricted to “US Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": true
     },
     {
       "id": "ats-greenhouse-8944779002",
@@ -6390,8 +6693,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8324482",
@@ -6442,8 +6745,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8859063002",
@@ -6494,8 +6797,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8709925002",
@@ -6546,8 +6849,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8877510002",
@@ -6598,8 +6901,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8861795002",
@@ -6650,8 +6953,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8692880002",
@@ -6702,8 +7005,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8689236002",
@@ -6756,8 +7059,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8687958002",
@@ -6809,8 +7112,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8689243002",
@@ -6862,8 +7165,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "remotive-2069746",
@@ -6922,7 +7225,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -6974,7 +7277,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -7026,7 +7329,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": false
     },
     {
@@ -7078,8 +7381,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-ashby-eaf4ef36-116b-4aa1-b874-7474b16851e6",
@@ -7134,8 +7437,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-6448444",
@@ -7188,8 +7491,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-2456563",
@@ -7240,8 +7543,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-6635593",
@@ -7292,7 +7595,59 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "is_new": false
+    },
+    {
+      "id": "ats-ashby-45393747-1ed7-4eb9-bcda-4c74fe5e9824",
+      "title": "Staff Data Analyst, Marketing",
+      "company": "1Password",
+      "location": "Remote (United States | Canada)",
+      "salary_text": "base salary for this role is between $149,000 USD and $216,000 USD, plus immediate participation in 1Password's benefits program (health, dental,",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "eligibility_evidence": "Location is restricted to “Remote (United States | Canada)”, which does not include Egypt.",
+      "published_at": "2026-07-13T18:01:26.817+00:00",
+      "url": "https://jobs.ashbyhq.com/1password/45393747-1ed7-4eb9-bcda-4c74fe5e9824",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/1password/45393747-1ed7-4eb9-bcda-4c74fe5e9824",
+      "source_id": "45393747-1ed7-4eb9-bcda-4c74fe5e9824",
+      "description_excerpt": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity by helping organizations discover and secure identities and credentials, establish just-in-time access, and protect every interaction across humans, machines, and AI agents. What began as the leading enterprise password manager has grown into something bigger: a modern approach to identity security built for the way people and AI agents",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary is not in USD or has no clear pay period; not converted.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
       "is_new": true
     }
   ]

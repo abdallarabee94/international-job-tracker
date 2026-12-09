@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-09T20:48:42.058382+00:00",
+  "fetched_at": "2026-12-09T21:24:33.267601+00:00",
   "companies_scanned": 162,
-  "ats_boards_discovered": 68,
-  "jobs_found": 26,
+  "ats_boards_discovered": 65,
+  "jobs_found": 27,
   "jobs": [
     {
       "id": "ats-greenhouse-7903661",
@@ -550,6 +550,27 @@
         "ATS",
         "Greenhouse"
       ]
+    },
+    {
+      "id": "ats-ashby-45393747-1ed7-4eb9-bcda-4c74fe5e9824",
+      "title": "Staff Data Analyst, Marketing",
+      "company": "1Password",
+      "location": "Remote (United States | Canada)",
+      "salary_text": "base salary for this role is between $149,000 USD and $216,000 USD, plus immediate participation in 1Password's benefits program (health, dental,",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-07-13T18:01:26.817+00:00",
+      "url": "https://jobs.ashbyhq.com/1password/45393747-1ed7-4eb9-bcda-4c74fe5e9824",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/1password/45393747-1ed7-4eb9-bcda-4c74fe5e9824",
+      "source_id": "45393747-1ed7-4eb9-bcda-4c74fe5e9824",
+      "description_excerpt": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity by helping organizations discover and secure identities and credentials, establish just-in-time access, and protect every interaction across humans, machines, and AI agents. What began as the leading enterprise password manager has grown into something bigger: a modern approach to identity security built for the way people and AI agents",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
     }
   ],
   "discovered_boards": [
@@ -597,12 +618,6 @@
     },
     {
       "provider": "Greenhouse",
-      "board": "chainalysis",
-      "region": "global",
-      "company": "Chainalysis"
-    },
-    {
-      "provider": "Greenhouse",
       "board": "coinbase",
       "region": "global",
       "company": "Coinbase"
@@ -633,12 +648,6 @@
     },
     {
       "provider": "Greenhouse",
-      "board": "paxos",
-      "region": "global",
-      "company": "Paxos"
-    },
-    {
-      "provider": "Greenhouse",
       "board": "remotecom",
       "region": "global",
       "company": "Remote"
@@ -654,12 +663,6 @@
       "board": "binance",
       "region": "global",
       "company": "Binance"
-    },
-    {
-      "provider": "Lever",
-      "board": "ledger",
-      "region": "global",
-      "company": "Ledger"
     },
     {
       "provider": "SAP SuccessFactors",
@@ -1048,10 +1051,6 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "company": "LG",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
       "company": "BMW",
       "error": "The read operation timed out"
     },
@@ -1077,30 +1076,6 @@
     }
   ],
   "api_errors": [
-    {
-      "company": "1Password",
-      "provider": "Ashby",
-      "board": "1password",
-      "error": "could not convert string to float: ''"
-    },
-    {
-      "company": "Chainalysis",
-      "provider": "Greenhouse",
-      "board": "chainalysis",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "company": "Paxos",
-      "provider": "Greenhouse",
-      "board": "paxos",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "company": "Ledger",
-      "provider": "Lever",
-      "board": "ledger",
-      "error": "HTTP Error 404: Not Found"
-    },
     {
       "company": "Acer",
       "provider": "SAP SuccessFactors",
@@ -1200,13 +1175,25 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
+      "board": "fastretailing|wd3|headquarter_roles_au_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarter_roles_india_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
       "board": "fastretailing|wd3|headquarter_roles_vn_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_eu_Uniqlo",
+      "board": "fastretailing|wd3|headquarters_hk_GU",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1218,7 +1205,13 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_my_Uniqlo",
+      "board": "fastretailing|wd3|headquarters_hkm_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_id_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1230,7 +1223,13 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_sg_Uniqlo",
+      "board": "fastretailing|wd3|headquarters_th_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_us_FastRetailing",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1248,25 +1247,13 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
+      "board": "fastretailing|wd3|retail_us_GU",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
       "board": "fastretailing|wd3|retail_us_Theory",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
-      "board": "fastretailing|wd3|store_staff_au_Uniqlo",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
-      "board": "fastretailing|wd3|store_staff_eu_Uniqlo",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
-      "board": "fastretailing|wd3|store_staff_hk_Theory",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1297,12 +1284,6 @@
       "company": "Metsa",
       "provider": "Workday",
       "board": "metsagroup|wd103|MetsaGroup_Careers",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "MUFG",
-      "provider": "Workday",
-      "board": "mufgub|wd3|MUFG-Careers",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1354,9 +1335,8 @@
       "provider": "Ashby",
       "board": "1password",
       "origin": "Remote-friendly watchlist",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "could not convert string to float: ''"
+      "ok": true,
+      "matching_jobs": 1
     },
     {
       "company": "Deel",
@@ -1407,15 +1387,6 @@
       "matching_jobs": 3
     },
     {
-      "company": "Chainalysis",
-      "provider": "Greenhouse",
-      "board": "chainalysis",
-      "origin": "Remote-friendly watchlist",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
       "company": "Coinbase",
       "provider": "Greenhouse",
       "board": "coinbase",
@@ -1456,15 +1427,6 @@
       "matching_jobs": 4
     },
     {
-      "company": "Paxos",
-      "provider": "Greenhouse",
-      "board": "paxos",
-      "origin": "Remote-friendly watchlist",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
       "company": "Remote",
       "provider": "Greenhouse",
       "board": "remotecom",
@@ -1487,15 +1449,6 @@
       "origin": "Remote-friendly watchlist",
       "ok": true,
       "matching_jobs": 0
-    },
-    {
-      "company": "Ledger",
-      "provider": "Lever",
-      "board": "ledger",
-      "origin": "Remote-friendly watchlist",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 404: Not Found"
     },
     {
       "company": "Acer",
@@ -1640,16 +1593,18 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarter_roles_au_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarter_roles_india_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -1665,17 +1620,17 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_eu_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_hk_GU",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -1691,25 +1646,26 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_hkm_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_id_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_my_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
@@ -1725,6 +1681,14 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_sg_Uniqlo",
       "origin": "Company directory (162)",
+      "ok": true,
+      "matching_jobs": 0
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_th_Uniqlo",
+      "origin": "Company directory (162)",
       "ok": false,
       "matching_jobs": 0,
       "error": "HTTP Error 429: Too Many Requests"
@@ -1732,18 +1696,11 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_th_Uniqlo",
-      "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_us_FastRetailing",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -1768,8 +1725,9 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|retail_us_GU",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -1785,27 +1743,24 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|store_staff_au_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|store_staff_eu_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|store_staff_hk_Theory",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Fiskars",
@@ -1857,9 +1812,8 @@
       "provider": "Workday",
       "board": "mufgub|wd3|MUFG-Careers",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Nike",
@@ -1934,167 +1888,167 @@
     }
   ],
   "checked_at_by_company": {
-    "Saudi Aramco": "2026-12-09T20:48:42.058498+00:00",
-    "SABIC": "2026-12-09T20:48:42.058505+00:00",
-    "stc": "2026-12-09T20:48:42.058508+00:00",
-    "Al Rajhi Bank": "2026-12-09T20:48:42.058510+00:00",
-    "Saudia": "2026-12-09T20:48:42.058513+00:00",
-    "Almarai": "2026-12-09T20:48:42.058515+00:00",
-    "Ma'aden": "2026-12-09T20:48:42.058517+00:00",
-    "ACWA Power": "2026-12-09T20:48:42.058519+00:00",
-    "Roshn": "2026-12-09T20:48:42.058522+00:00",
-    "RBC": "2026-12-09T20:48:42.058524+00:00",
-    "TD Bank": "2026-12-09T20:48:42.058526+00:00",
-    "Scotiabank": "2026-12-09T20:48:42.058529+00:00",
-    "Shopify": "2026-12-09T20:48:42.058531+00:00",
-    "Bombardier": "2026-12-09T20:48:42.058533+00:00",
-    "Cirque du Soleil": "2026-12-09T20:48:42.058535+00:00",
-    "Lululemon": "2026-12-09T20:48:42.058537+00:00",
-    "Canadian Tire": "2026-12-09T20:48:42.058539+00:00",
-    "Tim Hortons": "2026-12-09T20:48:42.058541+00:00",
-    "LEGO": "2026-12-09T20:48:42.058543+00:00",
-    "Novo Nordisk": "2026-12-09T20:48:42.058545+00:00",
-    "Maersk": "2026-12-09T20:48:42.058548+00:00",
-    "Carlsberg": "2026-12-09T20:48:42.058550+00:00",
-    "Arla": "2026-12-09T20:48:42.058552+00:00",
-    "Vestas": "2026-12-09T20:48:42.058554+00:00",
-    "Bang & Olufsen": "2026-12-09T20:48:42.058556+00:00",
-    "Orsted": "2026-12-09T20:48:42.058558+00:00",
-    "Danske Bank": "2026-12-09T20:48:42.058560+00:00",
-    "TSMC": "2026-12-09T20:48:42.058562+00:00",
-    "Foxconn": "2026-12-09T20:48:42.058565+00:00",
-    "ASUS": "2026-12-09T20:48:42.058567+00:00",
-    "Acer": "2026-12-09T20:48:42.058569+00:00",
-    "Pegatron": "2026-12-09T20:48:42.058571+00:00",
-    "MediaTek": "2026-12-09T20:48:42.058573+00:00",
-    "HTC": "2026-12-09T20:48:42.058575+00:00",
-    "Giant": "2026-12-09T20:48:42.058577+00:00",
-    "EVA Air": "2026-12-09T20:48:42.058579+00:00",
-    "Tata": "2026-12-09T20:48:42.058581+00:00",
-    "Reliance": "2026-12-09T20:48:42.058583+00:00",
-    "Infosys": "2026-12-09T20:48:42.058585+00:00",
-    "HCLTech": "2026-12-09T20:48:42.058587+00:00",
-    "Wipro": "2026-12-09T20:48:42.058589+00:00",
-    "Airtel": "2026-12-09T20:48:42.058591+00:00",
-    "SBI": "2026-12-09T20:48:42.058593+00:00",
-    "Adani": "2026-12-09T20:48:42.058596+00:00",
-    "Mahindra": "2026-12-09T20:48:42.058598+00:00",
-    "Inditex": "2026-12-09T20:48:42.058600+00:00",
-    "SEAT": "2026-12-09T20:48:42.058602+00:00",
-    "Iberia": "2026-12-09T20:48:42.058604+00:00",
-    "Telefonica": "2026-12-09T20:48:42.058606+00:00",
-    "Santander": "2026-12-09T20:48:42.058608+00:00",
-    "BBVA": "2026-12-09T20:48:42.058610+00:00",
-    "Mapfre": "2026-12-09T20:48:42.058612+00:00",
-    "Melia Hotels": "2026-12-09T20:48:42.058638+00:00",
-    "DIA": "2026-12-09T20:48:42.058641+00:00",
-    "Nokia": "2026-12-09T20:48:42.058643+00:00",
-    "KONE": "2026-12-09T20:48:42.058646+00:00",
-    "Supercell": "2026-12-09T20:48:42.058648+00:00",
-    "Metso": "2026-12-09T20:48:42.058650+00:00",
-    "Neste": "2026-12-09T20:48:42.058651+00:00",
-    "Marimekko": "2026-12-09T20:48:42.058653+00:00",
-    "Fiskars": "2026-12-09T20:48:42.058655+00:00",
-    "Valio": "2026-12-09T20:48:42.058657+00:00",
-    "Metsa": "2026-12-09T20:48:42.058659+00:00",
-    "IKEA": "2026-12-09T20:48:42.058661+00:00",
-    "Volvo": "2026-12-09T20:48:42.058663+00:00",
-    "H&M": "2026-12-09T20:48:42.058665+00:00",
-    "Ericsson": "2026-12-09T20:48:42.058667+00:00",
-    "Spotify": "2026-12-09T20:48:42.058669+00:00",
-    "Electrolux": "2026-12-09T20:48:42.058671+00:00",
-    "Skanska": "2026-12-09T20:48:42.058672+00:00",
-    "Tetra Pak": "2026-12-09T20:48:42.058674+00:00",
-    "SKF": "2026-12-09T20:48:42.058677+00:00",
-    "Nestle": "2026-12-09T20:48:42.058679+00:00",
-    "Rolex": "2026-12-09T20:48:42.058681+00:00",
-    "Swatch": "2026-12-09T20:48:42.058683+00:00",
-    "Novartis": "2026-12-09T20:48:42.058685+00:00",
-    "Roche": "2026-12-09T20:48:42.058687+00:00",
-    "UBS": "2026-12-09T20:48:42.058689+00:00",
-    "Lindt": "2026-12-09T20:48:42.058690+00:00",
-    "Omega": "2026-12-09T20:48:42.058692+00:00",
-    "Chopard": "2026-12-09T20:48:42.058694+00:00",
-    "Ferrari": "2026-12-09T20:48:42.058696+00:00",
-    "Lamborghini": "2026-12-09T20:48:42.058698+00:00",
-    "Gucci": "2026-12-09T20:48:42.058700+00:00",
-    "Prada": "2026-12-09T20:48:42.058702+00:00",
-    "Versace": "2026-12-09T20:48:42.058705+00:00",
-    "Fiat": "2026-12-09T20:48:42.058710+00:00",
-    "Pirelli": "2026-12-09T20:48:42.058712+00:00",
-    "Lavazza": "2026-12-09T20:48:42.058714+00:00",
-    "Eni": "2026-12-09T20:48:42.058715+00:00",
-    "Philips": "2026-12-09T20:48:42.058717+00:00",
-    "ASML": "2026-12-09T20:48:42.058719+00:00",
-    "ING": "2026-12-09T20:48:42.058721+00:00",
-    "Heineken": "2026-12-09T20:48:42.058723+00:00",
-    "KPN": "2026-12-09T20:48:42.058725+00:00",
-    "NXP": "2026-12-09T20:48:42.058727+00:00",
-    "Ahold Delhaize": "2026-12-09T20:48:42.058729+00:00",
-    "AkzoNobel": "2026-12-09T20:48:42.058731+00:00",
-    "Shell": "2026-12-09T20:48:42.058733+00:00",
-    "Rolls-Royce": "2026-12-09T20:48:42.058735+00:00",
-    "Bentley": "2026-12-09T20:48:42.058736+00:00",
-    "Burberry": "2026-12-09T20:48:42.058738+00:00",
-    "Dyson": "2026-12-09T20:48:42.058739+00:00",
-    "HSBC": "2026-12-09T20:48:42.058741+00:00",
-    "Unilever": "2026-12-09T20:48:42.058742+00:00",
-    "AstraZeneca": "2026-12-09T20:48:42.058744+00:00",
-    "BP": "2026-12-09T20:48:42.058746+00:00",
-    "Vodafone": "2026-12-09T20:48:42.058747+00:00",
-    "Louis Vuitton": "2026-12-09T20:48:42.058749+00:00",
-    "Chanel": "2026-12-09T20:48:42.058750+00:00",
-    "Hermes": "2026-12-09T20:48:42.058751+00:00",
-    "Dior": "2026-12-09T20:48:42.058753+00:00",
-    "L'Oreal": "2026-12-09T20:48:42.058754+00:00",
-    "Renault": "2026-12-09T20:48:42.058756+00:00",
-    "Airbus": "2026-12-09T20:48:42.058758+00:00",
-    "Danone": "2026-12-09T20:48:42.058759+00:00",
-    "EDF": "2026-12-09T20:48:42.058761+00:00",
-    "Samsung": "2026-12-09T20:48:42.058762+00:00",
-    "Hyundai": "2026-12-09T20:48:42.058764+00:00",
-    "LG": "2026-12-09T20:48:42.058765+00:00",
-    "Kia": "2026-12-09T20:48:42.058767+00:00",
-    "SK hynix": "2026-12-09T20:48:42.058768+00:00",
-    "Naver": "2026-12-09T20:48:42.058770+00:00",
-    "CJ": "2026-12-09T20:48:42.058771+00:00",
-    "Lotte": "2026-12-09T20:48:42.058773+00:00",
-    "Kakao": "2026-12-09T20:48:42.058774+00:00",
-    "Mercedes-Benz": "2026-12-09T20:48:42.058776+00:00",
-    "BMW": "2026-12-09T20:48:42.058777+00:00",
-    "Volkswagen": "2026-12-09T20:48:42.058779+00:00",
-    "Porsche": "2026-12-09T20:48:42.058780+00:00",
-    "Adidas": "2026-12-09T20:48:42.058782+00:00",
-    "Bosch": "2026-12-09T20:48:42.058783+00:00",
-    "Siemens": "2026-12-09T20:48:42.058785+00:00",
-    "SAP": "2026-12-09T20:48:42.058786+00:00",
-    "DHL": "2026-12-09T20:48:42.058788+00:00",
-    "Toyota": "2026-12-09T20:48:42.058789+00:00",
-    "Sony": "2026-12-09T20:48:42.058791+00:00",
-    "Nintendo": "2026-12-09T20:48:42.058792+00:00",
-    "Honda": "2026-12-09T20:48:42.058794+00:00",
-    "Canon": "2026-12-09T20:48:42.058795+00:00",
-    "Panasonic": "2026-12-09T20:48:42.058797+00:00",
-    "Uniqlo": "2026-12-09T20:48:42.058798+00:00",
-    "ASICS": "2026-12-09T20:48:42.058800+00:00",
-    "MUFG": "2026-12-09T20:48:42.058801+00:00",
-    "Huawei": "2026-12-09T20:48:42.058802+00:00",
-    "Alibaba": "2026-12-09T20:48:42.058804+00:00",
-    "TikTok": "2026-12-09T20:48:42.058805+00:00",
-    "Tencent": "2026-12-09T20:48:42.058807+00:00",
-    "Xiaomi": "2026-12-09T20:48:42.058808+00:00",
-    "BYD": "2026-12-09T20:48:42.058810+00:00",
-    "Lenovo": "2026-12-09T20:48:42.058811+00:00",
-    "JD.com": "2026-12-09T20:48:42.058813+00:00",
-    "Haier": "2026-12-09T20:48:42.058814+00:00",
-    "Apple": "2026-12-09T20:48:42.058816+00:00",
-    "Google": "2026-12-09T20:48:42.058818+00:00",
-    "Microsoft": "2026-12-09T20:48:42.058819+00:00",
-    "Amazon": "2026-12-09T20:48:42.058821+00:00",
-    "Nike": "2026-12-09T20:48:42.058822+00:00",
-    "Coca-Cola": "2026-12-09T20:48:42.058824+00:00",
-    "McDonald's": "2026-12-09T20:48:42.058825+00:00",
-    "Disney": "2026-12-09T20:48:42.058827+00:00",
-    "Meta": "2026-12-09T20:48:42.058828+00:00"
+    "Saudi Aramco": "2026-12-09T21:24:33.267707+00:00",
+    "SABIC": "2026-12-09T21:24:33.267711+00:00",
+    "stc": "2026-12-09T21:24:33.267714+00:00",
+    "Al Rajhi Bank": "2026-12-09T21:24:33.267716+00:00",
+    "Saudia": "2026-12-09T21:24:33.267717+00:00",
+    "Almarai": "2026-12-09T21:24:33.267719+00:00",
+    "Ma'aden": "2026-12-09T21:24:33.267722+00:00",
+    "ACWA Power": "2026-12-09T21:24:33.267723+00:00",
+    "Roshn": "2026-12-09T21:24:33.267725+00:00",
+    "RBC": "2026-12-09T21:24:33.267727+00:00",
+    "TD Bank": "2026-12-09T21:24:33.267729+00:00",
+    "Scotiabank": "2026-12-09T21:24:33.267730+00:00",
+    "Shopify": "2026-12-09T21:24:33.267732+00:00",
+    "Bombardier": "2026-12-09T21:24:33.267733+00:00",
+    "Cirque du Soleil": "2026-12-09T21:24:33.267735+00:00",
+    "Lululemon": "2026-12-09T21:24:33.267736+00:00",
+    "Canadian Tire": "2026-12-09T21:24:33.267738+00:00",
+    "Tim Hortons": "2026-12-09T21:24:33.267739+00:00",
+    "LEGO": "2026-12-09T21:24:33.267740+00:00",
+    "Novo Nordisk": "2026-12-09T21:24:33.267742+00:00",
+    "Maersk": "2026-12-09T21:24:33.267743+00:00",
+    "Carlsberg": "2026-12-09T21:24:33.267779+00:00",
+    "Arla": "2026-12-09T21:24:33.267782+00:00",
+    "Vestas": "2026-12-09T21:24:33.267783+00:00",
+    "Bang & Olufsen": "2026-12-09T21:24:33.267785+00:00",
+    "Orsted": "2026-12-09T21:24:33.267786+00:00",
+    "Danske Bank": "2026-12-09T21:24:33.267787+00:00",
+    "TSMC": "2026-12-09T21:24:33.267789+00:00",
+    "Foxconn": "2026-12-09T21:24:33.267791+00:00",
+    "ASUS": "2026-12-09T21:24:33.267792+00:00",
+    "Acer": "2026-12-09T21:24:33.267793+00:00",
+    "Pegatron": "2026-12-09T21:24:33.267795+00:00",
+    "MediaTek": "2026-12-09T21:24:33.267796+00:00",
+    "HTC": "2026-12-09T21:24:33.267797+00:00",
+    "Giant": "2026-12-09T21:24:33.267799+00:00",
+    "EVA Air": "2026-12-09T21:24:33.267801+00:00",
+    "Tata": "2026-12-09T21:24:33.267802+00:00",
+    "Reliance": "2026-12-09T21:24:33.267803+00:00",
+    "Infosys": "2026-12-09T21:24:33.267804+00:00",
+    "HCLTech": "2026-12-09T21:24:33.267806+00:00",
+    "Wipro": "2026-12-09T21:24:33.267807+00:00",
+    "Airtel": "2026-12-09T21:24:33.267809+00:00",
+    "SBI": "2026-12-09T21:24:33.267810+00:00",
+    "Adani": "2026-12-09T21:24:33.267812+00:00",
+    "Mahindra": "2026-12-09T21:24:33.267814+00:00",
+    "Inditex": "2026-12-09T21:24:33.267815+00:00",
+    "SEAT": "2026-12-09T21:24:33.267816+00:00",
+    "Iberia": "2026-12-09T21:24:33.267817+00:00",
+    "Telefonica": "2026-12-09T21:24:33.267819+00:00",
+    "Santander": "2026-12-09T21:24:33.267820+00:00",
+    "BBVA": "2026-12-09T21:24:33.267821+00:00",
+    "Mapfre": "2026-12-09T21:24:33.267822+00:00",
+    "Melia Hotels": "2026-12-09T21:24:33.267823+00:00",
+    "DIA": "2026-12-09T21:24:33.267825+00:00",
+    "Nokia": "2026-12-09T21:24:33.267826+00:00",
+    "KONE": "2026-12-09T21:24:33.267827+00:00",
+    "Supercell": "2026-12-09T21:24:33.267828+00:00",
+    "Metso": "2026-12-09T21:24:33.267829+00:00",
+    "Neste": "2026-12-09T21:24:33.267831+00:00",
+    "Marimekko": "2026-12-09T21:24:33.267832+00:00",
+    "Fiskars": "2026-12-09T21:24:33.267833+00:00",
+    "Valio": "2026-12-09T21:24:33.267834+00:00",
+    "Metsa": "2026-12-09T21:24:33.267835+00:00",
+    "IKEA": "2026-12-09T21:24:33.267836+00:00",
+    "Volvo": "2026-12-09T21:24:33.267837+00:00",
+    "H&M": "2026-12-09T21:24:33.267839+00:00",
+    "Ericsson": "2026-12-09T21:24:33.267840+00:00",
+    "Spotify": "2026-12-09T21:24:33.267841+00:00",
+    "Electrolux": "2026-12-09T21:24:33.267842+00:00",
+    "Skanska": "2026-12-09T21:24:33.267843+00:00",
+    "Tetra Pak": "2026-12-09T21:24:33.267844+00:00",
+    "SKF": "2026-12-09T21:24:33.267846+00:00",
+    "Nestle": "2026-12-09T21:24:33.267847+00:00",
+    "Rolex": "2026-12-09T21:24:33.267848+00:00",
+    "Swatch": "2026-12-09T21:24:33.267849+00:00",
+    "Novartis": "2026-12-09T21:24:33.267850+00:00",
+    "Roche": "2026-12-09T21:24:33.267851+00:00",
+    "UBS": "2026-12-09T21:24:33.267853+00:00",
+    "Lindt": "2026-12-09T21:24:33.267854+00:00",
+    "Omega": "2026-12-09T21:24:33.267855+00:00",
+    "Chopard": "2026-12-09T21:24:33.267856+00:00",
+    "Ferrari": "2026-12-09T21:24:33.267857+00:00",
+    "Lamborghini": "2026-12-09T21:24:33.267859+00:00",
+    "Gucci": "2026-12-09T21:24:33.267860+00:00",
+    "Prada": "2026-12-09T21:24:33.267861+00:00",
+    "Versace": "2026-12-09T21:24:33.267862+00:00",
+    "Fiat": "2026-12-09T21:24:33.267865+00:00",
+    "Pirelli": "2026-12-09T21:24:33.267866+00:00",
+    "Lavazza": "2026-12-09T21:24:33.267868+00:00",
+    "Eni": "2026-12-09T21:24:33.267869+00:00",
+    "Philips": "2026-12-09T21:24:33.267870+00:00",
+    "ASML": "2026-12-09T21:24:33.267872+00:00",
+    "ING": "2026-12-09T21:24:33.267873+00:00",
+    "Heineken": "2026-12-09T21:24:33.267874+00:00",
+    "KPN": "2026-12-09T21:24:33.267876+00:00",
+    "NXP": "2026-12-09T21:24:33.267877+00:00",
+    "Ahold Delhaize": "2026-12-09T21:24:33.267878+00:00",
+    "AkzoNobel": "2026-12-09T21:24:33.267879+00:00",
+    "Shell": "2026-12-09T21:24:33.267881+00:00",
+    "Rolls-Royce": "2026-12-09T21:24:33.267882+00:00",
+    "Bentley": "2026-12-09T21:24:33.267883+00:00",
+    "Burberry": "2026-12-09T21:24:33.267884+00:00",
+    "Dyson": "2026-12-09T21:24:33.267885+00:00",
+    "HSBC": "2026-12-09T21:24:33.267886+00:00",
+    "Unilever": "2026-12-09T21:24:33.267887+00:00",
+    "AstraZeneca": "2026-12-09T21:24:33.267888+00:00",
+    "BP": "2026-12-09T21:24:33.267889+00:00",
+    "Vodafone": "2026-12-09T21:24:33.267890+00:00",
+    "Louis Vuitton": "2026-12-09T21:24:33.267891+00:00",
+    "Chanel": "2026-12-09T21:24:33.267892+00:00",
+    "Hermes": "2026-12-09T21:24:33.267894+00:00",
+    "Dior": "2026-12-09T21:24:33.267895+00:00",
+    "L'Oreal": "2026-12-09T21:24:33.267896+00:00",
+    "Renault": "2026-12-09T21:24:33.267897+00:00",
+    "Airbus": "2026-12-09T21:24:33.267898+00:00",
+    "Danone": "2026-12-09T21:24:33.267900+00:00",
+    "EDF": "2026-12-09T21:24:33.267901+00:00",
+    "Samsung": "2026-12-09T21:24:33.267902+00:00",
+    "Hyundai": "2026-12-09T21:24:33.267903+00:00",
+    "LG": "2026-12-09T21:24:33.267904+00:00",
+    "Kia": "2026-12-09T21:24:33.267905+00:00",
+    "SK hynix": "2026-12-09T21:24:33.267906+00:00",
+    "Naver": "2026-12-09T21:24:33.267907+00:00",
+    "CJ": "2026-12-09T21:24:33.267908+00:00",
+    "Lotte": "2026-12-09T21:24:33.267909+00:00",
+    "Kakao": "2026-12-09T21:24:33.267910+00:00",
+    "Mercedes-Benz": "2026-12-09T21:24:33.267912+00:00",
+    "BMW": "2026-12-09T21:24:33.267913+00:00",
+    "Volkswagen": "2026-12-09T21:24:33.267914+00:00",
+    "Porsche": "2026-12-09T21:24:33.267915+00:00",
+    "Adidas": "2026-12-09T21:24:33.267916+00:00",
+    "Bosch": "2026-12-09T21:24:33.267917+00:00",
+    "Siemens": "2026-12-09T21:24:33.267918+00:00",
+    "SAP": "2026-12-09T21:24:33.267919+00:00",
+    "DHL": "2026-12-09T21:24:33.267921+00:00",
+    "Toyota": "2026-12-09T21:24:33.267922+00:00",
+    "Sony": "2026-12-09T21:24:33.267923+00:00",
+    "Nintendo": "2026-12-09T21:24:33.267924+00:00",
+    "Honda": "2026-12-09T21:24:33.267925+00:00",
+    "Canon": "2026-12-09T21:24:33.267926+00:00",
+    "Panasonic": "2026-12-09T21:24:33.267927+00:00",
+    "Uniqlo": "2026-12-09T21:24:33.267929+00:00",
+    "ASICS": "2026-12-09T21:24:33.267930+00:00",
+    "MUFG": "2026-12-09T21:24:33.267931+00:00",
+    "Huawei": "2026-12-09T21:24:33.267932+00:00",
+    "Alibaba": "2026-12-09T21:24:33.267933+00:00",
+    "TikTok": "2026-12-09T21:24:33.267934+00:00",
+    "Tencent": "2026-12-09T21:24:33.267935+00:00",
+    "Xiaomi": "2026-12-09T21:24:33.267936+00:00",
+    "BYD": "2026-12-09T21:24:33.267937+00:00",
+    "Lenovo": "2026-12-09T21:24:33.267938+00:00",
+    "JD.com": "2026-12-09T21:24:33.267939+00:00",
+    "Haier": "2026-12-09T21:24:33.267940+00:00",
+    "Apple": "2026-12-09T21:24:33.267941+00:00",
+    "Google": "2026-12-09T21:24:33.267942+00:00",
+    "Microsoft": "2026-12-09T21:24:33.267943+00:00",
+    "Amazon": "2026-12-09T21:24:33.267945+00:00",
+    "Nike": "2026-12-09T21:24:33.267946+00:00",
+    "Coca-Cola": "2026-12-09T21:24:33.267947+00:00",
+    "McDonald's": "2026-12-09T21:24:33.267948+00:00",
+    "Disney": "2026-12-09T21:24:33.267949+00:00",
+    "Meta": "2026-12-09T21:24:33.267950+00:00"
   }
 }
