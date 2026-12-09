@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-09T18:51:19.624026+00:00",
-  "job_count": 111,
+  "fetched_at": "2026-12-09T18:52:43.118981+00:00",
+  "job_count": 112,
   "sources": [
     {
       "name": "Remotive",
@@ -1774,6 +1774,36 @@
       "tags": [
         "programming"
       ]
+    },
+    {
+      "id": "12twenty-technical-customer-support-representative-2026",
+      "title": "Technical Customer Support Representative",
+      "company": "12twenty",
+      "location": "Remote — country eligibility not specified by employer",
+      "salary_text": "USD 55,000–60,000 per year",
+      "salary_monthly_usd": 4583.33,
+      "salary_range_monthly_usd": {
+        "min": 4583.33,
+        "max": 5000
+      },
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "Official Greenhouse posting says Remote and publishes USD 55,000–60,000 annual compensation. It does not explicitly confirm Egypt or worldwide eligibility; application form asks whether the candidate currently lives in the United States.",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "url": "https://job-boards.greenhouse.io/12twenty/jobs/4761426005",
+      "source": "12twenty — Official Greenhouse ATS",
+      "source_home": "https://job-boards.greenhouse.io/12twenty",
+      "source_id": "4761426005",
+      "description_excerpt": "Technical customer support role handling high-volume support tickets and troubleshooting APIs, SSO, and data integrations. Requires 2–3 years in technical support, ideally at a technology company, strong communication skills, and ability to explain technical issues clearly. Higher education or career-services support is a plus, not required.",
+      "tags": [
+        "Technical Support",
+        "Customer Support",
+        "APIs",
+        "SSO",
+        "Data Integration",
+        "Greenhouse"
+      ],
+      "review_reason": "Strong match to the candidate's technical/customer support and fintech troubleshooting background; pay and remote status are confirmed, but Egypt eligibility requires employer confirmation."
     },
     {
       "id": "remote-ok-1138681",
