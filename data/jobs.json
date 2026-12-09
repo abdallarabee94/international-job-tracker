@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "fetched_at": null,
+  "job_count": 0,
+  "sources": [
+    {
+      "name": "Remotive",
+      "url": "https://remotive.com/remote-jobs"
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteok.com"
+    }
+  ],
+  "errors": [],
+  "jobs": []
+}
