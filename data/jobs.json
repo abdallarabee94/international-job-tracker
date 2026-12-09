@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-09T17:51:15.103025+00:00",
-  "job_count": 110,
+  "fetched_at": "2026-12-09T18:40:46.065763+00:00",
+  "job_count": 111,
   "sources": [
     {
       "name": "Remotive",
@@ -964,6 +964,28 @@
       ]
     },
     {
+      "id": "remote-ok-1138780",
+      "title": "Paid Media Specialist",
+      "company": "Noventra Group Europe",
+      "location": "Remote — location not specified",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "published_at": "2026-12-08T18:15:49+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-noventra-group-europe-1138780",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1138780",
+      "description_excerpt": " Drive digital growth for Europe's most iconic luxury brands through Meta Ads and Google Ads â as Noventra Group expands across Asia and the Americas. View Role Brief [Apply for this Role] Compensation $65k â $85k per year Â· based on experience Location Remote worldwide Â· all time zones Benefits EU Standard holidays Â· leave Â· policy Schedule Full / Part flexible Â· your availability About Noventra ## Who We Are &amp; What You'll Do Noventra Group works with selected brands, retail partne",
+      "tags": [
+        "marketing",
+        "ads",
+        "facebook ads",
+        "google ads"
+      ]
+    },
+    {
       "id": "remote-ok-1138777",
       "title": "Production Manager (English Speaking)",
       "company": "ElevenLabs",
@@ -1397,25 +1419,6 @@
       "description_excerpt": " Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of workâwork that changes the worldâis what the tech industry was founded on. So, if you're ready to seize th",
       "tags": [
         "sales"
-      ]
-    },
-    {
-      "id": "remote-ok-1138734",
-      "title": "Sr. Financial Analyst",
-      "company": "Lyra Health",
-      "location": "US Only",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-08T00:20:07+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-lyra-health-1138734",
-      "source": "Remote OK",
-      "source_home": "https://remoteok.com",
-      "source_id": "1138734",
-      "description_excerpt": " About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has delivered more than 15 million sessions of mental health care, published more than 35 peer-reviewed studies, and delivered unmatched outcomes in terms of access, clinical effectiveness, and cost efficiency. Extensive peer-reviewed research confi",
-      "tags": [
-        "customer support"
       ]
     },
     {
@@ -2163,6 +2166,37 @@
         "Customer Service",
         "full_time"
       ]
+    },
+    {
+      "id": "bamboo-works-customer-support-fintech-crypto-2026-12",
+      "title": "Customer Support Specialist (Fintech & Crypto Payments)",
+      "company": "Bamboo Works",
+      "location": "Remote — worldwide stated by job listing aggregator; employer ATS says Remote",
+      "salary_text": "US$1,200–1,600 per month",
+      "salary_monthly_usd": 1200,
+      "salary_range_monthly_usd": {
+        "min": 1200,
+        "max": 1600
+      },
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "Employer ATS confirms Fully Remote but does not explicitly list eligible countries. RemJobs listing labels it Remote, Worldwide. Egypt eligibility needs confirmation from employer.",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "url": "https://bambooworks.applytojob.com/apply/snhlfjru9t/customer-support-specialist-fintech-crypto-payments",
+      "source": "Bamboo Works — Official ATS",
+      "source_home": "https://bambooworks.applytojob.com/apply",
+      "source_id": "snhlfjru9t",
+      "description_excerpt": "Full-time remote independent-contractor role supporting a fintech and digital-assets platform and crypto payment card. Duties include live chat/email support, account setup, KYC, card/payment troubleshooting, deposits and withdrawals, and escalations. Requires 3+ years of customer support/client services, preferably fintech or financial services, and familiarity with payment transactions and crypto/digital assets.",
+      "tags": [
+        "Customer Support",
+        "FinTech",
+        "Payments",
+        "KYC",
+        "Crypto",
+        "Zendesk",
+        "Freshdesk"
+      ],
+      "review_reason": "Strong experience match and salary meets the threshold; country eligibility is not explicit on the employer application page."
     },
     {
       "id": "remotive-2091212",
