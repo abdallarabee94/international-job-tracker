@@ -42,9 +42,11 @@ def board_refs(html, final_url):
         refs.add(("Lever", match.group(1), "eu" if "jobs.eu.lever.co" in match.group(0).lower() else "global"))
     for match in re.finditer(r"https?://jobs\.ashbyhq\.com/([a-z0-9_-]+)", text, re.I):
         refs.add(("Ashby", match.group(1), "global"))
-    for match in re.finditer(r"https?://careers\.smartrecruiters\.com/([a-z0-9_-]+)", text, re.I):
+    for match in re.finditer(r"https?://(?:careers|jobs)\.smartrecruiters\.com/([a-z0-9_-]+)", text, re.I):
         refs.add(("SmartRecruiters", match.group(1), "global"))
-    for match in re.finditer(r"https?://(?:apply\.)?([a-z0-9_-]+)\.workable\.com(?:/|$)", text, re.I):
+    for match in re.finditer(r"https?://apply\.workable\.com/([a-z0-9_-]+)", text, re.I):
+        refs.add(("Workable", match.group(1), "global"))
+    for match in re.finditer(r"https?://([a-z0-9_-]+)\.workable\.com(?:/|$)", text, re.I):
         refs.add(("Workable", match.group(1), "global"))
     for match in re.finditer(r"https?://([a-z0-9_-]+)\.wd(\d+)\.myworkdayjobs\.com/([a-z]{2}-[A-Z]{2}/)?([a-zA-Z0-9_-]+)", text, re.I):
         refs.add(("Workday", "|".join((match.group(1), "wd"+match.group(2), match.group(4))), "global"))
@@ -101,6 +103,8 @@ def salary_monthly(raw):
 
 def classify_eligibility(location, description):
     loc, desc = clean(location).lower(), plain(description).lower()
+    if any(x in desc for x in ("not available in egypt", "excluding egypt", "cannot hire in egypt", "not eligible in egypt", "egypt is not supported")):
+        return "Not eligible"
     if any(x in loc for x in ("egypt", "cairo")) or re.search(r"\b(residents? of|based in|located in|applicants? from|applicants? in|hire in)\s+egypt\b", desc):
         return "Egypt accepted"
     if any(x in loc for x in ("worldwide", "global", "anywhere", "remote - anywhere")):
