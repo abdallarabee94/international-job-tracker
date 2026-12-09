@@ -16,7 +16,7 @@ A bilingual (English / Arabic), responsive personal job-search workspace for an 
 - Add, edit status, search, filter, and delete saved opportunities.
 - Track Saved, Ready to apply, Applied, Interview, Offer, Rejected, and Not a fit.
 - Qualification check based on remote status, Egypt eligibility, and normalized monthly salary.
-- Company directory (162 employers) with official career links and ATS search shortcuts.
+- Company directory (162 employers across 18 countries), discovered ATS board links, and a searchable employer-direct ATS vacancy feed.
 - CSV export of tracked opportunities.
 - Multiple CV library for PDF, DOCX, and TXT files (stored locally in the browser using IndexedDB).
 - Browser-side PDF / DOCX text extraction where supported; scanned PDFs may require OCR.
