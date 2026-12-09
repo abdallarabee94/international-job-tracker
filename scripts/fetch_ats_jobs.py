@@ -18,6 +18,11 @@ def get(url, timeout=15):
     with urlopen(req, timeout=timeout) as response:
         return response.read().decode("utf-8", "replace"), response.geturl()
 
+def post_json(url, payload, timeout=15):
+    req = Request(url, data=json.dumps(payload).encode("utf-8"), headers={**HEADERS, "Content-Type":"application/json", "Accept":"application/json"}, method="POST")
+    with urlopen(req, timeout=timeout) as response:
+        return json.loads(response.read().decode("utf-8", "replace"))
+
 def clean(value):
     return re.sub(r"\s+", " ", str(value or "")).strip()
 
@@ -37,6 +42,12 @@ def board_refs(html, final_url):
         refs.add(("Lever", match.group(1), "eu" if "jobs.eu.lever.co" in match.group(0).lower() else "global"))
     for match in re.finditer(r"https?://jobs\.ashbyhq\.com/([a-z0-9_-]+)", text, re.I):
         refs.add(("Ashby", match.group(1), "global"))
+    for match in re.finditer(r"https?://careers\.smartrecruiters\.com/([a-z0-9_-]+)", text, re.I):
+        refs.add(("SmartRecruiters", match.group(1), "global"))
+    for match in re.finditer(r"https?://(?:apply\.)?([a-z0-9_-]+)\.workable\.com(?:/|$)", text, re.I):
+        refs.add(("Workable", match.group(1), "global"))
+    for match in re.finditer(r"https?://([a-z0-9_-]+)\.wd(\d+)\.myworkdayjobs\.com/([a-z]{2}-[A-Z]{2}/)?([a-zA-Z0-9_-]+)", text, re.I):
+        refs.add(("Workday", "|".join((match.group(1), "wd"+match.group(2), match.group(4))), "global"))
     for match in re.finditer(r"greenhouse\.io/embed/job_board\?[^\"'\s>]*for=([a-z0-9_-]+)", text, re.I):
         refs.add(("Greenhouse", match.group(1), "global"))
     return refs
@@ -180,6 +191,68 @@ def fetch_ashby(slug, company):
         if record: out.append(record)
     return out
 
+def fetch_smartrecruiters(slug, company):
+    payload = json.loads(get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=100&offset=0")[0])
+    out = []
+    for item in payload.get("content", []):
+        try:
+            detail = json.loads(get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings/{item.get('id')}")[0])
+        except Exception:
+            detail = item
+        loc_obj = detail.get("location") or item.get("location") or {}
+        location = loc_obj.get("fullLocation") or ", ".join(str(loc_obj.get(k,"")) for k in ("city","region","country")) or ""
+        sections = (detail.get("jobAd") or {}).get("sections") or []
+        desc = " ".join(str(x.get("text","")) for x in sections) or detail.get("description") or ""
+        salary = detail.get("salary") or detail.get("compensation") or ""
+        url = detail.get("applyUrl") or detail.get("jobAdUrl") or item.get("applyUrl") or item.get("jobAdUrl")
+        rec = normalize(company, "SmartRecruiters", detail.get("name") or item.get("name"), location, desc, url, detail.get("releasedDate") or item.get("releasedDate"), salary, job_id=item.get("id"))
+        if rec: out.append(rec)
+    return out
+
+def fetch_workable(slug, company):
+    payload = json.loads(get(f"https://www.workable.com/api/accounts/{slug}?details=true")[0])
+    out = []
+    for item in payload.get("jobs", []):
+        loc = item.get("location") or {}
+        location = loc if isinstance(loc, str) else ", ".join(str(loc.get(k,"")) for k in ("city","region","country"))
+        remote = item.get("telecommuting") is True
+        if remote: location = "Remote"
+        salary = item.get("salary") or {}
+        salary_text = " ".join(str(v) for v in salary.values()) if isinstance(salary, dict) else str(salary or "")
+        desc = item.get("description") or item.get("full_description") or item.get("short_description") or ""
+        url = item.get("url") or item.get("application_url")
+        rec = normalize(company, "Workable", item.get("title"), location, desc, url, item.get("created_at"), salary_text, "Remote" if remote else "", item.get("shortcode") or item.get("id"))
+        if rec: out.append(rec)
+    return out
+
+def fetch_workday(ref, company):
+    tenant, wd, site = ref.split("|", 2)
+    host = f"https://{tenant}.{wd}.myworkdayjobs.com"
+    endpoint = f"{host}/wday/cxs/{tenant}/{site}/jobs"
+    out, offset, total = [], 0, 0
+    while offset == 0 or offset < min(total, 200):
+        payload = post_json(endpoint, {"limit":20,"offset":offset,"searchText":"","appliedFacets":{}})
+        postings = payload.get("jobPostings", [])
+        total = int(payload.get("total", len(postings)) or 0)
+        if not postings: break
+        for item in postings:
+            title = item.get("title") or item.get("jobTitle")
+            if not role_match(title, ""): continue
+            external = item.get("externalPath") or ""
+            try:
+                detail = json.loads(get(host + f"/wday/cxs/{tenant}/{site}" + external)[0])
+                info = detail.get("jobPostingInfo") or detail
+            except Exception:
+                info = item
+            desc = info.get("jobDescription") or info.get("description") or ""
+            location = info.get("location") or item.get("locationsText") or item.get("location") or ""
+            url = info.get("externalUrl") or (host + external if external else "")
+            rec = normalize(company, "Workday", info.get("title") or title, location, desc, url, info.get("postedOn") or item.get("postedOn"), info.get("salary") or "", info.get("workplaceType"), info.get("jobPostingId") or item.get("bulletFields"))
+            if rec: out.append(rec)
+        offset += len(postings)
+        if len(postings) < 20: break
+    return out
+
 def main():
     companies = json.loads(COMPANIES.read_text(encoding="utf-8")).get("companies", [])
     discovered, scan_errors = {}, []
@@ -196,6 +269,9 @@ def main():
             if provider == "Greenhouse": jobs.extend(fetch_greenhouse(slug, company))
             elif provider == "Lever": jobs.extend(fetch_lever(slug, company, region))
             elif provider == "Ashby": jobs.extend(fetch_ashby(slug, company))
+            elif provider == "SmartRecruiters": jobs.extend(fetch_smartrecruiters(slug, company))
+            elif provider == "Workable": jobs.extend(fetch_workable(slug, company))
+            elif provider == "Workday": jobs.extend(fetch_workday(slug, company))
         except Exception as exc:
             api_errors.append({"company": company, "provider": provider, "board": slug, "error": clean(exc)[:200]})
         time.sleep(0.15)
