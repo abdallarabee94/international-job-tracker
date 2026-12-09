@@ -12,7 +12,7 @@ A responsive personal job-search dashboard for an Egypt-based candidate.
 - Add, search, filter, and delete job opportunities.
 - Track Saved, Ready to apply, Applied, Interview, Offer, Rejected, and Not a fit.
 - Qualification indicator based on remote status, Egypt eligibility, and monthly salary.
-- Company directory and CSV export.
+- Company directory and CSV export.\n- Multi-CV library for PDF, DOCX, and TXT originals (stored locally in the browser with IndexedDB).\n- Job-specific tailored CV drafts linked to saved opportunities, with editable text and TXT export.
 - Browser-local persistence with localStorage.
 - Responsive desktop and mobile interface.
 
@@ -31,11 +31,11 @@ Then visit http://localhost:8000.
 4. Find the public URL in Settings → Pages.
 
 ## Scope and safety
-This MVP is a tracker, **not a live job scraper** and it does not submit applications. Add only genuine job postings and keep the original employer/ATS URL. Do not mark a job qualified unless its original listing confirms all target criteria. Data is stored only in the current browser; it does not sync between devices. Never store passwords, API keys, passport details, or sensitive application documents in this public repository.
+This MVP is a tracker, **not a live job scraper** and it does not submit applications. Add only genuine job postings and keep the original employer/ATS URL. Do not mark a job qualified unless its original listing confirms all target criteria. Job and application data is stored in localStorage; CV files and tailored drafts are stored in IndexedDB in the current browser. Neither syncs between devices. Uploaded CVs are not sent to a server. PDF/DOCX files are preserved as originals, but their text is not automatically extracted in this MVP; paste the CV text into the editor to tailor it. Tailored drafts currently download as TXT. Never store passwords, API keys, passport details, or sensitive application documents in this public repository.
 
 ## Planned next steps
 - Verified job-source ingestion and duplicate detection.
 - CV/job-description matching with evidence.
-- Tailored CV and cover-letter drafting.
+- Automatic PDF/DOCX text extraction and polished DOCX/PDF export.\n- AI-assisted job-to-CV matching and evidence-based tailoring suggestions.
 - Secure backend and cross-device synchronization.
 - Human-confirmed application workflow; never submit without explicit approval.
