@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "description": "Manually reviewed employer/ATS listings. Keep eligibility Unverified unless the employer explicitly confirms Egypt or worldwide eligibility.",
+  "jobs": [
+    {
+      "id": "bamboo-works-customer-support-fintech-crypto-2026-12",
+      "title": "Customer Support Specialist (Fintech & Crypto Payments)",
+      "company": "Bamboo Works",
+      "location": "Remote — worldwide stated by job listing aggregator; employer ATS says Remote",
+      "salary_text": "US$1,200–1,600 per month",
+      "salary_monthly_usd": 1200,
+      "salary_range_monthly_usd": {
+        "min": 1200,
+        "max": 1600
+      },
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "Employer ATS confirms Fully Remote but does not explicitly list eligible countries. RemJobs listing labels it Remote, Worldwide. Egypt eligibility needs confirmation from employer.",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "url": "https://bambooworks.applytojob.com/apply/snhlfjru9t/customer-support-specialist-fintech-crypto-payments",
+      "source": "Bamboo Works — Official ATS",
+      "source_home": "https://bambooworks.applytojob.com/apply",
+      "source_id": "snhlfjru9t",
+      "description_excerpt": "Full-time remote independent-contractor role supporting a fintech and digital-assets platform and crypto payment card. Duties include live chat/email support, account setup, KYC, card/payment troubleshooting, deposits and withdrawals, and escalations. Requires 3+ years of customer support/client services, preferably fintech or financial services, and familiarity with payment transactions and crypto/digital assets.",
+      "tags": [
+        "Customer Support",
+        "FinTech",
+        "Payments",
+        "KYC",
+        "Crypto",
+        "Zendesk",
+        "Freshdesk"
+      ],
+      "review_reason": "Strong experience match and salary meets the threshold; country eligibility is not explicit on the employer application page."
+    }
+  ]
+}
