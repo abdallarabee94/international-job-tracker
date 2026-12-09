@@ -300,7 +300,9 @@ def main():
             elif provider == "SmartRecruiters": jobs.extend(fetch_smartrecruiters(slug, company))
             elif provider == "Workable": jobs.extend(fetch_workable(slug, company))
             elif provider == "Workday":
-                api_errors.append({"company": company, "provider": provider, "board": slug, "error": "Detected Workday career site; automated public endpoint access may be blocked. Kept as a source for manual review; no anti-bot controls are bypassed."})
+                # Use Workday's public CXS jobs endpoint when available. If a tenant
+                # blocks anonymous access, record the error and keep its board link.
+                jobs.extend(fetch_workday(slug, company))
             elif provider == "SAP SuccessFactors":
                 api_errors.append({"company": company, "provider": provider, "board": slug, "error": "Detected SAP SuccessFactors career portal; tenant-specific public APIs are not assumed. Kept for manual review; no authentication or access controls are bypassed."})
         except Exception as exc:
