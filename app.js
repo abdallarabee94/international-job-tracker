@@ -77,7 +77,7 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
 
 /* Multi-CV library with browser-side PDF/DOCX/TXT text extraction */
 (function(){
- const DB_NAME='careeros.cv-library.v2';
+ const DB_NAME='careeros.cv-library.v1';
  const byId=id=>document.getElementById(id);
  let db=null,items=[];
  const MAX_FILE_SIZE=20*1024*1024;
