@@ -42,7 +42,7 @@ The app loads the published `data/jobs.json` cache. Users can refresh the cache 
 
 ### Weekly company ATS discovery
 
-A separate workflow runs `scripts/fetch_ats_jobs.py` weekly and checks the official career pages in `data/companies.json` (162 employers). Supported public ATS integrations include Greenhouse, Lever, Ashby, SmartRecruiters, and Workable. Workday boards are discovered and recorded for manual review when automated public access is blocked; the scanner does not bypass anti-bot controls.
+A separate workflow runs `scripts/fetch_ats_jobs.py` weekly and checks the official career pages in `data/companies.json` (162 employers). Automated public job imports support Greenhouse, Lever, Ashby, SmartRecruiters, and Workable. Workday and SAP SuccessFactors career portals are also discovered and recorded for manual review when access is blocked or tenant APIs are not standardized; the scanner does not bypass anti-bot or authentication controls.
 
 The Sources page reports the latest scan timestamp, companies scanned, boards discovered, ATS jobs imported, and scan issues / blocked boards.
 
