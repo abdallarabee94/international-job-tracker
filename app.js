@@ -74,7 +74,7 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
  const DB_NAME='careeros.cv-library.v1';
  const byId=id=>document.getElementById(id);
  let db=null, items=[];
- function openDB(){return new Promise((resolve,reject){const req=indexedDB.open(DB_NAME,1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('items'))req.result.createObjectStore('items',{keyPath:'id'});};req.onsuccess=()=>{db=req.result;resolve();};req.onerror=()=>reject(req.error);});}
+ function openDB(){return new Promise((resolve,reject)=>{const req=indexedDB.open(DB_NAME,1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('items'))req.result.createObjectStore('items',{keyPath:'id'});};req.onsuccess=()=>{db=req.result;resolve();};req.onerror=()=>reject(req.error);});}
  function allItems(){return new Promise((resolve,reject)=>{const req=db.transaction('items','readonly').objectStore('items').getAll();req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);});}
  function saveItem(item){return new Promise((resolve,reject)=>{const req=db.transaction('items','readwrite').objectStore('items').put(item);req.onsuccess=()=>resolve();req.onerror=()=>reject(req.error);});}
  function deleteItem(id){return new Promise((resolve,reject)=>{const req=db.transaction('items','readwrite').objectStore('items').delete(id);req.onsuccess=()=>resolve();req.onerror=()=>reject(req.error);});}
