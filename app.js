@@ -186,6 +186,7 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
   const downloadVersion=event.target.closest('[data-cv-download]');if(downloadVersion){const v=items.find(x=>x.id===downloadVersion.dataset.cvDownload);if(v)preview(v);}
  });
  document.querySelector('[data-page="cvs"]')?.addEventListener('click',fillSelects);
+ document.addEventListener('careeros:jobs-updated',render);
  openDB().then(reload).catch(error=>{const progress=byId('cvProgress');if(progress)progress.textContent=error.message||'Local CV storage is unavailable.';toast('CV storage unavailable. Check browser storage permissions.');});
 })();
 
