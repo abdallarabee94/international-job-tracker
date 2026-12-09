@@ -11,6 +11,10 @@ class Eligibility(unittest.TestCase):
     def test_country_list_is_not_worldwide(self):
         self.check("Argentina, Brazil, Mexico", "We hire anywhere in the world", "Not eligible")
 
+    def test_employer_override_of_ats_country_list(self):
+        self.check("Poland, Serbia, Spain", "We welcome applicants from anywhere in the world—please disregard the listed countries, which are included only due to system requirements.", "Worldwide")
+        self.check("Poland, Serbia, Spain", "Please disregard the listed countries. Candidates must be based in the EU.", "Not eligible")
+
     def test_us_only(self):
         self.check("US Only", "", "Not eligible")
         self.check("New York, NY or Remote", "", "Not eligible")
