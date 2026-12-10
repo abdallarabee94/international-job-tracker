@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-09T21:24:33.267601+00:00",
+  "fetched_at": "2026-12-10T06:09:12.563735+00:00",
   "companies_scanned": 162,
-  "ats_boards_discovered": 65,
-  "jobs_found": 27,
+  "ats_boards_discovered": 72,
+  "jobs_found": 43,
   "jobs": [
     {
       "id": "ats-greenhouse-7903661",
@@ -69,27 +69,6 @@
       ]
     },
     {
-      "id": "ats-greenhouse-8324482",
-      "title": "Contract Senior Data Analyst, Firefox",
-      "company": "Mozilla",
-      "location": "Remote Germany",
-      "salary_text": "pay-range&quot;&gt;&lt;span&gt;$62,100&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$82,800 USD&l",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-12-01T15:08:40-05:00",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
-      "source_id": "8324482",
-      "description_excerpt": "&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;The Gecko platform is the core engine of our product experience. To maintain competitiveness and user satisfaction, we must move beyond surface-level metrics to understand the deep correlations between engine performance and real-world user behavior. We currently face challenges with data quality, such as bot contamination in nightly telemetry, which obscures our understanding of true performance trends. A dedicated analyst is required to bridge the gap between engineering telemetry and actionable product strategy, ensuring that leadership has high-fidelity data to prioritize performance guardrails and technical budgets.&lt;/span&gt;&l",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ]
-    },
-    {
       "id": "ats-greenhouse-8324476",
       "title": "Contract Senior Data Analyst, Firefox",
       "company": "Mozilla",
@@ -104,6 +83,27 @@
       "source": "Greenhouse — Official ATS",
       "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
       "source_id": "8324476",
+      "description_excerpt": "&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;The Gecko platform is the core engine of our product experience. To maintain competitiveness and user satisfaction, we must move beyond surface-level metrics to understand the deep correlations between engine performance and real-world user behavior. We currently face challenges with data quality, such as bot contamination in nightly telemetry, which obscures our understanding of true performance trends. A dedicated analyst is required to bridge the gap between engineering telemetry and actionable product strategy, ensuring that leadership has high-fidelity data to prioritize performance guardrails and technical budgets.&lt;/span&gt;&l",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-8324482",
+      "title": "Contract Senior Data Analyst, Firefox",
+      "company": "Mozilla",
+      "location": "Remote Germany",
+      "salary_text": "pay-range&quot;&gt;&lt;span&gt;$62,100&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$82,800 USD&l",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-01T15:08:40-05:00",
+      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
+      "source_id": "8324482",
       "description_excerpt": "&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;The Gecko platform is the core engine of our product experience. To maintain competitiveness and user satisfaction, we must move beyond surface-level metrics to understand the deep correlations between engine performance and real-world user behavior. We currently face challenges with data quality, such as bot contamination in nightly telemetry, which obscures our understanding of true performance trends. A dedicated analyst is required to bridge the gap between engineering telemetry and actionable product strategy, ensuring that leadership has high-fidelity data to prioritize performance guardrails and technical budgets.&lt;/span&gt;&l",
       "tags": [
         "ATS",
@@ -195,6 +195,69 @@
       ]
     },
     {
+      "id": "ats-workable-64B2F0AE97",
+      "title": "Support Specialist (APAC) - Remote",
+      "company": "360dialog",
+      "location": "Remote",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-11-30",
+      "url": "https://apply.workable.com/j/64B2F0AE97",
+      "source": "Workable — Official ATS",
+      "source_home": "https://apply.workable.com/j/64B2F0AE97",
+      "source_id": "64B2F0AE97",
+      "description_excerpt": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap table, we are free to do what makes sense from the business, tech and product perspective. Our mission is to enable businesses to not only adapt messaging channels but also use them for performance use cases and drive revenue through them. We love to use state of the art engineering methods all over the place, in software development, tech operations but you will find them also in non-tech areas through the whole organization. We are lookin",
+      "tags": [
+        "ATS",
+        "Workable"
+      ]
+    },
+    {
+      "id": "ats-workable-6F7D195A92",
+      "title": "Support Specialist (EMEA) - Remote",
+      "company": "360dialog",
+      "location": "Remote",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-11-30",
+      "url": "https://apply.workable.com/j/6F7D195A92",
+      "source": "Workable — Official ATS",
+      "source_home": "https://apply.workable.com/j/6F7D195A92",
+      "source_id": "6F7D195A92",
+      "description_excerpt": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap table, we are free to do what makes sense from the business, tech and product perspective. Our mission is to enable businesses to not only adapt messaging channels but also use them for performance use cases and drive revenue through them. We love to use state of the art engineering methods all over the place, in software development, tech operations but you will find them also in non-tech areas through the whole organization. We are lookin",
+      "tags": [
+        "ATS",
+        "Workable"
+      ]
+    },
+    {
+      "id": "ats-workable-F9998B9965",
+      "title": "Support Specialist (LATAM) - Remote",
+      "company": "360dialog",
+      "location": "Remote",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-11-30",
+      "url": "https://apply.workable.com/j/F9998B9965",
+      "source": "Workable — Official ATS",
+      "source_home": "https://apply.workable.com/j/F9998B9965",
+      "source_id": "F9998B9965",
+      "description_excerpt": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap table, we are free to do what makes sense from the business, tech and product perspective. Our mission is to enable businesses to not only adapt messaging channels but also use them for performance use cases and drive revenue through them. We love to use state of the art engineering methods all over the place, in software development, tech operations but you will find them also in non-tech areas through the whole organization. We are lookin",
+      "tags": [
+        "ATS",
+        "Workable"
+      ]
+    },
+    {
       "id": "ats-greenhouse-8692880002",
       "title": "Senior Support Engineer",
       "company": "GitLab",
@@ -279,6 +342,27 @@
       ]
     },
     {
+      "id": "ats-ashby-b3f21933-4009-4454-899a-8e8a17f7ddfb",
+      "title": "Technical Account Manager (APJ)",
+      "company": "Supabase",
+      "location": "Remote, Japan",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-11-06T16:50:55.330+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/b3f21933-4009-4454-899a-8e8a17f7ddfb",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/b3f21933-4009-4454-899a-8e8a17f7ddfb",
+      "source_id": "b3f21933-4009-4454-899a-8e8a17f7ddfb",
+      "description_excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABOUT THE ROLE We’re seeking a Technical Account Manager (TAM) to be the primary technical partner for our Team & customers after the sale, helping them adopt, operate, and get long-term value from Supabase. At Supabase, TAMs are the technical owners of their assigned accounts, working closely with our most valuable customers to: - Understand each customer’s architecture, use cases, constraints, and goals. - Validate de",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
+    },
+    {
       "id": "ats-greenhouse-8701290002",
       "title": "Senior Assigned Support Engineer (EMEA)",
       "company": "GitLab",
@@ -297,6 +381,27 @@
       "tags": [
         "ATS",
         "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-ashby-8999613e-cbca-4a00-9516-09681a46749e",
+      "title": "Billing Support Specialist",
+      "company": "Supabase",
+      "location": "Remote, Global",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-11-02T17:12:21.207+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/8999613e-cbca-4a00-9516-09681a46749e",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/8999613e-cbca-4a00-9516-09681a46749e",
+      "source_id": "8999613e-cbca-4a00-9516-09681a46749e",
+      "description_excerpt": "ABOUT THE ROLE We’re looking for a Billing Support Specialist to play a critical role in shaping our billing experience. You’ll take ownership of customer billing inquiries across EMEA, partnering directly with customers and working cross-functionally with our Billing Engineering team. Beyond resolving issues, you’ll help identify patterns, improve workflows, and contribute to product enhancements that scale. This role is ideal for someone who thrives in async, fast-paced environments and is excited about helping millions of customers. WHAT YOU’LL BE RESPONSIBLE FOR In this role, you’ll: - Provide initial and timely responses to all support cases for a variety of topics, from billing or pre-",
+      "tags": [
+        "ATS",
+        "Ashby"
       ]
     },
     {
@@ -405,6 +510,27 @@
       ]
     },
     {
+      "id": "ats-greenhouse-8177715",
+      "title": "Staff Technical Support Manager, Enterprise",
+      "company": "Mozilla",
+      "location": "Remote",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-10-30T08:42:56-04:00",
+      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8177715",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8177715",
+      "source_id": "8177715",
+      "description_excerpt": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt; &lt;div&gt; &lt;div&gt;To learn the Hiring Ranges for this position, please select your location from the &lt;strong&gt;Apply Now&lt;/strong&gt; dropdown menu.&lt;/div&gt; &lt;p style=&quot;text-align: justify; line-height: 1;&quot;&gt;To learn more about our Hiring Range System, please click this &lt;a href=&quot;https://docs.google.com/document/d/1ylUe7Ou0EbsOtGRBtUv1sSld3lbZ4mrYzo59tEkSjY8/edit?usp=sharing&quot; target=&quot;_blank&quot;&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;&lt;strong&gt;link.&lt;/strong&gt;&lt;/span&gt;&lt;/a&gt;&lt;/p&gt; &lt;strong&gt;Why Mozilla?&lt;/strong&gt; &lt;",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
       "id": "ats-greenhouse-8220780",
       "title": "Staff Technical Support Manager, Enterprise",
       "company": "Mozilla",
@@ -426,24 +552,66 @@
       ]
     },
     {
-      "id": "ats-greenhouse-8177715",
-      "title": "Staff Technical Support Manager, Enterprise",
-      "company": "Mozilla",
+      "id": "ats-ashby-4857bb69-da99-4027-87f1-a6a4d03699b3",
+      "title": "Support Engineer (APAC - Weekends)",
+      "company": "Supabase",
+      "location": "Remote, APAC",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-10-26T14:29:18.961+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/4857bb69-da99-4027-87f1-a6a4d03699b3",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/4857bb69-da99-4027-87f1-a6a4d03699b3",
+      "source_id": "4857bb69-da99-4027-87f1-a6a4d03699b3",
+      "description_excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Engineers to provide world-class developer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the product engineering and growth teams. You will: - Provide initial and timely responses to all support cases for a variety of topics, from billing or pre-sales requests to optimi",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-5000283101",
+      "title": "Customer Service Representative (English)",
+      "company": "PrimeXBT",
       "location": "Remote",
       "salary_text": "",
       "salary_monthly_usd": null,
       "work": "Fully remote",
       "eligibility": "Unverified",
       "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-10-30T08:42:56-04:00",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8177715",
+      "published_at": "2026-10-08T01:58:22-04:00",
+      "url": "https://job-boards.eu.greenhouse.io/primexbt/jobs/5000283101",
       "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8177715",
-      "source_id": "8177715",
-      "description_excerpt": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt; &lt;div&gt; &lt;div&gt;To learn the Hiring Ranges for this position, please select your location from the &lt;strong&gt;Apply Now&lt;/strong&gt; dropdown menu.&lt;/div&gt; &lt;p style=&quot;text-align: justify; line-height: 1;&quot;&gt;To learn more about our Hiring Range System, please click this &lt;a href=&quot;https://docs.google.com/document/d/1ylUe7Ou0EbsOtGRBtUv1sSld3lbZ4mrYzo59tEkSjY8/edit?usp=sharing&quot; target=&quot;_blank&quot;&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;&lt;strong&gt;link.&lt;/strong&gt;&lt;/span&gt;&lt;/a&gt;&lt;/p&gt; &lt;strong&gt;Why Mozilla?&lt;/strong&gt; &lt;",
+      "source_home": "https://job-boards.eu.greenhouse.io/primexbt/jobs/5000283101",
+      "source_id": "5000283101",
+      "description_excerpt": "&lt;p&gt;&lt;strong&gt;How you are going to make an impact 🛠 &lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Respond to customer queries promptly and efficiently through emails, live chat and phone calls.&lt;/li&gt; &lt;li&gt;Work together with various departments to address complex problems and escalate issues when necessary.&lt;/li&gt; &lt;li&gt;Conduct follow-ups with customers to ensure their concerns are resolved. Perform troubleshooting using different diagnostic techniques.&lt;/li&gt; &lt;li&gt;Record and document repetitive issues to contribute to process improvement.&lt;/li&gt; &lt;li&gt;Generate pertinent informational materials, including FAQ articles, user manuals, and tutorials.&",
       "tags": [
         "ATS",
         "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-ashby-ab8d1463-bc97-417f-97b1-bfc1fe619b3e",
+      "title": "Database Support Engineer (Japanese Speaking)",
+      "company": "Supabase",
+      "location": "Remote, APAC",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-09-23T13:58:42.792+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/ab8d1463-bc97-417f-97b1-bfc1fe619b3e",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/ab8d1463-bc97-417f-97b1-bfc1fe619b3e",
+      "source_id": "ab8d1463-bc97-417f-97b1-bfc1fe619b3e",
+      "description_excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABOUT THE ROLE We’re looking for an experienced, fluent Japanese speaking Database Support Engineer to join our Support Team and help developers unblock complex issues, build more reliably, and get the most out of the Supabase platform. You’ll work closely with customers and engineering, helping us improve product quality and developer experience based on real-world usage. This role is ideal for someone who thrives in a",
+      "tags": [
+        "ATS",
+        "Ashby"
       ]
     },
     {
@@ -552,6 +720,48 @@
       ]
     },
     {
+      "id": "ats-ashby-dcf09dfe-55bc-44ba-b5db-1a2de7f33216",
+      "title": "Support Engineer (AMER - Weekends)",
+      "company": "Supabase",
+      "location": "Remote, AMER",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-07-31T22:08:18.588+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/dcf09dfe-55bc-44ba-b5db-1a2de7f33216",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/dcf09dfe-55bc-44ba-b5db-1a2de7f33216",
+      "source_id": "dcf09dfe-55bc-44ba-b5db-1a2de7f33216",
+      "description_excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Engineers to provide world-class developer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the product engineering and growth teams. You will: - Provide initial and timely responses to all support cases for a variety of topics, from billing or pre-sales requests to optimi",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
+    },
+    {
+      "id": "ats-ashby-590a0742-97f1-47f4-81a2-567efc939ae2",
+      "title": "Support Engineer (EMEA - Weekends)",
+      "company": "Supabase",
+      "location": "Remote, EMEA",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-07-31T19:04:49.027+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/590a0742-97f1-47f4-81a2-567efc939ae2",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/590a0742-97f1-47f4-81a2-567efc939ae2",
+      "source_id": "590a0742-97f1-47f4-81a2-567efc939ae2",
+      "description_excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Engineers to provide world-class developer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the product engineering and growth teams. You will: - Provide initial and timely responses to all support cases for a variety of topics, from billing or pre-sales requests to optimi",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
+    },
+    {
       "id": "ats-ashby-45393747-1ed7-4eb9-bcda-4c74fe5e9824",
       "title": "Staff Data Analyst, Marketing",
       "company": "1Password",
@@ -571,6 +781,132 @@
         "ATS",
         "Ashby"
       ]
+    },
+    {
+      "id": "ats-ashby-62945518-2468-4cf5-9f36-904b60f75183",
+      "title": "Database Support Engineer (APAC)",
+      "company": "Supabase",
+      "location": "Remote, APAC",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2025-12-17T21:46:32.608+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/62945518-2468-4cf5-9f36-904b60f75183",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/62945518-2468-4cf5-9f36-904b60f75183",
+      "source_id": "62945518-2468-4cf5-9f36-904b60f75183",
+      "description_excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABOUT THE ROLE We’re looking for an experienced Database Support Engineer to join our Support Team and help developers unblock complex issues, build more reliably, and get the most out of the Supabase platform. You’ll work closely with customers and engineering, helping us improve product quality and developer experience based on real-world usage. This role is ideal for someone who thrives in async, fast-paced environme",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
+    },
+    {
+      "id": "ats-ashby-3889002e-536e-4046-a330-70e942b0cc96",
+      "title": "Database Support Engineer (EMEA)",
+      "company": "Supabase",
+      "location": "Remote, EMEA",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2025-12-17T21:45:16.304+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/3889002e-536e-4046-a330-70e942b0cc96",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/3889002e-536e-4046-a330-70e942b0cc96",
+      "source_id": "3889002e-536e-4046-a330-70e942b0cc96",
+      "description_excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABOUT THE ROLE We’re looking for an experienced Database Support Engineer to join our Support Team and help developers unblock complex issues, build more reliably, and get the most out of the Supabase platform. You’ll work closely with customers and engineering, helping us improve product quality and developer experience based on real-world usage. This role is ideal for someone who thrives in async, fast-paced environme",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
+    },
+    {
+      "id": "ats-ashby-f18b1173-51c3-4ff6-bcda-89f8111931f4",
+      "title": "Database Support Engineer (AMER)",
+      "company": "Supabase",
+      "location": "Remote, AMER",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2025-12-17T21:42:14.767+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/f18b1173-51c3-4ff6-bcda-89f8111931f4",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/f18b1173-51c3-4ff6-bcda-89f8111931f4",
+      "source_id": "f18b1173-51c3-4ff6-bcda-89f8111931f4",
+      "description_excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABOUT THE ROLE We’re looking for an experienced Database Support Engineer to join our Support Team and help developers unblock complex issues, build more reliably, and get the most out of the Supabase platform. You’ll work closely with customers and engineering, helping us improve product quality and developer experience based on real-world usage. This role is ideal for someone who thrives in async, fast-paced environme",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
+    },
+    {
+      "id": "ats-ashby-c01f7436-1fdd-4a3e-8b96-8cadc33b006e",
+      "title": "Support Engineer (EMEA)",
+      "company": "Supabase",
+      "location": "Remote, EMEA",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2025-05-30T20:36:32.528+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/c01f7436-1fdd-4a3e-8b96-8cadc33b006e",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/c01f7436-1fdd-4a3e-8b96-8cadc33b006e",
+      "source_id": "c01f7436-1fdd-4a3e-8b96-8cadc33b006e",
+      "description_excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Engineers to provide world-class developer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the product engineering and growth teams. You will: - Provide initial and timely responses to all support cases for a variety of topics, from billing or pre-sales requests to optimi",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
+    },
+    {
+      "id": "ats-ashby-142135ae-a15f-4ec7-90bb-cb4e7968bc09",
+      "title": "Support Engineer (APAC)",
+      "company": "Supabase",
+      "location": "Remote, APAC",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2025-03-20T18:51:09.252+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/142135ae-a15f-4ec7-90bb-cb4e7968bc09",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/142135ae-a15f-4ec7-90bb-cb4e7968bc09",
+      "source_id": "142135ae-a15f-4ec7-90bb-cb4e7968bc09",
+      "description_excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Engineers to provide world-class developer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the product engineering and growth teams. You will: - Provide initial and timely responses to all support cases for a variety of topics, from billing or pre-sales requests to optimi",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
+    },
+    {
+      "id": "ats-ashby-e4e3ccb7-7b7d-42a2-be0f-26cbb5ae4abd",
+      "title": "Support Engineer (AMER)",
+      "company": "Supabase",
+      "location": "Remote, AMER",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2025-01-15T16:41:31.938+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/e4e3ccb7-7b7d-42a2-be0f-26cbb5ae4abd",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/e4e3ccb7-7b7d-42a2-be0f-26cbb5ae4abd",
+      "source_id": "e4e3ccb7-7b7d-42a2-be0f-26cbb5ae4abd",
+      "description_excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Engineers to provide world-class developer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the product engineering and growth teams. You will: - Provide initial and timely responses to all support cases for a variety of topics, from billing or pre-sales requests to optimi",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
     }
   ],
   "discovered_boards": [
@@ -579,6 +915,12 @@
       "board": "1password",
       "region": "global",
       "company": "1Password"
+    },
+    {
+      "provider": "Ashby",
+      "board": "buffer",
+      "region": "global",
+      "company": "Buffer"
     },
     {
       "provider": "Ashby",
@@ -600,6 +942,18 @@
     },
     {
       "provider": "Ashby",
+      "board": "oyster",
+      "region": "global",
+      "company": "Oyster"
+    },
+    {
+      "provider": "Ashby",
+      "board": "supabase",
+      "region": "global",
+      "company": "Supabase"
+    },
+    {
+      "provider": "Ashby",
       "board": "zapier",
       "region": "global",
       "company": "Zapier"
@@ -609,6 +963,12 @@
       "board": "bitgo",
       "region": "global",
       "company": "BitGo"
+    },
+    {
+      "provider": "Greenhouse",
+      "board": "boosta",
+      "region": "global",
+      "company": "Boosta"
     },
     {
       "provider": "Greenhouse",
@@ -645,6 +1005,12 @@
       "board": "mozilla",
       "region": "global",
       "company": "Mozilla"
+    },
+    {
+      "provider": "Greenhouse",
+      "board": "primexbt",
+      "region": "global",
+      "company": "PrimeXBT"
     },
     {
       "provider": "Greenhouse",
@@ -699,6 +1065,18 @@
       "board": "career5.successfactors.eu/careers",
       "region": "global",
       "company": "Heineken"
+    },
+    {
+      "provider": "SmartRecruiters",
+      "board": "IkanoRetail",
+      "region": "global",
+      "company": "IKEA"
+    },
+    {
+      "provider": "Workable",
+      "board": "360dialog-gmbh",
+      "region": "global",
+      "company": "360dialog"
     },
     {
       "provider": "Workday",
@@ -1051,6 +1429,10 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "company": "LG",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "company": "BMW",
       "error": "The read operation timed out"
     },
@@ -1145,12 +1527,6 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|EU_Theory",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
       "board": "fastretailing|wd3|corporate_us_HelmutLang",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -1193,6 +1569,12 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_eu_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_hk_GU",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -1217,7 +1599,19 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_my_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_ph_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_sg_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1253,7 +1647,19 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|retail_us_Theory",
+      "board": "fastretailing|wd3|store_staff_au_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|store_staff_eu_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|store_staff_hk_Theory",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1287,9 +1693,9 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "company": "Nike",
+      "company": "MUFG",
       "provider": "Workday",
-      "board": "nike|wd1|nke",
+      "board": "mufgub|wd3|MUFG-Careers",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1339,6 +1745,14 @@
       "matching_jobs": 1
     },
     {
+      "company": "Buffer",
+      "provider": "Ashby",
+      "board": "buffer",
+      "origin": "Remote-friendly watchlist",
+      "ok": true,
+      "matching_jobs": 0
+    },
+    {
       "company": "Deel",
       "provider": "Ashby",
       "board": "deel",
@@ -1363,6 +1777,22 @@
       "matching_jobs": 0
     },
     {
+      "company": "Oyster",
+      "provider": "Ashby",
+      "board": "oyster",
+      "origin": "Remote-friendly watchlist",
+      "ok": true,
+      "matching_jobs": 0
+    },
+    {
+      "company": "Supabase",
+      "provider": "Ashby",
+      "board": "supabase",
+      "origin": "Remote-friendly watchlist",
+      "ok": true,
+      "matching_jobs": 12
+    },
+    {
       "company": "Zapier",
       "provider": "Ashby",
       "board": "zapier",
@@ -1374,6 +1804,14 @@
       "company": "BitGo",
       "provider": "Greenhouse",
       "board": "bitgo",
+      "origin": "Remote-friendly watchlist",
+      "ok": true,
+      "matching_jobs": 0
+    },
+    {
+      "company": "Boosta",
+      "provider": "Greenhouse",
+      "board": "boosta",
       "origin": "Remote-friendly watchlist",
       "ok": true,
       "matching_jobs": 0
@@ -1425,6 +1863,14 @@
       "origin": "Remote-friendly watchlist",
       "ok": true,
       "matching_jobs": 4
+    },
+    {
+      "company": "PrimeXBT",
+      "provider": "Greenhouse",
+      "board": "primexbt",
+      "origin": "Remote-friendly watchlist",
+      "ok": true,
+      "matching_jobs": 1
     },
     {
       "company": "Remote",
@@ -1499,6 +1945,22 @@
       "matching_jobs": 0
     },
     {
+      "company": "IKEA",
+      "provider": "SmartRecruiters",
+      "board": "IkanoRetail",
+      "origin": "Company directory (162)",
+      "ok": true,
+      "matching_jobs": 0
+    },
+    {
+      "company": "360dialog",
+      "provider": "Workable",
+      "board": "360dialog-gmbh",
+      "origin": "Remote-friendly watchlist",
+      "ok": true,
+      "matching_jobs": 16
+    },
+    {
       "company": "Airbus",
       "provider": "Workday",
       "board": "ag|wd3|Airbus",
@@ -1548,9 +2010,8 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|EU_Theory",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
@@ -1620,8 +2081,9 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_eu_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -1664,8 +2126,9 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_my_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -1681,8 +2144,9 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_sg_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -1734,6 +2198,14 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|retail_us_Theory",
       "origin": "Company directory (162)",
+      "ok": true,
+      "matching_jobs": 0
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|store_staff_au_Uniqlo",
+      "origin": "Company directory (162)",
       "ok": false,
       "matching_jobs": 0,
       "error": "HTTP Error 429: Too Many Requests"
@@ -1741,26 +2213,20 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|store_staff_au_Uniqlo",
-      "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
       "board": "fastretailing|wd3|store_staff_eu_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|store_staff_hk_Theory",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Fiskars",
@@ -1812,17 +2278,17 @@
       "provider": "Workday",
       "board": "mufgub|wd3|MUFG-Careers",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Nike",
       "provider": "Workday",
       "board": "nike|wd1|nke",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Nike",
@@ -1888,167 +2354,167 @@
     }
   ],
   "checked_at_by_company": {
-    "Saudi Aramco": "2026-12-09T21:24:33.267707+00:00",
-    "SABIC": "2026-12-09T21:24:33.267711+00:00",
-    "stc": "2026-12-09T21:24:33.267714+00:00",
-    "Al Rajhi Bank": "2026-12-09T21:24:33.267716+00:00",
-    "Saudia": "2026-12-09T21:24:33.267717+00:00",
-    "Almarai": "2026-12-09T21:24:33.267719+00:00",
-    "Ma'aden": "2026-12-09T21:24:33.267722+00:00",
-    "ACWA Power": "2026-12-09T21:24:33.267723+00:00",
-    "Roshn": "2026-12-09T21:24:33.267725+00:00",
-    "RBC": "2026-12-09T21:24:33.267727+00:00",
-    "TD Bank": "2026-12-09T21:24:33.267729+00:00",
-    "Scotiabank": "2026-12-09T21:24:33.267730+00:00",
-    "Shopify": "2026-12-09T21:24:33.267732+00:00",
-    "Bombardier": "2026-12-09T21:24:33.267733+00:00",
-    "Cirque du Soleil": "2026-12-09T21:24:33.267735+00:00",
-    "Lululemon": "2026-12-09T21:24:33.267736+00:00",
-    "Canadian Tire": "2026-12-09T21:24:33.267738+00:00",
-    "Tim Hortons": "2026-12-09T21:24:33.267739+00:00",
-    "LEGO": "2026-12-09T21:24:33.267740+00:00",
-    "Novo Nordisk": "2026-12-09T21:24:33.267742+00:00",
-    "Maersk": "2026-12-09T21:24:33.267743+00:00",
-    "Carlsberg": "2026-12-09T21:24:33.267779+00:00",
-    "Arla": "2026-12-09T21:24:33.267782+00:00",
-    "Vestas": "2026-12-09T21:24:33.267783+00:00",
-    "Bang & Olufsen": "2026-12-09T21:24:33.267785+00:00",
-    "Orsted": "2026-12-09T21:24:33.267786+00:00",
-    "Danske Bank": "2026-12-09T21:24:33.267787+00:00",
-    "TSMC": "2026-12-09T21:24:33.267789+00:00",
-    "Foxconn": "2026-12-09T21:24:33.267791+00:00",
-    "ASUS": "2026-12-09T21:24:33.267792+00:00",
-    "Acer": "2026-12-09T21:24:33.267793+00:00",
-    "Pegatron": "2026-12-09T21:24:33.267795+00:00",
-    "MediaTek": "2026-12-09T21:24:33.267796+00:00",
-    "HTC": "2026-12-09T21:24:33.267797+00:00",
-    "Giant": "2026-12-09T21:24:33.267799+00:00",
-    "EVA Air": "2026-12-09T21:24:33.267801+00:00",
-    "Tata": "2026-12-09T21:24:33.267802+00:00",
-    "Reliance": "2026-12-09T21:24:33.267803+00:00",
-    "Infosys": "2026-12-09T21:24:33.267804+00:00",
-    "HCLTech": "2026-12-09T21:24:33.267806+00:00",
-    "Wipro": "2026-12-09T21:24:33.267807+00:00",
-    "Airtel": "2026-12-09T21:24:33.267809+00:00",
-    "SBI": "2026-12-09T21:24:33.267810+00:00",
-    "Adani": "2026-12-09T21:24:33.267812+00:00",
-    "Mahindra": "2026-12-09T21:24:33.267814+00:00",
-    "Inditex": "2026-12-09T21:24:33.267815+00:00",
-    "SEAT": "2026-12-09T21:24:33.267816+00:00",
-    "Iberia": "2026-12-09T21:24:33.267817+00:00",
-    "Telefonica": "2026-12-09T21:24:33.267819+00:00",
-    "Santander": "2026-12-09T21:24:33.267820+00:00",
-    "BBVA": "2026-12-09T21:24:33.267821+00:00",
-    "Mapfre": "2026-12-09T21:24:33.267822+00:00",
-    "Melia Hotels": "2026-12-09T21:24:33.267823+00:00",
-    "DIA": "2026-12-09T21:24:33.267825+00:00",
-    "Nokia": "2026-12-09T21:24:33.267826+00:00",
-    "KONE": "2026-12-09T21:24:33.267827+00:00",
-    "Supercell": "2026-12-09T21:24:33.267828+00:00",
-    "Metso": "2026-12-09T21:24:33.267829+00:00",
-    "Neste": "2026-12-09T21:24:33.267831+00:00",
-    "Marimekko": "2026-12-09T21:24:33.267832+00:00",
-    "Fiskars": "2026-12-09T21:24:33.267833+00:00",
-    "Valio": "2026-12-09T21:24:33.267834+00:00",
-    "Metsa": "2026-12-09T21:24:33.267835+00:00",
-    "IKEA": "2026-12-09T21:24:33.267836+00:00",
-    "Volvo": "2026-12-09T21:24:33.267837+00:00",
-    "H&M": "2026-12-09T21:24:33.267839+00:00",
-    "Ericsson": "2026-12-09T21:24:33.267840+00:00",
-    "Spotify": "2026-12-09T21:24:33.267841+00:00",
-    "Electrolux": "2026-12-09T21:24:33.267842+00:00",
-    "Skanska": "2026-12-09T21:24:33.267843+00:00",
-    "Tetra Pak": "2026-12-09T21:24:33.267844+00:00",
-    "SKF": "2026-12-09T21:24:33.267846+00:00",
-    "Nestle": "2026-12-09T21:24:33.267847+00:00",
-    "Rolex": "2026-12-09T21:24:33.267848+00:00",
-    "Swatch": "2026-12-09T21:24:33.267849+00:00",
-    "Novartis": "2026-12-09T21:24:33.267850+00:00",
-    "Roche": "2026-12-09T21:24:33.267851+00:00",
-    "UBS": "2026-12-09T21:24:33.267853+00:00",
-    "Lindt": "2026-12-09T21:24:33.267854+00:00",
-    "Omega": "2026-12-09T21:24:33.267855+00:00",
-    "Chopard": "2026-12-09T21:24:33.267856+00:00",
-    "Ferrari": "2026-12-09T21:24:33.267857+00:00",
-    "Lamborghini": "2026-12-09T21:24:33.267859+00:00",
-    "Gucci": "2026-12-09T21:24:33.267860+00:00",
-    "Prada": "2026-12-09T21:24:33.267861+00:00",
-    "Versace": "2026-12-09T21:24:33.267862+00:00",
-    "Fiat": "2026-12-09T21:24:33.267865+00:00",
-    "Pirelli": "2026-12-09T21:24:33.267866+00:00",
-    "Lavazza": "2026-12-09T21:24:33.267868+00:00",
-    "Eni": "2026-12-09T21:24:33.267869+00:00",
-    "Philips": "2026-12-09T21:24:33.267870+00:00",
-    "ASML": "2026-12-09T21:24:33.267872+00:00",
-    "ING": "2026-12-09T21:24:33.267873+00:00",
-    "Heineken": "2026-12-09T21:24:33.267874+00:00",
-    "KPN": "2026-12-09T21:24:33.267876+00:00",
-    "NXP": "2026-12-09T21:24:33.267877+00:00",
-    "Ahold Delhaize": "2026-12-09T21:24:33.267878+00:00",
-    "AkzoNobel": "2026-12-09T21:24:33.267879+00:00",
-    "Shell": "2026-12-09T21:24:33.267881+00:00",
-    "Rolls-Royce": "2026-12-09T21:24:33.267882+00:00",
-    "Bentley": "2026-12-09T21:24:33.267883+00:00",
-    "Burberry": "2026-12-09T21:24:33.267884+00:00",
-    "Dyson": "2026-12-09T21:24:33.267885+00:00",
-    "HSBC": "2026-12-09T21:24:33.267886+00:00",
-    "Unilever": "2026-12-09T21:24:33.267887+00:00",
-    "AstraZeneca": "2026-12-09T21:24:33.267888+00:00",
-    "BP": "2026-12-09T21:24:33.267889+00:00",
-    "Vodafone": "2026-12-09T21:24:33.267890+00:00",
-    "Louis Vuitton": "2026-12-09T21:24:33.267891+00:00",
-    "Chanel": "2026-12-09T21:24:33.267892+00:00",
-    "Hermes": "2026-12-09T21:24:33.267894+00:00",
-    "Dior": "2026-12-09T21:24:33.267895+00:00",
-    "L'Oreal": "2026-12-09T21:24:33.267896+00:00",
-    "Renault": "2026-12-09T21:24:33.267897+00:00",
-    "Airbus": "2026-12-09T21:24:33.267898+00:00",
-    "Danone": "2026-12-09T21:24:33.267900+00:00",
-    "EDF": "2026-12-09T21:24:33.267901+00:00",
-    "Samsung": "2026-12-09T21:24:33.267902+00:00",
-    "Hyundai": "2026-12-09T21:24:33.267903+00:00",
-    "LG": "2026-12-09T21:24:33.267904+00:00",
-    "Kia": "2026-12-09T21:24:33.267905+00:00",
-    "SK hynix": "2026-12-09T21:24:33.267906+00:00",
-    "Naver": "2026-12-09T21:24:33.267907+00:00",
-    "CJ": "2026-12-09T21:24:33.267908+00:00",
-    "Lotte": "2026-12-09T21:24:33.267909+00:00",
-    "Kakao": "2026-12-09T21:24:33.267910+00:00",
-    "Mercedes-Benz": "2026-12-09T21:24:33.267912+00:00",
-    "BMW": "2026-12-09T21:24:33.267913+00:00",
-    "Volkswagen": "2026-12-09T21:24:33.267914+00:00",
-    "Porsche": "2026-12-09T21:24:33.267915+00:00",
-    "Adidas": "2026-12-09T21:24:33.267916+00:00",
-    "Bosch": "2026-12-09T21:24:33.267917+00:00",
-    "Siemens": "2026-12-09T21:24:33.267918+00:00",
-    "SAP": "2026-12-09T21:24:33.267919+00:00",
-    "DHL": "2026-12-09T21:24:33.267921+00:00",
-    "Toyota": "2026-12-09T21:24:33.267922+00:00",
-    "Sony": "2026-12-09T21:24:33.267923+00:00",
-    "Nintendo": "2026-12-09T21:24:33.267924+00:00",
-    "Honda": "2026-12-09T21:24:33.267925+00:00",
-    "Canon": "2026-12-09T21:24:33.267926+00:00",
-    "Panasonic": "2026-12-09T21:24:33.267927+00:00",
-    "Uniqlo": "2026-12-09T21:24:33.267929+00:00",
-    "ASICS": "2026-12-09T21:24:33.267930+00:00",
-    "MUFG": "2026-12-09T21:24:33.267931+00:00",
-    "Huawei": "2026-12-09T21:24:33.267932+00:00",
-    "Alibaba": "2026-12-09T21:24:33.267933+00:00",
-    "TikTok": "2026-12-09T21:24:33.267934+00:00",
-    "Tencent": "2026-12-09T21:24:33.267935+00:00",
-    "Xiaomi": "2026-12-09T21:24:33.267936+00:00",
-    "BYD": "2026-12-09T21:24:33.267937+00:00",
-    "Lenovo": "2026-12-09T21:24:33.267938+00:00",
-    "JD.com": "2026-12-09T21:24:33.267939+00:00",
-    "Haier": "2026-12-09T21:24:33.267940+00:00",
-    "Apple": "2026-12-09T21:24:33.267941+00:00",
-    "Google": "2026-12-09T21:24:33.267942+00:00",
-    "Microsoft": "2026-12-09T21:24:33.267943+00:00",
-    "Amazon": "2026-12-09T21:24:33.267945+00:00",
-    "Nike": "2026-12-09T21:24:33.267946+00:00",
-    "Coca-Cola": "2026-12-09T21:24:33.267947+00:00",
-    "McDonald's": "2026-12-09T21:24:33.267948+00:00",
-    "Disney": "2026-12-09T21:24:33.267949+00:00",
-    "Meta": "2026-12-09T21:24:33.267950+00:00"
+    "Saudi Aramco": "2026-12-10T06:09:12.563866+00:00",
+    "SABIC": "2026-12-10T06:09:12.563872+00:00",
+    "stc": "2026-12-10T06:09:12.563876+00:00",
+    "Al Rajhi Bank": "2026-12-10T06:09:12.563878+00:00",
+    "Saudia": "2026-12-10T06:09:12.563881+00:00",
+    "Almarai": "2026-12-10T06:09:12.563884+00:00",
+    "Ma'aden": "2026-12-10T06:09:12.563887+00:00",
+    "ACWA Power": "2026-12-10T06:09:12.563889+00:00",
+    "Roshn": "2026-12-10T06:09:12.563892+00:00",
+    "RBC": "2026-12-10T06:09:12.563894+00:00",
+    "TD Bank": "2026-12-10T06:09:12.563896+00:00",
+    "Scotiabank": "2026-12-10T06:09:12.563899+00:00",
+    "Shopify": "2026-12-10T06:09:12.563901+00:00",
+    "Bombardier": "2026-12-10T06:09:12.563903+00:00",
+    "Cirque du Soleil": "2026-12-10T06:09:12.563906+00:00",
+    "Lululemon": "2026-12-10T06:09:12.563908+00:00",
+    "Canadian Tire": "2026-12-10T06:09:12.563910+00:00",
+    "Tim Hortons": "2026-12-10T06:09:12.563912+00:00",
+    "LEGO": "2026-12-10T06:09:12.563914+00:00",
+    "Novo Nordisk": "2026-12-10T06:09:12.563916+00:00",
+    "Maersk": "2026-12-10T06:09:12.563918+00:00",
+    "Carlsberg": "2026-12-10T06:09:12.563920+00:00",
+    "Arla": "2026-12-10T06:09:12.563923+00:00",
+    "Vestas": "2026-12-10T06:09:12.563925+00:00",
+    "Bang & Olufsen": "2026-12-10T06:09:12.563927+00:00",
+    "Orsted": "2026-12-10T06:09:12.563929+00:00",
+    "Danske Bank": "2026-12-10T06:09:12.563932+00:00",
+    "TSMC": "2026-12-10T06:09:12.563933+00:00",
+    "Foxconn": "2026-12-10T06:09:12.563935+00:00",
+    "ASUS": "2026-12-10T06:09:12.563937+00:00",
+    "Acer": "2026-12-10T06:09:12.563939+00:00",
+    "Pegatron": "2026-12-10T06:09:12.563941+00:00",
+    "MediaTek": "2026-12-10T06:09:12.563943+00:00",
+    "HTC": "2026-12-10T06:09:12.563945+00:00",
+    "Giant": "2026-12-10T06:09:12.563947+00:00",
+    "EVA Air": "2026-12-10T06:09:12.563950+00:00",
+    "Tata": "2026-12-10T06:09:12.563952+00:00",
+    "Reliance": "2026-12-10T06:09:12.563954+00:00",
+    "Infosys": "2026-12-10T06:09:12.563956+00:00",
+    "HCLTech": "2026-12-10T06:09:12.563958+00:00",
+    "Wipro": "2026-12-10T06:09:12.563960+00:00",
+    "Airtel": "2026-12-10T06:09:12.563962+00:00",
+    "SBI": "2026-12-10T06:09:12.563964+00:00",
+    "Adani": "2026-12-10T06:09:12.563967+00:00",
+    "Mahindra": "2026-12-10T06:09:12.563970+00:00",
+    "Inditex": "2026-12-10T06:09:12.563972+00:00",
+    "SEAT": "2026-12-10T06:09:12.563974+00:00",
+    "Iberia": "2026-12-10T06:09:12.563976+00:00",
+    "Telefonica": "2026-12-10T06:09:12.563978+00:00",
+    "Santander": "2026-12-10T06:09:12.563980+00:00",
+    "BBVA": "2026-12-10T06:09:12.563982+00:00",
+    "Mapfre": "2026-12-10T06:09:12.563984+00:00",
+    "Melia Hotels": "2026-12-10T06:09:12.563986+00:00",
+    "DIA": "2026-12-10T06:09:12.563988+00:00",
+    "Nokia": "2026-12-10T06:09:12.563990+00:00",
+    "KONE": "2026-12-10T06:09:12.563993+00:00",
+    "Supercell": "2026-12-10T06:09:12.563995+00:00",
+    "Metso": "2026-12-10T06:09:12.563997+00:00",
+    "Neste": "2026-12-10T06:09:12.563999+00:00",
+    "Marimekko": "2026-12-10T06:09:12.564000+00:00",
+    "Fiskars": "2026-12-10T06:09:12.564002+00:00",
+    "Valio": "2026-12-10T06:09:12.564004+00:00",
+    "Metsa": "2026-12-10T06:09:12.564006+00:00",
+    "IKEA": "2026-12-10T06:09:12.564008+00:00",
+    "Volvo": "2026-12-10T06:09:12.564010+00:00",
+    "H&M": "2026-12-10T06:09:12.564012+00:00",
+    "Ericsson": "2026-12-10T06:09:12.564014+00:00",
+    "Spotify": "2026-12-10T06:09:12.564016+00:00",
+    "Electrolux": "2026-12-10T06:09:12.564018+00:00",
+    "Skanska": "2026-12-10T06:09:12.564020+00:00",
+    "Tetra Pak": "2026-12-10T06:09:12.564022+00:00",
+    "SKF": "2026-12-10T06:09:12.564024+00:00",
+    "Nestle": "2026-12-10T06:09:12.564026+00:00",
+    "Rolex": "2026-12-10T06:09:12.564028+00:00",
+    "Swatch": "2026-12-10T06:09:12.564030+00:00",
+    "Novartis": "2026-12-10T06:09:12.564032+00:00",
+    "Roche": "2026-12-10T06:09:12.564034+00:00",
+    "UBS": "2026-12-10T06:09:12.564036+00:00",
+    "Lindt": "2026-12-10T06:09:12.564038+00:00",
+    "Omega": "2026-12-10T06:09:12.564040+00:00",
+    "Chopard": "2026-12-10T06:09:12.564042+00:00",
+    "Ferrari": "2026-12-10T06:09:12.564044+00:00",
+    "Lamborghini": "2026-12-10T06:09:12.564046+00:00",
+    "Gucci": "2026-12-10T06:09:12.564048+00:00",
+    "Prada": "2026-12-10T06:09:12.564050+00:00",
+    "Versace": "2026-12-10T06:09:12.564052+00:00",
+    "Fiat": "2026-12-10T06:09:12.564056+00:00",
+    "Pirelli": "2026-12-10T06:09:12.564058+00:00",
+    "Lavazza": "2026-12-10T06:09:12.564060+00:00",
+    "Eni": "2026-12-10T06:09:12.564062+00:00",
+    "Philips": "2026-12-10T06:09:12.564064+00:00",
+    "ASML": "2026-12-10T06:09:12.564066+00:00",
+    "ING": "2026-12-10T06:09:12.564068+00:00",
+    "Heineken": "2026-12-10T06:09:12.564070+00:00",
+    "KPN": "2026-12-10T06:09:12.564072+00:00",
+    "NXP": "2026-12-10T06:09:12.564074+00:00",
+    "Ahold Delhaize": "2026-12-10T06:09:12.564076+00:00",
+    "AkzoNobel": "2026-12-10T06:09:12.564078+00:00",
+    "Shell": "2026-12-10T06:09:12.564080+00:00",
+    "Rolls-Royce": "2026-12-10T06:09:12.564082+00:00",
+    "Bentley": "2026-12-10T06:09:12.564084+00:00",
+    "Burberry": "2026-12-10T06:09:12.564086+00:00",
+    "Dyson": "2026-12-10T06:09:12.564088+00:00",
+    "HSBC": "2026-12-10T06:09:12.564090+00:00",
+    "Unilever": "2026-12-10T06:09:12.564092+00:00",
+    "AstraZeneca": "2026-12-10T06:09:12.564094+00:00",
+    "BP": "2026-12-10T06:09:12.564096+00:00",
+    "Vodafone": "2026-12-10T06:09:12.564098+00:00",
+    "Louis Vuitton": "2026-12-10T06:09:12.564100+00:00",
+    "Chanel": "2026-12-10T06:09:12.564102+00:00",
+    "Hermes": "2026-12-10T06:09:12.564104+00:00",
+    "Dior": "2026-12-10T06:09:12.564106+00:00",
+    "L'Oreal": "2026-12-10T06:09:12.564108+00:00",
+    "Renault": "2026-12-10T06:09:12.564110+00:00",
+    "Airbus": "2026-12-10T06:09:12.564112+00:00",
+    "Danone": "2026-12-10T06:09:12.564114+00:00",
+    "EDF": "2026-12-10T06:09:12.564116+00:00",
+    "Samsung": "2026-12-10T06:09:12.564118+00:00",
+    "Hyundai": "2026-12-10T06:09:12.564120+00:00",
+    "LG": "2026-12-10T06:09:12.564123+00:00",
+    "Kia": "2026-12-10T06:09:12.564125+00:00",
+    "SK hynix": "2026-12-10T06:09:12.564127+00:00",
+    "Naver": "2026-12-10T06:09:12.564129+00:00",
+    "CJ": "2026-12-10T06:09:12.564131+00:00",
+    "Lotte": "2026-12-10T06:09:12.564133+00:00",
+    "Kakao": "2026-12-10T06:09:12.564135+00:00",
+    "Mercedes-Benz": "2026-12-10T06:09:12.564137+00:00",
+    "BMW": "2026-12-10T06:09:12.564139+00:00",
+    "Volkswagen": "2026-12-10T06:09:12.564141+00:00",
+    "Porsche": "2026-12-10T06:09:12.564143+00:00",
+    "Adidas": "2026-12-10T06:09:12.564145+00:00",
+    "Bosch": "2026-12-10T06:09:12.564147+00:00",
+    "Siemens": "2026-12-10T06:09:12.564149+00:00",
+    "SAP": "2026-12-10T06:09:12.564151+00:00",
+    "DHL": "2026-12-10T06:09:12.564153+00:00",
+    "Toyota": "2026-12-10T06:09:12.564155+00:00",
+    "Sony": "2026-12-10T06:09:12.564157+00:00",
+    "Nintendo": "2026-12-10T06:09:12.564159+00:00",
+    "Honda": "2026-12-10T06:09:12.564161+00:00",
+    "Canon": "2026-12-10T06:09:12.564163+00:00",
+    "Panasonic": "2026-12-10T06:09:12.564165+00:00",
+    "Uniqlo": "2026-12-10T06:09:12.564167+00:00",
+    "ASICS": "2026-12-10T06:09:12.564169+00:00",
+    "MUFG": "2026-12-10T06:09:12.564171+00:00",
+    "Huawei": "2026-12-10T06:09:12.564173+00:00",
+    "Alibaba": "2026-12-10T06:09:12.564176+00:00",
+    "TikTok": "2026-12-10T06:09:12.564177+00:00",
+    "Tencent": "2026-12-10T06:09:12.564179+00:00",
+    "Xiaomi": "2026-12-10T06:09:12.564181+00:00",
+    "BYD": "2026-12-10T06:09:12.564184+00:00",
+    "Lenovo": "2026-12-10T06:09:12.564185+00:00",
+    "JD.com": "2026-12-10T06:09:12.564188+00:00",
+    "Haier": "2026-12-10T06:09:12.564189+00:00",
+    "Apple": "2026-12-10T06:09:12.564192+00:00",
+    "Google": "2026-12-10T06:09:12.564193+00:00",
+    "Microsoft": "2026-12-10T06:09:12.564195+00:00",
+    "Amazon": "2026-12-10T06:09:12.564197+00:00",
+    "Nike": "2026-12-10T06:09:12.564199+00:00",
+    "Coca-Cola": "2026-12-10T06:09:12.564201+00:00",
+    "McDonald's": "2026-12-10T06:09:12.564203+00:00",
+    "Disney": "2026-12-10T06:09:12.564205+00:00",
+    "Meta": "2026-12-10T06:09:12.564207+00:00"
   }
 }

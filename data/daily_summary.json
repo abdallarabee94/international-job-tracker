@@ -1,47 +1,159 @@
 {
-  "generated_at": "2026-12-09T21:24:33.584507+00:00",
-  "cairo_date": "2026-12-09",
-  "cairo_time": "23:24",
-  "total_listings": 139,
+  "generated_at": "2026-12-10T06:09:12.662827+00:00",
+  "cairo_date": "2026-12-10",
+  "cairo_time": "08:09",
+  "total_listings": 154,
   "qualified": 1,
-  "new_listings": 6,
-  "new_qualified": 1,
-  "no_longer_listed_since_last_run": 0,
+  "new_listings": 26,
+  "new_qualified": 0,
+  "no_longer_listed_since_last_run": 11,
   "by_source": {
     "12twenty — Official Greenhouse ATS": 1,
     "360dialog — Official Workable ATS": 1,
-    "Ashby — Official ATS": 2,
+    "Ashby — Official ATS": 14,
     "Bamboo Works — Official ATS": 1,
     "Boosta — Official Greenhouse ATS": 1,
     "FinSet — Official JOIN listing": 1,
-    "Greenhouse — Official ATS": 20,
+    "Greenhouse — Official ATS": 21,
     "Jobicy": 45,
-    "PrimeXBT — Official Greenhouse ATS": 1,
     "Remote OK": 59,
-    "Remotive": 7
+    "Remotive": 7,
+    "Workable — Official ATS": 3
   },
   "by_eligibility": {
-    "Not eligible": 125,
-    "Unverified": 11,
-    "Worldwide": 3
+    "Not eligible": 131,
+    "Unverified": 19,
+    "Worldwide": 4
   },
   "by_match": {
-    "Possible Match": 5,
-    "Strong Match": 2,
-    "Weak Match": 132
+    "Possible Match": 7,
+    "Strong Match": 1,
+    "Weak Match": 146
   },
-  "top_new_qualified": [
+  "top_new_qualified": [],
+  "no_longer_listed": [
     {
-      "id": "360dialog-support-specialist-emea-2026-12",
-      "title": "Support Specialist (EMEA)",
-      "company": "360dialog",
-      "url": "https://apply.workable.com/360dialog-gmbh/j/6F7D195A92/",
-      "salary_monthly_usd": 1890.0,
-      "eligibility": "Worldwide",
-      "match_score": 57
+      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "status": "not_listed",
+      "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
+      "company": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
+      "source": "Remote OK",
+      "not_listed_since": "2026-12-10T06:09:12.662827+00:00",
+      "key": "grafanalabsstaffaiengineergrafanaaimlswedenremote"
+    },
+    {
+      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "status": "not_listed",
+      "title": "Senior GTM Recruiter, APJ",
+      "company": "ClickHouse",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-gtm-recruiter-apj-clickhouse-1138643",
+      "source": "Remote OK",
+      "not_listed_since": "2026-12-10T06:09:12.662827+00:00",
+      "key": "clickhouseseniorgtmrecruiterapj"
+    },
+    {
+      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "status": "not_listed",
+      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
+      "company": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642",
+      "source": "Remote OK",
+      "not_listed_since": "2026-12-10T06:09:12.662827+00:00",
+      "key": "gitlabseniorstaffsrearchitectureengineeringhostedrunners"
+    },
+    {
+      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "status": "not_listed",
+      "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
+      "company": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641",
+      "source": "Remote OK",
+      "not_listed_since": "2026-12-10T06:09:12.662827+00:00",
+      "key": "gitlabsitereliabilityengineerinfrastructureplatformsintermediatetostaff"
+    },
+    {
+      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "status": "not_listed",
+      "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+      "company": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
+      "source": "Remote OK",
+      "not_listed_since": "2026-12-10T06:09:12.662827+00:00",
+      "key": "grafanalabsstaffaiengineergrafanaaimlgermanyremote"
+    },
+    {
+      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "status": "not_listed",
+      "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
+      "company": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
+      "source": "Remote OK",
+      "not_listed_since": "2026-12-10T06:09:12.662827+00:00",
+      "key": "grafanalabsstaffaiengineergrafanaaimlspainremote"
+    },
+    {
+      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "status": "not_listed",
+      "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
+      "company": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
+      "source": "Remote OK",
+      "not_listed_since": "2026-12-10T06:09:12.662827+00:00",
+      "key": "grafanalabsstaffaiengineergrafanaaimlunitedkingdomremote"
+    },
+    {
+      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "status": "not_listed",
+      "title": "Mainframe Systems Programmer - IMS Physical",
+      "company": "Ensono",
+      "url": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636",
+      "source": "Remote OK",
+      "not_listed_since": "2026-12-10T06:09:12.662827+00:00",
+      "key": "ensonomainframesystemsprogrammerimsphysical"
+    },
+    {
+      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "status": "not_listed",
+      "title": "Senior Manager, Growth Marketing Strategy & Analytics",
+      "company": "Reddit",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-growth-marketing-strategy-analytics-reddit-1138630",
+      "source": "Remote OK",
+      "not_listed_since": "2026-12-10T06:09:12.662827+00:00",
+      "key": "redditseniormanagergrowthmarketingstrategyanalytics"
+    },
+    {
+      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "status": "not_listed",
+      "title": "QA Lead, AI Quality Engineering",
+      "company": "Urrly",
+      "url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+      "source": "Remote OK",
+      "not_listed_since": "2026-12-10T06:09:12.662827+00:00",
+      "key": "urrlyqaleadaiqualityengineering"
+    },
+    {
+      "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "status": "not_listed",
+      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "title": "Technology Operations Specialist",
+      "company": "How to Manage a Small Law Firm",
+      "url": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
+      "source": "Remote OK",
+      "not_listed_since": "2026-12-10T06:09:12.662827+00:00",
+      "key": "howtomanageasmalllawfirmtechnologyoperationsspecialist"
     }
   ],
-  "no_longer_listed": [],
   "source_errors": [],
   "note": "New listings are counted once, on the first day they are seen. Zero qualified means no listing met all three rules."
 }

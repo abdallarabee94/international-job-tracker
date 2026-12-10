@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "fetched_at": "2026-12-09T21:24:33.584507+00:00",
-  "job_count": 139,
+  "fetched_at": "2026-12-10T06:09:12.662827+00:00",
+  "job_count": 154,
   "qualified_count": 1,
-  "new_count": 6,
+  "new_count": 26,
   "sources": [
     {
       "name": "Remotive",
@@ -78,8 +78,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": false
     },
     {
       "id": "bamboo-works-customer-support-fintech-crypto-2026-12",
@@ -152,73 +152,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
-    },
-    {
-      "id": "primexbt-customer-service-representative-english",
-      "title": "Customer Service Representative (English)",
-      "company": "PrimeXBT",
-      "location": "Remote — no country restriction stated",
-      "salary_text": "Not published (employer: competitive salary; form asks expected monthly USD)",
-      "salary_monthly_usd": null,
-      "salary_range_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "Official Greenhouse posting says Remote and '100% remote job at any place you wish'. No explicit country list.",
-      "published_at": "2026-10-08T00:00:00+00:00",
-      "url": "https://job-boards.greenhouse.io/primexbt/jobs/5000283101",
-      "source": "PrimeXBT — Official Greenhouse ATS",
-      "source_home": "https://job-boards.greenhouse.io/primexbt",
-      "source_id": "5000283101",
-      "description_excerpt": "Customer support for a crypto/forex trading platform via email, chat and phone. Requires forex/crypto fintech experience and 1+ year online support. Shifts 2/2, 4am–4pm GMT.",
-      "tags": [
-        "Customer Support",
-        "Forex",
-        "Crypto",
-        "FinTech",
-        "Greenhouse"
-      ],
-      "review_reason": "Very strong background match, but pay is not published so it does not meet the ≥600 USD verified-salary rule.",
-      "salary_assumption": "Manually reviewed listing; see salary_text.",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Unverified.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 70,
-        "decision": "Strong Match",
-        "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: customer support, fintech, forex / cfd, crypto, live chat, email support.",
-          "FinTech / trading / crypto / payments sector matches your 8+ years."
-        ],
-        "weaknesses": [
-          "Egypt eligibility is not confirmed.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "customer support",
-          "fintech",
-          "forex / cfd",
-          "crypto",
-          "live chat",
-          "email support"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": true
     },
     {
       "id": "finset-technical-onboarding-payments-support",
@@ -284,8 +219,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": false
     },
     {
       "id": "boosta-brainer-support-agent-freelance",
@@ -343,8 +278,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": false
     },
     {
       "id": "remotive-2091045",
@@ -399,7 +334,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -467,8 +402,120 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
+    },
+    {
+      "id": "ats-greenhouse-5000283101",
+      "title": "Customer Service Representative (English)",
+      "company": "PrimeXBT",
+      "location": "Remote",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "Listing says remote but does not state which countries are eligible.",
+      "published_at": "2026-10-08T01:58:22-04:00",
+      "url": "https://job-boards.eu.greenhouse.io/primexbt/jobs/5000283101",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.eu.greenhouse.io/primexbt/jobs/5000283101",
+      "source_id": "5000283101",
+      "description_excerpt": "&lt;p&gt;&lt;strong&gt;How you are going to make an impact 🛠 &lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Respond to customer queries promptly and efficiently through emails, live chat and phone calls.&lt;/li&gt; &lt;li&gt;Work together with various departments to address complex problems and escalate issues when necessary.&lt;/li&gt; &lt;li&gt;Conduct follow-ups with customers to ensure their concerns are resolved. Perform troubleshooting using different diagnostic techniques.&lt;/li&gt; &lt;li&gt;Record and document repetitive issues to contribute to process improvement.&lt;/li&gt; &lt;li&gt;Generate pertinent informational materials, including FAQ articles, user manuals, and tutorials.&",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Unverified.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 50,
+        "decision": "Possible Match",
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support, technical support, live chat, email support."
+        ],
+        "weaknesses": [
+          "Egypt eligibility is not confirmed.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support",
+          "technical support",
+          "live chat",
+          "email support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": false
+    },
+    {
+      "id": "ats-ashby-8999613e-cbca-4a00-9516-09681a46749e",
+      "title": "Billing Support Specialist",
+      "company": "Supabase",
+      "location": "Remote, Global",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "Location is “Remote, Global” with no country restriction.",
+      "published_at": "2026-11-02T17:12:21.207+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/8999613e-cbca-4a00-9516-09681a46749e",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/8999613e-cbca-4a00-9516-09681a46749e",
+      "source_id": "8999613e-cbca-4a00-9516-09681a46749e",
+      "description_excerpt": "ABOUT THE ROLE We’re looking for a Billing Support Specialist to play a critical role in shaping our billing experience. You’ll take ownership of customer billing inquiries across EMEA, partnering directly with customers and working cross-functionally with our Billing Engineering team. Beyond resolving issues, you’ll help identify patterns, improve workflows, and contribute to product enhancements that scale. This role is ideal for someone who thrives in async, fast-paced environments and is excited about helping millions of customers. WHAT YOU’LL BE RESPONSIBLE FOR In this role, you’ll: - Provide initial and timely responses to all support cases for a variety of topics, from billing or pre-",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": true,
+          "salary_ok": false
+        },
+        "reasons": [
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 46,
+        "decision": "Possible Match",
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support.",
+          "Location eligibility: Worldwide."
+        ],
+        "weaknesses": [
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
     },
     {
       "id": "ats-greenhouse-7903661",
@@ -522,7 +569,227 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": false
+    },
+    {
+      "id": "ats-workable-64B2F0AE97",
+      "title": "Support Specialist (APAC) - Remote",
+      "company": "360dialog",
+      "location": "Remote",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "Listing says remote but does not state which countries are eligible.",
+      "published_at": "2026-11-30",
+      "url": "https://apply.workable.com/j/64B2F0AE97",
+      "source": "Workable — Official ATS",
+      "source_home": "https://apply.workable.com/j/64B2F0AE97",
+      "source_id": "64B2F0AE97",
+      "description_excerpt": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap table, we are free to do what makes sense from the business, tech and product perspective. Our mission is to enable businesses to not only adapt messaging channels but also use them for performance use cases and drive revenue through them. We love to use state of the art engineering methods all over the place, in software development, tech operations but you will find them also in non-tech areas through the whole organization. We are lookin",
+      "tags": [
+        "ATS",
+        "Workable"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Unverified.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 38,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support."
+        ],
+        "weaknesses": [
+          "Egypt eligibility is not confirmed.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "ats-workable-6F7D195A92",
+      "title": "Support Specialist (EMEA) - Remote",
+      "company": "360dialog",
+      "location": "Remote",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "Listing says remote but does not state which countries are eligible.",
+      "published_at": "2026-11-30",
+      "url": "https://apply.workable.com/j/6F7D195A92",
+      "source": "Workable — Official ATS",
+      "source_home": "https://apply.workable.com/j/6F7D195A92",
+      "source_id": "6F7D195A92",
+      "description_excerpt": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap table, we are free to do what makes sense from the business, tech and product perspective. Our mission is to enable businesses to not only adapt messaging channels but also use them for performance use cases and drive revenue through them. We love to use state of the art engineering methods all over the place, in software development, tech operations but you will find them also in non-tech areas through the whole organization. We are lookin",
+      "tags": [
+        "ATS",
+        "Workable"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Unverified.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 38,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support."
+        ],
+        "weaknesses": [
+          "Egypt eligibility is not confirmed.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "ats-workable-F9998B9965",
+      "title": "Support Specialist (LATAM) - Remote",
+      "company": "360dialog",
+      "location": "Remote",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "Listing says remote but does not state which countries are eligible.",
+      "published_at": "2026-11-30",
+      "url": "https://apply.workable.com/j/F9998B9965",
+      "source": "Workable — Official ATS",
+      "source_home": "https://apply.workable.com/j/F9998B9965",
+      "source_id": "F9998B9965",
+      "description_excerpt": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap table, we are free to do what makes sense from the business, tech and product perspective. Our mission is to enable businesses to not only adapt messaging channels but also use them for performance use cases and drive revenue through them. We love to use state of the art engineering methods all over the place, in software development, tech operations but you will find them also in non-tech areas through the whole organization. We are lookin",
+      "tags": [
+        "ATS",
+        "Workable"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Unverified.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 38,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support."
+        ],
+        "weaknesses": [
+          "Egypt eligibility is not confirmed.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "ats-greenhouse-8177715",
+      "title": "Staff Technical Support Manager, Enterprise",
+      "company": "Mozilla",
+      "location": "Remote",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "Listing says remote but does not state which countries are eligible.",
+      "published_at": "2026-10-30T08:42:56-04:00",
+      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8177715",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8177715",
+      "source_id": "8177715",
+      "description_excerpt": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt; &lt;div&gt; &lt;div&gt;To learn the Hiring Ranges for this position, please select your location from the &lt;strong&gt;Apply Now&lt;/strong&gt; dropdown menu.&lt;/div&gt; &lt;p style=&quot;text-align: justify; line-height: 1;&quot;&gt;To learn more about our Hiring Range System, please click this &lt;a href=&quot;https://docs.google.com/document/d/1ylUe7Ou0EbsOtGRBtUv1sSld3lbZ4mrYzo59tEkSjY8/edit?usp=sharing&quot; target=&quot;_blank&quot;&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;&lt;strong&gt;link.&lt;/strong&gt;&lt;/span&gt;&lt;/a&gt;&lt;/p&gt; &lt;strong&gt;Why Mozilla?&lt;/strong&gt; &lt;",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Unverified.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 38,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: technical support."
+        ],
+        "weaknesses": [
+          "Egypt eligibility is not confirmed.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "technical support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -581,8 +848,164 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
+    },
+    {
+      "id": "ats-ashby-590a0742-97f1-47f4-81a2-567efc939ae2",
+      "title": "Support Engineer (EMEA - Weekends)",
+      "company": "Supabase",
+      "location": "Remote, EMEA",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "Region “Remote, EMEA” may include Egypt; confirm with the employer.",
+      "published_at": "2026-07-31T19:04:49.027+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/590a0742-97f1-47f4-81a2-567efc939ae2",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/590a0742-97f1-47f4-81a2-567efc939ae2",
+      "source_id": "590a0742-97f1-47f4-81a2-567efc939ae2",
+      "description_excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Engineers to provide world-class developer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the product engineering and growth teams. You will: - Provide initial and timely responses to all support cases for a variety of topics, from billing or pre-sales requests to optimi",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Unverified.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 26,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Egypt eligibility is not confirmed.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "ats-ashby-3889002e-536e-4046-a330-70e942b0cc96",
+      "title": "Database Support Engineer (EMEA)",
+      "company": "Supabase",
+      "location": "Remote, EMEA",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "Region “Remote, EMEA” may include Egypt; confirm with the employer.",
+      "published_at": "2025-12-17T21:45:16.304+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/3889002e-536e-4046-a330-70e942b0cc96",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/3889002e-536e-4046-a330-70e942b0cc96",
+      "source_id": "3889002e-536e-4046-a330-70e942b0cc96",
+      "description_excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABOUT THE ROLE We’re looking for an experienced Database Support Engineer to join our Support Team and help developers unblock complex issues, build more reliably, and get the most out of the Supabase platform. You’ll work closely with customers and engineering, helping us improve product quality and developer experience based on real-world usage. This role is ideal for someone who thrives in async, fast-paced environme",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Unverified.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 26,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Egypt eligibility is not confirmed.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "ats-ashby-c01f7436-1fdd-4a3e-8b96-8cadc33b006e",
+      "title": "Support Engineer (EMEA)",
+      "company": "Supabase",
+      "location": "Remote, EMEA",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "Region “Remote, EMEA” may include Egypt; confirm with the employer.",
+      "published_at": "2025-05-30T20:36:32.528+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/c01f7436-1fdd-4a3e-8b96-8cadc33b006e",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/c01f7436-1fdd-4a3e-8b96-8cadc33b006e",
+      "source_id": "c01f7436-1fdd-4a3e-8b96-8cadc33b006e",
+      "description_excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Engineers to provide world-class developer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the product engineering and growth teams. You will: - Provide initial and timely responses to all support cases for a variety of topics, from billing or pre-sales requests to optimi",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Unverified.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 26,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Egypt eligibility is not confirmed.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
     },
     {
       "id": "ats-greenhouse-8346064",
@@ -638,7 +1061,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -695,8 +1118,70 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
+    },
+    {
+      "id": "remote-ok-1138786",
+      "title": "Partnerships Manager",
+      "company": "Deblock",
+      "location": "Remote — location not specified",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "published_at": "2026-12-09T00:00:17+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1138786",
+      "description_excerpt": " Deblock is the fastest growing consumer fintech in Europe and is on a mission to give everyone full control of their money. We combine banking-grade compliance with on-chain technology to build a radically better way to save, spend and invest across euros and digital assets. Weâre building a fully integrated on-chain bank: a current account and card, a self-custodial wallet in the same app, stablecoin rails, investment products, and our own compliance and risk infrastructure. Weâre authoris",
+      "tags": [
+        "exec",
+        "finance",
+        "ruby",
+        "ads",
+        "mobile",
+        "marketing",
+        "golang"
+      ],
+      "eligibility_evidence": "Listing says remote but does not state which countries are eligible.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Unverified.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 24,
+        "decision": "Weak Match",
+        "strengths": [
+          "Skills in listing that match your CV: fintech, crypto.",
+          "FinTech / trading / crypto / payments sector matches your 8+ years."
+        ],
+        "weaknesses": [
+          "Job title is outside the target role families.",
+          "Egypt eligibility is not confirmed.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "fintech",
+          "crypto"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
     },
     {
       "id": "remote-ok-1138770",
@@ -758,7 +1243,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -817,7 +1302,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -876,7 +1361,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -933,7 +1418,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -990,7 +1475,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1045,7 +1530,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1101,7 +1586,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1159,62 +1644,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": false
-    },
-    {
-      "id": "ats-greenhouse-8220780",
-      "title": "Staff Technical Support Manager, Enterprise",
-      "company": "Mozilla",
-      "location": "Remote Germany",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "eligibility_evidence": "Location is restricted to “Remote Germany”, which does not include Egypt.",
-      "published_at": "2026-10-30T08:42:56-04:00",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8220780",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8220780",
-      "source_id": "8220780",
-      "description_excerpt": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt; &lt;div&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt; &lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this whi",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ],
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 9,
-        "decision": "Weak Match",
-        "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: technical support."
-        ],
-        "weaknesses": [
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "technical support"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1279,7 +1709,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1334,7 +1764,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1390,7 +1820,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1450,7 +1880,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1510,7 +1940,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1563,7 +1993,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1622,7 +2052,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1681,7 +2111,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1736,7 +2166,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1794,7 +2224,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1852,7 +2282,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1909,7 +2339,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -1970,7 +2400,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2028,7 +2458,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2084,7 +2514,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2140,7 +2570,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2195,7 +2625,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2251,7 +2681,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2307,7 +2737,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2363,7 +2793,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2416,7 +2846,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2469,7 +2899,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2524,7 +2954,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2579,7 +3009,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2637,7 +3067,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2695,7 +3125,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2753,7 +3183,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2805,7 +3235,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2863,7 +3293,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2915,7 +3345,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -2973,7 +3403,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3025,7 +3455,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3077,7 +3507,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3134,7 +3564,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3190,7 +3620,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3245,7 +3675,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3303,7 +3733,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3356,7 +3786,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3412,8 +3842,217 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
+    },
+    {
+      "id": "remote-ok-1138805",
+      "title": "Payroll Compliance Coordinator",
+      "company": "Valsoft Corporation",
+      "location": "US Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-09T05:40:17+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-payroll-compliance-coordinator-valsoft-corporation-1138805",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1138805",
+      "description_excerpt": " Valsoft is looking for a Payroll Compliance Coordinator to join our Finance team. This is a remote position open to candidates in the United States or Canada. ABOUT VALSOFT CORP.: Established in Canada in 2015, Valsoft has grown to a global portfolio of 118+ companies, acquiringÂ and developingÂ vertical market software companies, enabling each business to deliver the best mission-critical solutions for customers in their respective industries. A key tenet of ValsoftâsÂ philosophy is to inves",
+      "tags": [
+        "finance"
+      ],
+      "eligibility_evidence": "Location is restricted to “US Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [],
+        "weaknesses": [
+          "Job title is outside the target role families.",
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "remote-ok-1138804",
+      "title": "Senior Accountant",
+      "company": "Valsoft Corporation",
+      "location": "Canada Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-09T05:20:17+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-accountant-valsoft-corporation-1138804",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1138804",
+      "description_excerpt": " Weâre a growing software organization with businesses across Canada and the United States, delivering innovative SaaS solutions and services that help our customers run and grow their operations. As we continue to grow, including through acquisitions, weâre building a strong, centralized finance team to support our businesses. Life here is about dreaming big while staying humble, curious, and ready to collaborate at all levels. Our teams work with modern tools and loads of flexibility, alon",
+      "tags": [
+        "customer support"
+      ],
+      "eligibility_evidence": "Location is restricted to “Canada Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Skills in listing that match your CV: customer support."
+        ],
+        "weaknesses": [
+          "Job title is outside the target role families.",
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "remote-ok-1138803",
+      "title": "Core Systems Automation Engineer",
+      "company": "Intermedia",
+      "location": "US Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-09T05:00:18+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1138803",
+      "description_excerpt": " About the Job ALL CANDIDATES MUST BE LOCATED IN GEORGIA Are you looking for a company where your voice is heard? Where you can make a real impact while working with smart, motivated people on meaningful technology? Â Then Intermedia is the place for you. Intermedia is a leading provider of cloud communications and collaboration technology. We are fast-paced, growth-driven, and deeply people-focused. Many of our employees have grown their careers here for 10, 15, even 20+ years â and weâre j",
+      "tags": [
+        "devops"
+      ],
+      "eligibility_evidence": "Location is restricted to “US Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [],
+        "weaknesses": [
+          "Job title is outside the target role families.",
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "remote-ok-1138801",
+      "title": "Solution Data Architect",
+      "company": "Veriforce",
+      "location": "UK Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-09T04:20:19+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-solution-data-architect-veriforce-1138801",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1138801",
+      "description_excerpt": " At Veriforce, we help companies in high-risk industries keep their people, worksites, and supply chains safe and compliant. As a global leader in contractor and supply chain risk management, our SaaS platform simplifies contractor onboarding, credentialing, and compliance while providing powerful analytics and insights. Beyond software, we offer expert support, training, and consulting so our clients can operate with confidence. Together, weâre making workplaces safer every day. Veriforce is ",
+      "tags": [
+        "programming"
+      ],
+      "eligibility_evidence": "Location is restricted to “UK Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Skills in listing that match your CV: kyc / aml."
+        ],
+        "weaknesses": [
+          "Job title is outside the target role families.",
+          "Seniority (director / architect / lead) is above the profile.",
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "kyc / aml"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
     },
     {
       "id": "jobicy-168141",
@@ -3470,7 +4109,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3528,7 +4167,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3586,7 +4225,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3646,7 +4285,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3699,7 +4338,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3751,7 +4390,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3805,8 +4444,339 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
+    },
+    {
+      "id": "remote-ok-1138798",
+      "title": "Senior Customer Value Architect",
+      "company": "Mixpanel",
+      "location": "US Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-09T03:20:23+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-value-architect-mixpanel-1138798",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1138798",
+      "description_excerpt": " About Mixpanel Mixpanel is the leading product intelligence and analytics platform, trusted by more than 29,000 companies to help understand how people use the products they build. By combining powerful analytics with AI that knows your business, Mixpanel helps teams see whatâs working, diagnose whatâs not, and decide what to build next. Learn more at mixpanel.com . About the Team The Customer Value Architects team sits inside the revenue organization and owns the connection between what cu",
+      "tags": [
+        "programming"
+      ],
+      "eligibility_evidence": "Location is restricted to “US Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [],
+        "weaknesses": [
+          "Job title is outside the target role families.",
+          "Seniority (director / architect / lead) is above the profile.",
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "remote-ok-1138797",
+      "title": "System Engineering Manager, Strategics - FSI - UK",
+      "company": "Everpure",
+      "location": "UK Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-09T03:00:26+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-strategics-fsi-uk-everpure-1138797",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1138797",
+      "description_excerpt": " Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of workâwork that changes the worldâis what the tech industry was founded on. So, if you're ready to seize th",
+      "tags": [
+        "sales"
+      ],
+      "eligibility_evidence": "Location is restricted to “UK Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [],
+        "weaknesses": [
+          "Job title is outside the target role families.",
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "remote-ok-1138790",
+      "title": "Transformation Analyst",
+      "company": "Onit",
+      "location": "US Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-09T00:40:18+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1138790",
+      "description_excerpt": " About Onit:Â We're redefining the future of legal operations through the power of AI. Our cutting-edge platform streamlines enterprise legal management, matter management, spend management and contract lifecycle processes, transforming manual workflows into intelligent, automated solutions. Weâre a team of innovators using AI at the core to help legal departments become faster, smarter, and more strategic. As we continue to grow and expand the capabilities of our new AI-centric platform, weâ",
+      "tags": [
+        "customer support"
+      ],
+      "eligibility_evidence": "Location is restricted to “US Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Skills in listing that match your CV: customer support, kyc / aml."
+        ],
+        "weaknesses": [
+          "Job title is outside the target role families.",
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support",
+          "kyc / aml"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "remote-ok-1138789",
+      "title": "Director of Partner Engagement",
+      "company": "PeopleGrove",
+      "location": "US Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-09T00:20:18+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-of-partner-engagement-peoplegrove-1138789",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1138789",
+      "description_excerpt": " The Director of Partner Engagement leads PeopleGroveâs team of Engagement Managers and makes sure every customer gets real value from their investment. This is a player-coach role: youâll coach and develop the Engagement Manager team, build the engagement programs and playbooks that make value repeatable at scale, and personally manage a small, bespoke portfolio of strategic institutions. You know the Hubs solutions, led by Engagement Hub and including Experience Hub and PathwayU, inside an",
+      "tags": [
+        "customer support"
+      ],
+      "eligibility_evidence": "Location is restricted to “US Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Skills in listing that match your CV: customer support."
+        ],
+        "weaknesses": [
+          "Job title is outside the target role families.",
+          "Seniority (director / architect / lead) is above the profile.",
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "remote-ok-1138787",
+      "title": "People & Organizational Researcher",
+      "company": "Veeva Systems",
+      "location": "US Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-09T00:00:21+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-people-organizational-researcher-veeva-systems-1138787",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1138787",
+      "description_excerpt": " Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead. Â At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company â we made history in 2021 by becoming aÂ public benefit corpor",
+      "tags": [
+        "customer support"
+      ],
+      "eligibility_evidence": "Location is restricted to “US Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Skills in listing that match your CV: customer support."
+        ],
+        "weaknesses": [
+          "Job title is outside the target role families.",
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "remote-ok-1138785",
+      "title": "Head of Design Growth",
+      "company": "Owner.com",
+      "location": "San Francisco",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-09T00:00:11+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1138785",
+      "description_excerpt": " About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. Weâre building the system that replaces the many tools owners use to run their business. It powers everything from the restaurantâs website, online ordering, CRM, POS, and more. Product philosophy Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically. Our system drives demand, converts it, a",
+      "tags": [
+        "design",
+        "marketing",
+        "ios",
+        "sys admin",
+        "infosec",
+        "recruiter",
+        "dev",
+        "finance",
+        "mobile",
+        "exec",
+        "android",
+        "sales"
+      ],
+      "eligibility_evidence": "Location is restricted to “San Francisco”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Skills in listing that match your CV: crm."
+        ],
+        "weaknesses": [
+          "Job title is outside the target role families.",
+          "Seniority (director / architect / lead) is above the profile.",
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "crm"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
     },
     {
       "id": "remote-ok-1138777",
@@ -3859,7 +4829,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3913,7 +4883,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -3963,7 +4933,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4029,7 +4999,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4084,7 +5054,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4135,7 +5105,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4186,7 +5156,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4237,7 +5207,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4287,7 +5257,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4337,7 +5307,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4387,7 +5357,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4438,7 +5408,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4489,7 +5459,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4539,7 +5509,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4591,7 +5561,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4645,7 +5615,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4699,7 +5669,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4754,7 +5724,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4805,7 +5775,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4855,7 +5825,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4905,7 +5875,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -4960,7 +5930,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5011,7 +5981,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5065,7 +6035,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5119,7 +6089,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5173,7 +6143,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5224,7 +6194,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5274,7 +6244,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5324,7 +6294,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5374,7 +6344,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5425,7 +6395,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5476,7 +6446,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5527,7 +6497,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5577,7 +6547,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5627,57 +6597,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": false
-    },
-    {
-      "id": "remote-ok-1138682",
-      "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
-      "company": "Grafana Labs",
-      "location": "Europe",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-07T00:00:06+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
-      "source": "Remote OK",
-      "source_home": "https://remoteok.com",
-      "source_id": "1138682",
-      "description_excerpt": " Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever ",
-      "tags": [
-        "programming"
-      ],
-      "eligibility_evidence": "Location is restricted to “Europe”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "strengths": [],
-        "weaknesses": [
-          "Job title is outside the target role families.",
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5743,7 +6663,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5811,7 +6731,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5861,7 +6781,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5911,7 +6831,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -5974,7 +6894,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -6027,7 +6947,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -6077,7 +6997,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -6133,516 +7053,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
-    },
-    {
-      "id": "remote-ok-1138643",
-      "title": "Senior GTM Recruiter, APJ",
-      "company": "ClickHouse",
-      "location": "Asia",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-06T04:00:05+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-gtm-recruiter-apj-clickhouse-1138643",
-      "source": "Remote OK",
-      "source_home": "https://remoteok.com",
-      "source_id": "1138643",
-      "description_excerpt": " The role You will run full-cycle GTM hiring across APJ from Singapore, with Japan as a primary market. The hiring is technical and customer-facing: Solutions Architects and Sales Engineers, technical post-sales and support, Enterprise and Commercial sales, and the leaders above them. Most of these people are not applying to job posts, so direct outreach is the core of the job rather than a supplement to it. Business-level Japanese is a requirement. You will screen candidates in Japanese, write ",
-      "tags": [
-        "exec"
-      ],
-      "eligibility_evidence": "Location is restricted to “Asia”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "strengths": [],
-        "weaknesses": [
-          "Job title is outside the target role families.",
-          "Requires another language: “business-level japanese”.",
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": false
-    },
-    {
-      "id": "remote-ok-1138642",
-      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
-      "company": "GitLab",
-      "location": "Canada Only",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-06T03:40:04+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642",
-      "source": "Remote OK",
-      "source_home": "https://remoteok.com",
-      "source_id": "1138642",
-      "description_excerpt": " GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier",
-      "tags": [
-        "devops"
-      ],
-      "eligibility_evidence": "Location is restricted to “Canada Only”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "strengths": [],
-        "weaknesses": [
-          "Job title is outside the target role families.",
-          "Software-engineering role; your CV is support-focused.",
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": false
-    },
-    {
-      "id": "remote-ok-1138641",
-      "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
-      "company": "GitLab",
-      "location": "Canada Only",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-06T03:20:05+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641",
-      "source": "Remote OK",
-      "source_home": "https://remoteok.com",
-      "source_id": "1138641",
-      "description_excerpt": " GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier",
-      "tags": [
-        "devops"
-      ],
-      "eligibility_evidence": "Location is restricted to “Canada Only”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "strengths": [],
-        "weaknesses": [
-          "Job title is outside the target role families.",
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": false
-    },
-    {
-      "id": "remote-ok-1138639",
-      "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
-      "company": "Grafana Labs",
-      "location": "Europe",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-06T02:40:04+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
-      "source": "Remote OK",
-      "source_home": "https://remoteok.com",
-      "source_id": "1138639",
-      "description_excerpt": " Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever ",
-      "tags": [
-        "programming"
-      ],
-      "eligibility_evidence": "Location is restricted to “Europe”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "strengths": [],
-        "weaknesses": [
-          "Job title is outside the target role families.",
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": false
-    },
-    {
-      "id": "remote-ok-1138638",
-      "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
-      "company": "Grafana Labs",
-      "location": "Europe",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-06T02:20:05+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
-      "source": "Remote OK",
-      "source_home": "https://remoteok.com",
-      "source_id": "1138638",
-      "description_excerpt": " Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever ",
-      "tags": [
-        "programming"
-      ],
-      "eligibility_evidence": "Location is restricted to “Europe”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "strengths": [],
-        "weaknesses": [
-          "Job title is outside the target role families.",
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": false
-    },
-    {
-      "id": "remote-ok-1138637",
-      "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
-      "company": "Grafana Labs",
-      "location": "UK Only",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-06T02:00:06+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
-      "source": "Remote OK",
-      "source_home": "https://remoteok.com",
-      "source_id": "1138637",
-      "description_excerpt": " Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever ",
-      "tags": [
-        "programming"
-      ],
-      "eligibility_evidence": "Location is restricted to “UK Only”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "strengths": [],
-        "weaknesses": [
-          "Job title is outside the target role families.",
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": false
-    },
-    {
-      "id": "remote-ok-1138636",
-      "title": "Mainframe Systems Programmer - IMS Physical",
-      "company": "Ensono",
-      "location": "US Only",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-06T01:40:11+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636",
-      "source": "Remote OK",
-      "source_home": "https://remoteok.com",
-      "source_id": "1138636",
-      "description_excerpt": " Position SummaryÂ Â Provide premium software support and services to Ensono mainframe clients as they relate to Mainframe IMS systems. Â Â Position reports to Senior Manager - Mainframe Systems Programming Â Â Key Areas of Focus for this RoleÂ Â Fulfill customer service requests for mainframe z/OS customers in a timely manner as they pertain to IMS and related OEM software products. Â Provide primary support for reported problems related to IMS and related OEM software products. Â Provide suppo",
-      "tags": [
-        "programming"
-      ],
-      "eligibility_evidence": "Location is restricted to “US Only”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "strengths": [
-          "Skills in listing that match your CV: customer support, reporting."
-        ],
-        "weaknesses": [
-          "Job title is outside the target role families.",
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "customer support",
-          "reporting"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": false
-    },
-    {
-      "id": "remote-ok-1138630",
-      "title": "Senior Manager, Growth Marketing Strategy & Analytics",
-      "company": "Reddit",
-      "location": "US Only",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-06T00:00:05+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-growth-marketing-strategy-analytics-reddit-1138630",
-      "source": "Remote OK",
-      "source_home": "https://remoteok.com",
-      "source_id": "1138630",
-      "description_excerpt": " Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more information, visit www.redditinc.com . Weâre looking for a Senior Manager of ",
-      "tags": [
-        "marketing"
-      ],
-      "eligibility_evidence": "Location is restricted to “US Only”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "strengths": [],
-        "weaknesses": [
-          "Job title is outside the target role families.",
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": false
-    },
-    {
-      "id": "remote-ok-1138629",
-      "title": "QA Lead, AI Quality Engineering",
-      "company": "Urrly",
-      "location": "US Only",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-05T15:40:04+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
-      "source": "Remote OK",
-      "source_home": "https://remoteok.com",
-      "source_id": "1138629",
-      "description_excerpt": " QA Lead, AI Quality Engineering Build the test infrastructure behind complex AI-driven workflows. This full-time, hands-on lead role is for an engineering-minded SDET who can design reusable CI test harnesses, separate deterministic assertions from scored AI evaluation, and make failures reproducible, actionable, and fast for engineers to diagnose. Youâll join a confidential AI-native healthcare technology team building enterprise-grade conversational and workflow automation systems. Your fir",
-      "tags": [
-        "devops"
-      ],
-      "eligibility_evidence": "Location is restricted to “US Only”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "strengths": [],
-        "weaknesses": [
-          "Job title is outside the target role families.",
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": false
-    },
-    {
-      "id": "remote-ok-1138627",
-      "title": "Technology Operations Specialist",
-      "company": "How to Manage a Small Law Firm",
-      "location": "US Only",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-05T15:00:04+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
-      "source": "Remote OK",
-      "source_home": "https://remoteok.com",
-      "source_id": "1138627",
-      "description_excerpt": " How To Manage A Small Law Firm (HTM) | Full-Time | Remote + In-Person Executive Support Are you the person everyone calls when technology breaks, access needs to be granted, or something just doesnât add up? At How To Manage A Small Law Firm (HTM) , we move fast. New platforms get adopted quickly, developers need access yesterday, and our leaders rely on technology to keep the business moving. We're looking for a Technology Operations Specialist who thrives on organization, security, problem-",
-      "tags": [
-        "devops"
-      ],
-      "eligibility_evidence": "Location is restricted to “US Only”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "strengths": [
-          "Job title matches a target role family."
-        ],
-        "weaknesses": [
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "is_new": true
     },
     {
       "id": "ats-greenhouse-8944779002",
@@ -6693,31 +7105,31 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
-      "id": "ats-greenhouse-8324482",
+      "id": "ats-greenhouse-8324476",
       "title": "Contract Senior Data Analyst, Firefox",
       "company": "Mozilla",
-      "location": "Remote Germany",
-      "salary_text": "pay-range&quot;&gt;&lt;span&gt;$62,100&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$82,800 USD&l",
+      "location": "Remote UK",
+      "salary_text": "",
       "salary_monthly_usd": null,
       "work": "Fully remote",
       "eligibility": "Not eligible",
-      "eligibility_evidence": "Location is restricted to “Remote Germany”, which does not include Egypt.",
+      "eligibility_evidence": "Location is restricted to “Remote UK”, which does not include Egypt.",
       "published_at": "2026-12-01T15:08:40-05:00",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
+      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
       "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
-      "source_id": "8324482",
+      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
+      "source_id": "8324476",
       "description_excerpt": "&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;The Gecko platform is the core engine of our product experience. To maintain competitiveness and user satisfaction, we must move beyond surface-level metrics to understand the deep correlations between engine performance and real-world user behavior. We currently face challenges with data quality, such as bot contamination in nightly telemetry, which obscures our understanding of true performance trends. A dedicated analyst is required to bridge the gap between engineering telemetry and actionable product strategy, ensuring that leadership has high-fidelity data to prioritize performance guardrails and technical budgets.&lt;/span&gt;&l",
       "tags": [
         "ATS",
         "Greenhouse"
       ],
       "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary is not in USD or has no clear pay period; not converted.",
+      "salary_assumption": "Salary not published.",
       "qualification": {
         "qualified": false,
         "checks": {
@@ -6745,7 +7157,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -6797,7 +7209,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -6849,7 +7261,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -6901,7 +7313,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -6953,7 +7365,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -7005,7 +7417,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -7059,7 +7471,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -7112,7 +7524,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -7165,7 +7577,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -7225,7 +7637,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -7277,7 +7689,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -7329,8 +7741,60 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
+    },
+    {
+      "id": "ats-ashby-b3f21933-4009-4454-899a-8e8a17f7ddfb",
+      "title": "Technical Account Manager (APJ)",
+      "company": "Supabase",
+      "location": "Remote, Japan",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "eligibility_evidence": "Location is restricted to “Remote, Japan”, which does not include Egypt.",
+      "published_at": "2026-11-06T16:50:55.330+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/b3f21933-4009-4454-899a-8e8a17f7ddfb",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/b3f21933-4009-4454-899a-8e8a17f7ddfb",
+      "source_id": "b3f21933-4009-4454-899a-8e8a17f7ddfb",
+      "description_excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABOUT THE ROLE We’re seeking a Technical Account Manager (TAM) to be the primary technical partner for our Team & customers after the sale, helping them adopt, operate, and get long-term value from Supabase. At Supabase, TAMs are the technical owners of their assigned accounts, working closely with our most valuable customers to: - Understand each customer’s architecture, use cases, constraints, and goals. - Validate de",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
     },
     {
       "id": "ats-greenhouse-8701290002",
@@ -7381,8 +7845,113 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
+    },
+    {
+      "id": "ats-ashby-4857bb69-da99-4027-87f1-a6a4d03699b3",
+      "title": "Support Engineer (APAC - Weekends)",
+      "company": "Supabase",
+      "location": "Remote, APAC",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "eligibility_evidence": "Location is restricted to “Remote, APAC”, which does not include Egypt.",
+      "published_at": "2026-10-26T14:29:18.961+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/4857bb69-da99-4027-87f1-a6a4d03699b3",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/4857bb69-da99-4027-87f1-a6a4d03699b3",
+      "source_id": "4857bb69-da99-4027-87f1-a6a4d03699b3",
+      "description_excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Engineers to provide world-class developer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the product engineering and growth teams. You will: - Provide initial and timely responses to all support cases for a variety of topics, from billing or pre-sales requests to optimi",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "ats-ashby-ab8d1463-bc97-417f-97b1-bfc1fe619b3e",
+      "title": "Database Support Engineer (Japanese Speaking)",
+      "company": "Supabase",
+      "location": "Remote, APAC",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "eligibility_evidence": "Location is restricted to “Remote, APAC”, which does not include Egypt.",
+      "published_at": "2026-09-23T13:58:42.792+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/ab8d1463-bc97-417f-97b1-bfc1fe619b3e",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/ab8d1463-bc97-417f-97b1-bfc1fe619b3e",
+      "source_id": "ab8d1463-bc97-417f-97b1-bfc1fe619b3e",
+      "description_excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABOUT THE ROLE We’re looking for an experienced, fluent Japanese speaking Database Support Engineer to join our Support Team and help developers unblock complex issues, build more reliably, and get the most out of the Supabase platform. You’ll work closely with customers and engineering, helping us improve product quality and developer experience based on real-world usage. This role is ideal for someone who thrives in a",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Requires another language: “fluent japanese”.",
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
     },
     {
       "id": "ats-ashby-eaf4ef36-116b-4aa1-b874-7474b16851e6",
@@ -7437,7 +8006,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -7491,7 +8060,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -7543,7 +8112,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
     },
     {
@@ -7595,8 +8164,60 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": false
+    },
+    {
+      "id": "ats-ashby-dcf09dfe-55bc-44ba-b5db-1a2de7f33216",
+      "title": "Support Engineer (AMER - Weekends)",
+      "company": "Supabase",
+      "location": "Remote, AMER",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "eligibility_evidence": "Location is restricted to “Remote, AMER”, which does not include Egypt.",
+      "published_at": "2026-07-31T22:08:18.588+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/dcf09dfe-55bc-44ba-b5db-1a2de7f33216",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/dcf09dfe-55bc-44ba-b5db-1a2de7f33216",
+      "source_id": "dcf09dfe-55bc-44ba-b5db-1a2de7f33216",
+      "description_excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Engineers to provide world-class developer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the product engineering and growth teams. You will: - Provide initial and timely responses to all support cases for a variety of topics, from billing or pre-sales requests to optimi",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
     },
     {
       "id": "ats-ashby-45393747-1ed7-4eb9-bcda-4c74fe5e9824",
@@ -7647,7 +8268,215 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "last_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": false
+    },
+    {
+      "id": "ats-ashby-62945518-2468-4cf5-9f36-904b60f75183",
+      "title": "Database Support Engineer (APAC)",
+      "company": "Supabase",
+      "location": "Remote, APAC",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "eligibility_evidence": "Location is restricted to “Remote, APAC”, which does not include Egypt.",
+      "published_at": "2025-12-17T21:46:32.608+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/62945518-2468-4cf5-9f36-904b60f75183",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/62945518-2468-4cf5-9f36-904b60f75183",
+      "source_id": "62945518-2468-4cf5-9f36-904b60f75183",
+      "description_excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABOUT THE ROLE We’re looking for an experienced Database Support Engineer to join our Support Team and help developers unblock complex issues, build more reliably, and get the most out of the Supabase platform. You’ll work closely with customers and engineering, helping us improve product quality and developer experience based on real-world usage. This role is ideal for someone who thrives in async, fast-paced environme",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "ats-ashby-f18b1173-51c3-4ff6-bcda-89f8111931f4",
+      "title": "Database Support Engineer (AMER)",
+      "company": "Supabase",
+      "location": "Remote, AMER",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "eligibility_evidence": "Location is restricted to “Remote, AMER”, which does not include Egypt.",
+      "published_at": "2025-12-17T21:42:14.767+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/f18b1173-51c3-4ff6-bcda-89f8111931f4",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/f18b1173-51c3-4ff6-bcda-89f8111931f4",
+      "source_id": "f18b1173-51c3-4ff6-bcda-89f8111931f4",
+      "description_excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABOUT THE ROLE We’re looking for an experienced Database Support Engineer to join our Support Team and help developers unblock complex issues, build more reliably, and get the most out of the Supabase platform. You’ll work closely with customers and engineering, helping us improve product quality and developer experience based on real-world usage. This role is ideal for someone who thrives in async, fast-paced environme",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "ats-ashby-142135ae-a15f-4ec7-90bb-cb4e7968bc09",
+      "title": "Support Engineer (APAC)",
+      "company": "Supabase",
+      "location": "Remote, APAC",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "eligibility_evidence": "Location is restricted to “Remote, APAC”, which does not include Egypt.",
+      "published_at": "2025-03-20T18:51:09.252+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/142135ae-a15f-4ec7-90bb-cb4e7968bc09",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/142135ae-a15f-4ec7-90bb-cb4e7968bc09",
+      "source_id": "142135ae-a15f-4ec7-90bb-cb4e7968bc09",
+      "description_excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Engineers to provide world-class developer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the product engineering and growth teams. You will: - Provide initial and timely responses to all support cases for a variety of topics, from billing or pre-sales requests to optimi",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "is_new": true
+    },
+    {
+      "id": "ats-ashby-e4e3ccb7-7b7d-42a2-be0f-26cbb5ae4abd",
+      "title": "Support Engineer (AMER)",
+      "company": "Supabase",
+      "location": "Remote, AMER",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "eligibility_evidence": "Location is restricted to “Remote, AMER”, which does not include Egypt.",
+      "published_at": "2025-01-15T16:41:31.938+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/e4e3ccb7-7b7d-42a2-be0f-26cbb5ae4abd",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/e4e3ccb7-7b7d-42a2-be0f-26cbb5ae4abd",
+      "source_id": "e4e3ccb7-7b7d-42a2-be0f-26cbb5ae4abd",
+      "description_excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Engineers to provide world-class developer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the product engineering and growth teams. You will: - Provide initial and timely responses to all support cases for a variety of topics, from billing or pre-sales requests to optimi",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
+      "last_seen_at": "2026-12-10T06:09:12.662827+00:00",
       "is_new": true
     }
   ]
