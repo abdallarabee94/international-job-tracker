@@ -52,7 +52,10 @@ def clean(value):
     return re.sub(r"\s+", " ", str(value or "")).strip()
 
 def plain(value):
-    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", str(value or ""))).strip()
+    # Greenhouse returns job content as escaped HTML (&lt;p&gt;…), so unescape before
+    # stripping tags; otherwise tags and entities leak into salary text and excerpts.
+    text = unescape(str(value or ""))
+    return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", text))).strip()
 
 def role_match(title, description):
     text = (clean(title) + " " + plain(description)).lower()

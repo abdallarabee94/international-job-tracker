@@ -72,6 +72,11 @@ class Matching(unittest.TestCase):
         m = Q.match_job({"title": "Customer Support Specialist (Crypto)", "description_excerpt": "KYC, deposits and withdrawals, Zendesk, live chat", "eligibility": "Worldwide", "salary_monthly_usd": 1500})
         self.assertEqual(m["decision"], "Strong Match")
 
+    def test_keyword_in_other_job_family_capped(self):
+        job = {"title": "Senior Product Manager – Universal KYC", "description_excerpt": "fintech payments kyc onboarding",
+               "eligibility": "Worldwide", "salary_monthly_usd": 10000}
+        self.assertLess(Q.match_job(job)["score"], 45)
+
     def test_unrelated_role_capped(self):
         m = Q.match_job({"title": "Senior Backend Developer", "description_excerpt": "fintech payments python", "eligibility": "Worldwide", "salary_monthly_usd": 9000})
         self.assertEqual(m["decision"], "Weak Match")

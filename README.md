@@ -23,14 +23,14 @@ A bilingual (English / Arabic), responsive personal job-search workspace for an 
 - Job-specific CV drafts linked to opportunities. Original CVs remain unchanged; users edit and verify every claim.
 - CV previews can be printed or saved as PDF using the browser print dialog. Original uploaded files can be downloaded.
 - CV text backup and restore. The JSON backup does not include original binary file contents.
-- English / Arabic interface, RTL / LTR layout, dark / light themes, and accent-color customization.
+- Arabic (default) / English interface, RTL / LTR layout, dark / light themes, and accent-color customization.
 - Application counts per tailored CV version.
 
 ## Automated discovery
 
 ### Daily scan at 08:00 Cairo time
 
-`.github/workflows/daily-pipeline.yml` runs every day at **08:00 Africa/Cairo**. GitHub cron uses UTC, so the workflow has two triggers (05:00 and 06:00 UTC) and a gate job that only lets the one equal to 08:00 Cairo run: 06:00 UTC in winter (UTC+2) and 05:00 UTC during Egyptian summer time (UTC+3). In one run it:
+`.github/workflows/daily-pipeline.yml` runs the scan once a day, starting at **08:00 Africa/Cairo**. GitHub can delay scheduled runs by hours or drop them, so the workflow has several triggers off the hour (05:07, 05:37, 06:07, 06:37 UTC, with backups at 08:17, 11:17 and 15:17 UTC). `scripts/schedule_gate.py` decides by the real time, not by the trigger: the first trigger at or after 08:00 Cairo that finds no scan since then runs it, and every other trigger that day skips. A trigger that arrives late after midnight only runs if the previous day's scan was missed, so it never takes the place of the next 08:00 scan. Manual runs always go ahead. In one run it:
 
 1. Scans company ATS boards (`scripts/fetch_ats_jobs.py`; a blocked site does not stop the run).
 2. Fetches the public feeds and qualifies every listing (`scripts/fetch_jobs.py` + `scripts/qualify.py`).
@@ -87,7 +87,7 @@ Then visit http://localhost:8000.
 
 ## Workflows
 
-- `daily-pipeline.yml`: 08:00 Cairo daily scan, qualify, commit, deploy.
+- `daily-pipeline.yml`: daily scan from 08:00 Cairo (time-based gate in `scripts/schedule_gate.py`), qualify, commit, deploy.
 - `deploy.yml`: publish the web app to GitHub Pages after code pushes.
 - `fetch-jobs.yml`: manual public job-feed refresh.
 - `scan-company-ats.yml`: manual company ATS discovery.

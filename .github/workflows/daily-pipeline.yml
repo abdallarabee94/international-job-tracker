@@ -1,11 +1,13 @@
 name: Daily job scan (08:00 Cairo)
-# GitHub cron runs in UTC. Egypt is UTC+2 in winter and UTC+3 during summer time
-# (late April to late October), so 08:00 Cairo is 06:00 UTC or 05:00 UTC.
-# Both crons fire every day; the gate job lets only the one that equals 08:00 Cairo run.
+# GitHub cron runs in UTC and scheduled runs can be delayed by hours or dropped,
+# especially on the hour. So several slots fire off the hour (08:07 / 08:37 Cairo in
+# winter and summer time, plus later backups), and scripts/schedule_gate.py decides by
+# the real time: the first trigger at or after 08:00 Cairo with no scan since then runs.
 on:
   schedule:
-    - cron: "0 5 * * *"
-    - cron: "0 6 * * *"
+    - cron: "7 5,6 * * *"
+    - cron: "37 5,6 * * *"
+    - cron: "17 8,11,15 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,23 +22,14 @@ jobs:
     outputs:
       run: ${{ steps.check.outputs.run }}
     steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
       - id: check
         env:
           EVENT: ${{ github.event_name }}
           SCHEDULE: ${{ github.event.schedule }}
-        run: |
-          python3 - <<'PY'
-          import os
-          from datetime import datetime, timezone
-          from zoneinfo import ZoneInfo
-          now = datetime.now(timezone.utc)
-          offset = int(now.astimezone(ZoneInfo("Africa/Cairo")).utcoffset().total_seconds() // 3600)
-          wanted = f"0 {8 - offset} * * *"
-          run = os.environ["EVENT"] != "schedule" or os.environ["SCHEDULE"] == wanted
-          print(f"Cairo is UTC+{offset}; 08:00 Cairo = cron '{wanted}'; this trigger: '{os.environ['SCHEDULE']}' -> run={run}")
-          with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
-              fh.write(f"run={'true' if run else 'false'}\n")
-          PY
+        run: python3 scripts/schedule_gate.py data/daily_summary.json
 
   scan:
     needs: gate

@@ -84,7 +84,9 @@ def enrich(job):
     if automated:
         status,evidence=Q.classify_eligibility(loc if loc is not None else job.get("location"),desc if desc is not None else job.get("description_excerpt"))
         job["eligibility"]=status; job["eligibility_evidence"]=evidence
-        sal=Q.normalize_salary(job.get("salary_text"),default_period="yearly" if job.get("source") in ("Remotive","Remote OK") else None)
+        job["salary_text"]=Q.plain(job.get("salary_text"))
+        job["description_excerpt"]=Q.plain(job.get("description_excerpt"))[:700]
+        sal=Q.normalize_salary(job.get("salary_text"),default_period="yearly" if (job.get("source") in ("Remotive","Remote OK") or str(job.get("id","")).startswith("ats-")) else None)
         job["salary_monthly_usd"]=sal["min"] if sal else None
         job["salary_range_monthly_usd"]={"min":sal["min"],"max":sal["max"]} if sal else None
         job["salary_assumption"]=sal["assumption"] if sal else ("Salary not published." if not job.get("salary_text") else "Salary is not in USD or has no clear pay period; not converted.")

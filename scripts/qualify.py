@@ -8,6 +8,7 @@ reported as "Unverified" rather than guessed.
 """
 import re
 from datetime import datetime, timezone
+from html import unescape
 
 MIN_MONTHLY_USD = 600
 HOURS_PER_MONTH = 40 * 52 / 12  # 173.33 — full-time assumption for hourly pay
@@ -58,6 +59,8 @@ ROLE_TIERS = (
     (12, ("system administrator", "sysadmin", "devops", "data analyst", "cloud engineer", "technical account manager",
           "implementation specialist", "solutions specialist")),
 )
+# Titles that mention a target keyword (e.g. "KYC", "Support") but are a different job family.
+NON_TARGET_TITLE = re.compile(r"\b(product manager|program manager|project manager|account executive|sales|marketing|recruiter|designer|counsel|attorney|lawyer|trader)\b", re.I)
 SENIOR_MISMATCH = re.compile(r"\b(director|vice president|vp|head of|chief|principal|staff engineer|architect|tech lead)\b", re.I)
 HEAVY_ENGINEERING = re.compile(r"\b(software engineer|backend|frontend|full[- ]?stack|developer|machine learning|data engineer|security engineer|sre)\b", re.I)
 EXTRA_LANGUAGE = re.compile(r"\b(fluent|native|proficien\w*|business[- ]level)\b[^.]{0,40}\b(german|french|spanish|portuguese|italian|dutch|japanese|korean|mandarin|chinese|turkish|russian|polish|hebrew|vietnamese|thai|indonesian)\b|\b(german|french|spanish|portuguese|italian|dutch|japanese|korean|mandarin|turkish|russian|polish)\b[^.]{0,25}\b(required|fluent|native|mandatory|speaker)\b", re.I)
@@ -84,7 +87,8 @@ def clean(value):
 
 
 def plain(html):
-    return clean(re.sub(r"<[^>]+>", " ", str(html or "")))
+    # Unescape first: some ATS APIs (Greenhouse) send HTML as &lt;p&gt; entities.
+    return clean(unescape(re.sub(r"<[^>]+>", " ", unescape(str(html or "")))))
 
 
 def classify_eligibility(location, description):
@@ -166,6 +170,9 @@ def match_job(job):
         if any(w in title for w in words):
             role_points = points
             break
+    if role_points and NON_TARGET_TITLE.search(title):
+        role_points = 0
+        weaknesses.append("Different job family (product / sales / marketing / recruiting) despite a matching keyword.")
     if role_points:
         strengths.append("Job title matches a target role family.")
     else:

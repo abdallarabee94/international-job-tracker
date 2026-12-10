@@ -85,26 +85,36 @@
 
 /* Employer-direct vacancies from the company ATS scan */
 (() => {
- const host=document.querySelector("#jobs .page-heading");
+ const host=document.querySelector("#jobs .feed-panel")||document.querySelector("#jobs .page-heading");
  if(!host)return;
  const panel=document.createElement("section");
  panel.className="ats-feed-panel";
- panel.innerHTML='<div class="feed-head"><div><div class="section-kicker">EMPLOYER-DIRECT ATS FEED</div><h2>Vacancies from company career systems</h2><p>Listings discovered from official Greenhouse, Lever, Ashby, SmartRecruiters and Workable boards. Other career systems remain available as direct source links.</p></div><a class="feed-run" href="https://github.com/abdallarabee94/international-job-tracker/actions/workflows/scan-company-ats.yml" target="_blank" rel="noopener">Run company scan ↗</a></div><div class="feed-meta" id="atsFeedMeta">Loading employer-direct listings…</div><div class="feed-filters"><input id="atsFeedSearch" type="search" placeholder="Search company, job title, skill…"><select id="atsFeedFit"><option value="all">All ATS matches</option><option value="qualified">Meets all saved criteria</option><option value="verify">Needs verification</option></select></div><div class="feed-list" id="atsFeedList"><div class="feed-empty">Loading ATS listings…</div></div><p class="feed-foot">Qualified means fully remote, Egypt / worldwide eligible, and published compensation of at least USD 600/month. No applications are submitted automatically.</p>';
+ panel.innerHTML='<div class="feed-head"><div><div class="section-kicker">EMPLOYER-DIRECT ATS FEED</div><h2>Vacancies from company career systems</h2><p>Listings discovered from official Greenhouse, Lever, Ashby, SmartRecruiters and Workable boards. Other career systems remain available as direct source links.</p></div><a class="feed-run" href="https://github.com/abdallarabee94/international-job-tracker/actions/workflows/scan-company-ats.yml" target="_blank" rel="noopener">Run company scan ↗</a></div><div class="feed-meta" id="atsFeedMeta">Loading employer-direct listings…</div><div class="feed-filters"><input id="atsFeedSearch" type="search" placeholder="Search company, job title, skill…"><select id="atsFeedFit"><option value="strong">Strong / possible match</option><option value="all">All ATS matches</option><option value="qualified">Meets all saved criteria</option><option value="verify">Needs verification</option></select></div><div class="feed-list" id="atsFeedList"><div class="feed-empty">Loading ATS listings…</div></div><p class="feed-foot">Qualified means fully remote, Egypt / worldwide eligible, and published compensation of at least USD 600/month. No applications are submitted automatically.</p>';
  host.insertAdjacentElement("afterend",panel);
- let records=[],boards=[];
+ let records=[],boards=[],scores={};
+ const scoreOf=j=>scores[j.id]||null;
  const escATS=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
- const qualifiedATS=j=>j.work==="Fully remote"&&["Egypt accepted","Worldwide"].includes(j.eligibility)&&Number(j.salary_monthly_usd)>=600;
+ const qualifiedATS=j=>{const s=scoreOf(j);if(s&&s.qualification)return Boolean(s.qualification.qualified);return j.work==="Fully remote"&&["Egypt accepted","Worldwide"].includes(j.eligibility)&&Number(j.salary_monthly_usd)>=600;};
  const search=panel.querySelector("#atsFeedSearch"),fit=panel.querySelector("#atsFeedFit"),list=panel.querySelector("#atsFeedList"),meta=panel.querySelector("#atsFeedMeta");
  function render(){
   const q=(search.value||"").toLowerCase(),f=fit.value;
-  const shown=records.filter(j=>(!q||[j.title,j.company,j.location,j.description_excerpt].join(" ").toLowerCase().includes(q))&&(f==="all"||(f==="qualified"?qualifiedATS(j):!qualifiedATS(j)))).slice(0,100);
+  const rank=j=>{const s=scoreOf(j);return s&&s.match?Number(s.match.score)||0:-1;};
+  const fitOk=j=>f==="all"||(f==="qualified"?qualifiedATS(j):f==="strong"?(!Object.keys(scores).length||["Strong Match","Possible Match"].includes((scoreOf(j)?.match||{}).decision)):!qualifiedATS(j));
+  const shown=records.filter(j=>(!q||[j.title,j.company,j.location,j.description_excerpt].join(" ").toLowerCase().includes(q))&&fitOk(j)).sort((a,b)=>(qualifiedATS(b)-qualifiedATS(a))||(rank(b)-rank(a))).slice(0,100);
   meta.textContent=shown.length+" shown · "+records.length+" ATS matches · "+boards.length+" boards discovered";
   list.innerHTML=shown.length?shown.map(j=>{
    const good=qualifiedATS(j),added=localStorage.getItem("careeros.ats.imported."+j.id)==="1";
-   const pay=j.salary_monthly_usd?"$"+Number(j.salary_monthly_usd).toLocaleString()+"/mo (normalized)":(j.salary_text||"Salary not published / not normalized");
-   return '<article class="feed-job"><div class="feed-job-title"><b>'+escATS(j.title)+'</b><span class="feed-badge '+(good?"good":"review")+'">'+(good?"Meets saved criteria":"Needs verification")+'</span></div><div class="feed-company">'+escATS(j.company)+' · '+escATS(j.location)+'</div><div class="feed-details"><span>Salary: '+escATS(pay)+'</span><span>Provider: '+escATS(j.source)+'</span><span>Published: '+escATS(j.published_at||"Not supplied")+'</span></div><div class="feed-note">Egypt eligibility: '+escATS(j.eligibility)+' · Work: '+escATS(j.work)+'</div><div class="feed-actions"><a href="'+escATS(j.url)+'" target="_blank" rel="noopener">View original employer listing ↗</a><button class="primary" data-ats-import="'+escATS(j.id)+'" '+(added?"disabled":"")+'>'+(added?"Added to tracker":"＋ Add to tracker")+'</button></div></article>';
+   const sc=scoreOf(j),monthly=(sc&&sc.salary_monthly_usd)||j.salary_monthly_usd,salaryText=String((sc&&sc.salary_text)||j.salary_text||"");
+   const pay=monthly?"$"+Number(monthly).toLocaleString()+"/mo (normalized)":(salaryText&&!/&lt;|&gt;|<[a-z\/]/i.test(salaryText)?salaryText:"Salary not published / not normalized");
+   const m=sc&&sc.match,mcls=m?(m.decision==="Strong Match"?"good":m.decision==="Possible Match"?"mid":"review"):"";
+   return '<article class="feed-job"><div class="feed-job-title"><b>'+escATS(j.title)+'</b><span class="feed-badge '+(good?"good":"review")+'">'+(good?"Meets saved criteria":"Needs verification")+'</span>'+(m?'<span class="feed-badge match '+mcls+'" title="Match score">'+escATS(m.score)+' · '+escATS(m.decision)+'</span>':'')+'</div><div class="feed-company">'+escATS(j.company)+' · '+escATS(j.location)+'</div><div class="feed-details"><span>Salary: '+escATS(pay)+'</span><span>Provider: '+escATS(j.source)+'</span><span>Published: '+escATS(j.published_at||"Not supplied")+'</span></div><div class="feed-note">Egypt eligibility: '+escATS(j.eligibility)+' · Work: '+escATS(j.work)+'</div><div class="feed-actions"><a href="'+escATS(j.url)+'" target="_blank" rel="noopener">View original employer listing ↗</a><button class="primary" data-ats-import="'+escATS(j.id)+'" '+(added?"disabled":"")+'>'+(added?"Added to tracker":"＋ Add to tracker")+'</button></div></article>';
   }).join(""):'<div class="feed-empty">No matching employer ATS vacancies were returned by the latest scan. Use the discovered company career boards to review vacancies directly.</div>';
  }
+ // Match scores and cleaned salary come from the daily feed, which re-scores every ATS listing.
+ fetch("data/jobs.json?ts="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(feed=>{
+  (feed&&Array.isArray(feed.jobs)?feed.jobs:[]).forEach(j=>{if(String(j.id||"").startsWith("ats-"))scores[j.id]=j;});
+  if(records.length)render();
+ }).catch(()=>{});
  fetch("data/ats_jobs.json?ts="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("ATS scan data unavailable");return r.json()}).then(data=>{
   records=Array.isArray(data.jobs)?data.jobs:[];boards=Array.isArray(data.discovered_boards)?data.discovered_boards:[];
   meta.textContent=records.length+" ATS matches · "+boards.length+" boards discovered · Last scan: "+(data.fetched_at?new Date(data.fetched_at).toLocaleString():"unknown");
