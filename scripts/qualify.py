@@ -67,6 +67,9 @@ EGYPT_EXCLUDED = re.compile(r"(not available|cannot hire|can't hire|unable to hi
 EGYPT_ACCEPTED = re.compile(r"\begypt(ian)?\b|\bcairo\b|\balexandria\b")
 EGYPT_ACCEPTED_DESC = re.compile(r"\b(based in|located in|residents? of|applicants? from|applicants? in|hire in|hiring in|candidates in|candidates from)\s+(egypt|cairo)\b", re.I)
 WORLDWIDE_LOC = re.compile(r"\b(worldwide|anywhere|global(ly)?|any location|all countries|world ?wide)\b", re.I)
+# Employer text that overrides a country list shown by the ATS (e.g. Workable requires
+# picking countries, so some fully distributed employers add a note to ignore them).
+LOCATION_OVERRIDE_DESC = re.compile(r"(disregard|ignore) the listed (countries|locations)|listed (countries|locations) (are|were) (included )?only (due to|for) system|candidates can be based anywhere in the world|welcome applicants from anywhere in the world", re.I)
 WORLDWIDE_DESC = re.compile(r"\b(work from anywhere in the world|anywhere in the world|hire (globally|worldwide|anywhere)|open to candidates (worldwide|globally|from any country)|from any country)\b", re.I)
 REGION_INCLUDES_EGYPT = re.compile(r"\b(emea|mena|middle east|africa|north africa|gmt\s*\+\s*[23]|eet|cet)\b", re.I)
 DESC_RESTRICTED = re.compile(
@@ -95,6 +98,9 @@ def classify_eligibility(location, description):
     if EGYPT_ACCEPTED_DESC.search(desc):
         return "Egypt accepted", "Description explicitly accepts candidates in Egypt."
     restricted_desc = DESC_RESTRICTED.search(desc)
+    override = LOCATION_OVERRIDE_DESC.search(desc)
+    if override and not restricted_desc:
+        return "Worldwide", f"Employer text overrides the listed locations: “{override.group(0)[:90]}”."
     leftover = GENERIC_LOCATION_WORDS.sub(" ", low_loc)
     leftover = re.sub(r"[^a-z]+", " ", leftover).strip()
     if WORLDWIDE_LOC.search(low_loc) and not leftover:

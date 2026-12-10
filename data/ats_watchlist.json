@@ -90,6 +90,48 @@
       "provider": "Ashby",
       "slug": "duck-duck-go",
       "sector": "Software (remote-first)"
+    },
+    {
+      "company": "360dialog",
+      "provider": "Workable",
+      "slug": "360dialog-gmbh",
+      "sector": "Messaging / SaaS (Berlin, Germany)",
+      "note": "Official posting: welcomes applicants from anywhere in the world; listed countries are system requirements only."
+    },
+    {
+      "company": "Oyster",
+      "provider": "Ashby",
+      "slug": "oyster",
+      "sector": "HR tech / EOR",
+      "note": "Some roles posted as 'Any Location'."
+    },
+    {
+      "company": "Supabase",
+      "provider": "Ashby",
+      "slug": "supabase",
+      "sector": "Developer platform",
+      "note": "Roles posted as Remote Global / EMEA / AMER / APAC."
+    },
+    {
+      "company": "Buffer",
+      "provider": "Ashby",
+      "slug": "buffer",
+      "sector": "SaaS",
+      "note": "Fully remote; some roles limited to a time-zone band (e.g. UTC-3 to UTC+3)."
+    },
+    {
+      "company": "PrimeXBT",
+      "provider": "Greenhouse",
+      "slug": "primexbt",
+      "sector": "Crypto / Forex broker",
+      "note": "Official posting: 100% remote job at any place you wish."
+    },
+    {
+      "company": "Boosta",
+      "provider": "Greenhouse",
+      "slug": "boosta",
+      "sector": "Tech holding (Kyiv)",
+      "note": "Support roles posted as 'Remote, Global'."
     }
   ],
   "removed": [
