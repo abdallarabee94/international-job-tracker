@@ -1,11 +1,15 @@
 name: Daily job scan (08:00 Cairo)
 # GitHub cron runs in UTC. Egypt is UTC+2 in winter and UTC+3 during summer time
 # (late April to late October), so 08:00 Cairo is 06:00 UTC or 05:00 UTC.
-# Both crons fire every day; the gate job lets only the one that equals 08:00 Cairo run.
+# GitHub often delays or drops runs scheduled exactly on the hour, so the crons use
+# minute 7 with a backup at minute 37. The gate runs only the slots in Cairo's 08:00
+# hour and skips a slot when today's scan (Cairo date) is already on main.
 on:
   schedule:
-    - cron: "0 5 * * *"
-    - cron: "0 6 * * *"
+    - cron: "7 5 * * *"
+    - cron: "7 6 * * *"
+    - cron: "37 5 * * *"
+    - cron: "37 6 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,20 +24,41 @@ jobs:
     outputs:
       run: ${{ steps.check.outputs.run }}
     steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: data/daily_summary.json
+          sparse-checkout-cone-mode: false
       - id: check
         env:
           EVENT: ${{ github.event_name }}
           SCHEDULE: ${{ github.event.schedule }}
         run: |
           python3 - <<'PY'
-          import os
+          import json, os
           from datetime import datetime, timezone
           from zoneinfo import ZoneInfo
           now = datetime.now(timezone.utc)
-          offset = int(now.astimezone(ZoneInfo("Africa/Cairo")).utcoffset().total_seconds() // 3600)
-          wanted = f"0 {8 - offset} * * *"
-          run = os.environ["EVENT"] != "schedule" or os.environ["SCHEDULE"] == wanted
-          print(f"Cairo is UTC+{offset}; 08:00 Cairo = cron '{wanted}'; this trigger: '{os.environ['SCHEDULE']}' -> run={run}")
+          cairo = now.astimezone(ZoneInfo("Africa/Cairo"))
+          offset = int(cairo.utcoffset().total_seconds() // 3600)
+          wanted_hour = 8 - offset
+          sched = os.environ.get("SCHEDULE", "")
+          if os.environ["EVENT"] != "schedule":
+              run, why = True, "manual run"
+          else:
+              parts = sched.split()
+              slot_hour = int(parts[1]) if len(parts) > 1 and parts[1].isdigit() else -1
+              last = ""
+              try:
+                  last = json.load(open("data/daily_summary.json")).get("cairo_date", "")
+              except Exception:
+                  pass
+              if slot_hour != wanted_hour:
+                  run, why = False, f"slot hour {slot_hour} UTC is not 08:00 Cairo (UTC+{offset})"
+              elif last == cairo.date().isoformat():
+                  run, why = False, f"today's scan ({last}) is already on main"
+              else:
+                  run, why = True, "first 08:00 Cairo slot today"
+          print(f"Cairo is UTC+{offset}; trigger '{sched}' -> run={run} ({why})")
           with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
               fh.write(f"run={'true' if run else 'false'}\n")
           PY
