@@ -1,10 +1,31 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-17T11:41:30.149482+00:00",
+  "fetched_at": "2026-12-18T11:14:57.096989+00:00",
   "companies_scanned": 162,
   "ats_boards_discovered": 72,
   "jobs_found": 42,
   "jobs": [
+    {
+      "id": "ats-workday-Principal--Cyber-Defense-Incident-Data-Analyst_R-99042",
+      "title": "Principal, Cyber Defense Incident Data Analyst",
+      "company": "Nike",
+      "location": "Beaverton, Oregon",
+      "salary_text": "base salary for this position ranges from $149,100.00 in our lowest geographic market to $313,900",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "Posted Yesterday",
+      "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Principal--Cyber-Defense-Incident-Data-Analyst_R-99042",
+      "source": "Workday — Official ATS",
+      "source_home": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Principal--Cyber-Defense-Incident-Data-Analyst_R-99042",
+      "source_id": "Principal--Cyber-Defense-Incident-Data-Analyst_R-99042",
+      "description_excerpt": "Open to remote work except in South Dakota, Vermont and West Virginia. The annual base salary for this position ranges from $149,100.00 in our lowest geographic market to $313,900.00 in our highest geographic market. Actual salary will vary based on a candidate's location, qualifications, skills and experience. Information about benefits can be found here . WHO WE ARE LOOKING FOR We’re looking for a Principal Cyber Defense Incident Data Analyst. As the Incident Response team investigates the incident, Data Analysts jumps into action to understand the data impact. This role solves complex problems using highly technical solutions and playbooks, driving clarity through analysis and reporting. ",
+      "tags": [
+        "ATS",
+        "Workday"
+      ]
+    },
     {
       "id": "ats-ashby-18e4123e-3edf-4ee5-9b08-f05c9a20b278",
       "title": "IT Support Engineer",
@@ -132,27 +153,6 @@
       ]
     },
     {
-      "id": "ats-greenhouse-8324482",
-      "title": "Contract Senior Data Analyst, Firefox",
-      "company": "Mozilla",
-      "location": "Remote Germany",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-12-01T15:08:40-05:00",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
-      "source_id": "8324482",
-      "description_excerpt": "The Gecko platform is the core engine of our product experience. To maintain competitiveness and user satisfaction, we must move beyond surface-level metrics to understand the deep correlations between engine performance and real-world user behavior. We currently face challenges with data quality, such as bot contamination in nightly telemetry, which obscures our understanding of true performance trends. A dedicated analyst is required to bridge the gap between engineering telemetry and actionable product strategy, ensuring that leadership has high-fidelity data to prioritize performance guardrails and technical budgets. Engineering Deliverables Automated Dashboards: Create and maintain high",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ]
-    },
-    {
       "id": "ats-greenhouse-8324476",
       "title": "Contract Senior Data Analyst, Firefox",
       "company": "Mozilla",
@@ -167,6 +167,27 @@
       "source": "Greenhouse — Official ATS",
       "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
       "source_id": "8324476",
+      "description_excerpt": "The Gecko platform is the core engine of our product experience. To maintain competitiveness and user satisfaction, we must move beyond surface-level metrics to understand the deep correlations between engine performance and real-world user behavior. We currently face challenges with data quality, such as bot contamination in nightly telemetry, which obscures our understanding of true performance trends. A dedicated analyst is required to bridge the gap between engineering telemetry and actionable product strategy, ensuring that leadership has high-fidelity data to prioritize performance guardrails and technical budgets. Engineering Deliverables Automated Dashboards: Create and maintain high",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-8324482",
+      "title": "Contract Senior Data Analyst, Firefox",
+      "company": "Mozilla",
+      "location": "Remote Germany",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-01T15:08:40-05:00",
+      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
+      "source_id": "8324482",
       "description_excerpt": "The Gecko platform is the core engine of our product experience. To maintain competitiveness and user satisfaction, we must move beyond surface-level metrics to understand the deep correlations between engine performance and real-world user behavior. We currently face challenges with data quality, such as bot contamination in nightly telemetry, which obscures our understanding of true performance trends. A dedicated analyst is required to bridge the gap between engineering telemetry and actionable product strategy, ensuring that leadership has high-fidelity data to prioritize performance guardrails and technical budgets. Engineering Deliverables Automated Dashboards: Create and maintain high",
       "tags": [
         "ATS",
@@ -209,27 +230,6 @@
       "source": "Greenhouse — Official ATS",
       "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8877510002",
       "source_id": "8877510002",
-      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ]
-    },
-    {
-      "id": "ats-greenhouse-8861795002",
-      "title": "Manager, Assigned Support Engineering (EMEA)",
-      "company": "GitLab",
-      "location": "Remote, United Kingdom",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-12-01T12:21:51-05:00",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8861795002",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8861795002",
-      "source_id": "8861795002",
       "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
       "tags": [
         "ATS",
@@ -531,27 +531,6 @@
       ]
     },
     {
-      "id": "ats-greenhouse-8220780",
-      "title": "Staff Technical Support Manager, Enterprise",
-      "company": "Mozilla",
-      "location": "Remote Germany",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-10-30T08:42:56-04:00",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8220780",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8220780",
-      "source_id": "8220780",
-      "description_excerpt": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this while never losing our focus on our core mission – to make the internet better for people. The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ]
-    },
-    {
       "id": "ats-greenhouse-8177715",
       "title": "Staff Technical Support Manager, Enterprise",
       "company": "Mozilla",
@@ -567,6 +546,27 @@
       "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8177715",
       "source_id": "8177715",
       "description_excerpt": "To learn the Hiring Ranges for this position, please select your location from the Apply Now dropdown menu. To learn more about our Hiring Range System, please click this link. Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this whi",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-8220780",
+      "title": "Staff Technical Support Manager, Enterprise",
+      "company": "Mozilla",
+      "location": "Remote Germany",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-10-30T08:42:56-04:00",
+      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8220780",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8220780",
+      "source_id": "8220780",
+      "description_excerpt": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this while never losing our focus on our core mission – to make the internet better for people. The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This",
       "tags": [
         "ATS",
         "Greenhouse"
@@ -1047,6 +1047,12 @@
     },
     {
       "provider": "SmartRecruiters",
+      "board": "IKEABulgaria",
+      "region": "global",
+      "company": "IKEA"
+    },
+    {
+      "provider": "SmartRecruiters",
       "board": "InterIKEAGroup",
       "region": "global",
       "company": "IKEA"
@@ -1293,12 +1299,6 @@
     },
     {
       "provider": "Workday",
-      "board": "novartis|wd3|Novartis_Careers",
-      "region": "global",
-      "company": "Novartis"
-    },
-    {
-      "provider": "Workday",
       "board": "santander|wd3|SantanderCareers",
       "region": "global",
       "company": "Santander"
@@ -1378,6 +1378,10 @@
     {
       "company": "Swatch",
       "error": "The read operation timed out"
+    },
+    {
+      "company": "Novartis",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "company": "UBS",
@@ -1478,12 +1482,6 @@
       "error": "Detected SAP SuccessFactors career portal; tenant-specific public APIs are not assumed. Kept for manual review; no authentication or access controls are bypassed."
     },
     {
-      "company": "Airbus",
-      "provider": "Workday",
-      "board": "ag|wd3|Airbus",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "company": "BBVA",
       "provider": "Workday",
       "board": "bbva|wd3|es",
@@ -1522,19 +1520,19 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|graduates_eu_Uniqlo",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
-      "board": "fastretailing|wd3|graduates_hk_Theory",
+      "board": "fastretailing|wd3|headquarter_roles_au_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarter_roles_india_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarter_roles_vn_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1558,7 +1556,7 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_id_Uniqlo",
+      "board": "fastretailing|wd3|headquarters_hkm_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1570,7 +1568,25 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_ph_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_sg_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_th_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_us_FastRetailing",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1582,13 +1598,43 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
+      "board": "fastretailing|wd3|retail_us_Theory",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|store_staff_au_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
       "board": "fastretailing|wd3|store_staff_eu_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|store_staff_hk_Theory",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Fiskars",
       "provider": "Workday",
       "board": "fiskars|wd3|FiskarsGroup",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "KONE",
+      "provider": "Workday",
+      "board": "kone|wd3|Careers",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "LEGO",
+      "provider": "Workday",
+      "board": "lego|wd103|LEGO_External",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1604,27 +1650,15 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "company": "Nike",
+      "company": "MUFG",
       "provider": "Workday",
-      "board": "nike|wd1|nke",
+      "board": "mufgub|wd3|MUFG-Careers",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Nike",
       "provider": "Workday",
       "board": "nike|wd1|nke2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Novartis",
-      "provider": "Workday",
-      "board": "novartis|wd3|Novartis_Careers",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Santander",
-      "provider": "Workday",
-      "board": "santander|wd3|SantanderCareers",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1765,7 +1799,7 @@
       "board": "gitlab",
       "origin": "Remote-friendly watchlist",
       "ok": true,
-      "matching_jobs": 9
+      "matching_jobs": 8
     },
     {
       "company": "Mozilla",
@@ -1858,6 +1892,14 @@
     {
       "company": "IKEA",
       "provider": "SmartRecruiters",
+      "board": "IKEABulgaria",
+      "origin": "Company directory (162)",
+      "ok": true,
+      "matching_jobs": 0
+    },
+    {
+      "company": "IKEA",
+      "provider": "SmartRecruiters",
       "board": "InterIKEAGroup",
       "origin": "Company directory (162)",
       "ok": true,
@@ -1884,9 +1926,8 @@
       "provider": "Workday",
       "board": "ag|wd3|Airbus",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "BBVA",
@@ -1955,26 +1996,25 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|graduates_eu_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|graduates_hk_Theory",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarter_roles_au_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -1990,8 +2030,9 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarter_roles_vn_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -2025,17 +2066,17 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_hkm_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_id_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
@@ -2051,8 +2092,9 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_ph_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -2068,16 +2110,18 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_th_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_us_FastRetailing",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -2109,16 +2153,18 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|retail_us_Theory",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|store_staff_au_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -2134,8 +2180,9 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|store_staff_hk_Theory",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Fiskars",
@@ -2151,16 +2198,18 @@
       "provider": "Workday",
       "board": "kone|wd3|Careers",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "LEGO",
       "provider": "Workday",
       "board": "lego|wd103|LEGO_External",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Lindt",
@@ -2185,17 +2234,17 @@
       "provider": "Workday",
       "board": "mufgub|wd3|MUFG-Careers",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Nike",
       "provider": "Workday",
       "board": "nike|wd1|nke",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 1
     },
     {
       "company": "Nike",
@@ -2207,22 +2256,12 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "company": "Novartis",
-      "provider": "Workday",
-      "board": "novartis|wd3|Novartis_Careers",
-      "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "company": "Santander",
       "provider": "Workday",
       "board": "santander|wd3|SantanderCareers",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Samsung",
@@ -2253,167 +2292,167 @@
     }
   ],
   "checked_at_by_company": {
-    "Saudi Aramco": "2026-12-17T11:41:30.149606+00:00",
-    "SABIC": "2026-12-17T11:41:30.149610+00:00",
-    "stc": "2026-12-17T11:41:30.149613+00:00",
-    "Al Rajhi Bank": "2026-12-17T11:41:30.149614+00:00",
-    "Saudia": "2026-12-17T11:41:30.149616+00:00",
-    "Almarai": "2026-12-17T11:41:30.149617+00:00",
-    "Ma'aden": "2026-12-17T11:41:30.149619+00:00",
-    "ACWA Power": "2026-12-17T11:41:30.149620+00:00",
-    "Roshn": "2026-12-17T11:41:30.149622+00:00",
-    "RBC": "2026-12-17T11:41:30.149623+00:00",
-    "TD Bank": "2026-12-17T11:41:30.149624+00:00",
-    "Scotiabank": "2026-12-17T11:41:30.149626+00:00",
-    "Shopify": "2026-12-17T11:41:30.149627+00:00",
-    "Bombardier": "2026-12-17T11:41:30.149628+00:00",
-    "Cirque du Soleil": "2026-12-17T11:41:30.149629+00:00",
-    "Lululemon": "2026-12-17T11:41:30.149630+00:00",
-    "Canadian Tire": "2026-12-17T11:41:30.149632+00:00",
-    "Tim Hortons": "2026-12-17T11:41:30.149633+00:00",
-    "LEGO": "2026-12-17T11:41:30.149634+00:00",
-    "Novo Nordisk": "2026-12-17T11:41:30.149635+00:00",
-    "Maersk": "2026-12-17T11:41:30.149636+00:00",
-    "Carlsberg": "2026-12-17T11:41:30.149637+00:00",
-    "Arla": "2026-12-17T11:41:30.149639+00:00",
-    "Vestas": "2026-12-17T11:41:30.149640+00:00",
-    "Bang & Olufsen": "2026-12-17T11:41:30.149641+00:00",
-    "Orsted": "2026-12-17T11:41:30.149642+00:00",
-    "Danske Bank": "2026-12-17T11:41:30.149643+00:00",
-    "TSMC": "2026-12-17T11:41:30.149645+00:00",
-    "Foxconn": "2026-12-17T11:41:30.149646+00:00",
-    "ASUS": "2026-12-17T11:41:30.149647+00:00",
-    "Acer": "2026-12-17T11:41:30.149648+00:00",
-    "Pegatron": "2026-12-17T11:41:30.149649+00:00",
-    "MediaTek": "2026-12-17T11:41:30.149650+00:00",
-    "HTC": "2026-12-17T11:41:30.149651+00:00",
-    "Giant": "2026-12-17T11:41:30.149652+00:00",
-    "EVA Air": "2026-12-17T11:41:30.149653+00:00",
-    "Tata": "2026-12-17T11:41:30.149654+00:00",
-    "Reliance": "2026-12-17T11:41:30.149655+00:00",
-    "Infosys": "2026-12-17T11:41:30.149657+00:00",
-    "HCLTech": "2026-12-17T11:41:30.149658+00:00",
-    "Wipro": "2026-12-17T11:41:30.149659+00:00",
-    "Airtel": "2026-12-17T11:41:30.149660+00:00",
-    "SBI": "2026-12-17T11:41:30.149661+00:00",
-    "Adani": "2026-12-17T11:41:30.149663+00:00",
-    "Mahindra": "2026-12-17T11:41:30.149664+00:00",
-    "Inditex": "2026-12-17T11:41:30.149665+00:00",
-    "SEAT": "2026-12-17T11:41:30.149666+00:00",
-    "Iberia": "2026-12-17T11:41:30.149667+00:00",
-    "Telefonica": "2026-12-17T11:41:30.149668+00:00",
-    "Santander": "2026-12-17T11:41:30.149669+00:00",
-    "BBVA": "2026-12-17T11:41:30.149670+00:00",
-    "Mapfre": "2026-12-17T11:41:30.149671+00:00",
-    "Melia Hotels": "2026-12-17T11:41:30.149671+00:00",
-    "DIA": "2026-12-17T11:41:30.149672+00:00",
-    "Nokia": "2026-12-17T11:41:30.149673+00:00",
-    "KONE": "2026-12-17T11:41:30.149674+00:00",
-    "Supercell": "2026-12-17T11:41:30.149675+00:00",
-    "Metso": "2026-12-17T11:41:30.149676+00:00",
-    "Neste": "2026-12-17T11:41:30.149677+00:00",
-    "Marimekko": "2026-12-17T11:41:30.149678+00:00",
-    "Fiskars": "2026-12-17T11:41:30.149679+00:00",
-    "Valio": "2026-12-17T11:41:30.149680+00:00",
-    "Metsa": "2026-12-17T11:41:30.149681+00:00",
-    "IKEA": "2026-12-17T11:41:30.149682+00:00",
-    "Volvo": "2026-12-17T11:41:30.149683+00:00",
-    "H&M": "2026-12-17T11:41:30.149684+00:00",
-    "Ericsson": "2026-12-17T11:41:30.149685+00:00",
-    "Spotify": "2026-12-17T11:41:30.149685+00:00",
-    "Electrolux": "2026-12-17T11:41:30.149686+00:00",
-    "Skanska": "2026-12-17T11:41:30.149687+00:00",
-    "Tetra Pak": "2026-12-17T11:41:30.149688+00:00",
-    "SKF": "2026-12-17T11:41:30.149689+00:00",
-    "Nestle": "2026-12-17T11:41:30.149690+00:00",
-    "Rolex": "2026-12-17T11:41:30.149691+00:00",
-    "Swatch": "2026-12-17T11:41:30.149692+00:00",
-    "Novartis": "2026-12-17T11:41:30.149693+00:00",
-    "Roche": "2026-12-17T11:41:30.149693+00:00",
-    "UBS": "2026-12-17T11:41:30.149694+00:00",
-    "Lindt": "2026-12-17T11:41:30.149695+00:00",
-    "Omega": "2026-12-17T11:41:30.149696+00:00",
-    "Chopard": "2026-12-17T11:41:30.149697+00:00",
-    "Ferrari": "2026-12-17T11:41:30.149698+00:00",
-    "Lamborghini": "2026-12-17T11:41:30.149699+00:00",
-    "Gucci": "2026-12-17T11:41:30.149700+00:00",
-    "Prada": "2026-12-17T11:41:30.149701+00:00",
-    "Versace": "2026-12-17T11:41:30.149702+00:00",
-    "Fiat": "2026-12-17T11:41:30.149705+00:00",
-    "Pirelli": "2026-12-17T11:41:30.149706+00:00",
-    "Lavazza": "2026-12-17T11:41:30.149707+00:00",
-    "Eni": "2026-12-17T11:41:30.149708+00:00",
-    "Philips": "2026-12-17T11:41:30.149709+00:00",
-    "ASML": "2026-12-17T11:41:30.149710+00:00",
-    "ING": "2026-12-17T11:41:30.149711+00:00",
-    "Heineken": "2026-12-17T11:41:30.149711+00:00",
-    "KPN": "2026-12-17T11:41:30.149712+00:00",
-    "NXP": "2026-12-17T11:41:30.149713+00:00",
-    "Ahold Delhaize": "2026-12-17T11:41:30.149714+00:00",
-    "AkzoNobel": "2026-12-17T11:41:30.149715+00:00",
-    "Shell": "2026-12-17T11:41:30.149716+00:00",
-    "Rolls-Royce": "2026-12-17T11:41:30.149717+00:00",
-    "Bentley": "2026-12-17T11:41:30.149717+00:00",
-    "Burberry": "2026-12-17T11:41:30.149718+00:00",
-    "Dyson": "2026-12-17T11:41:30.149719+00:00",
-    "HSBC": "2026-12-17T11:41:30.149720+00:00",
-    "Unilever": "2026-12-17T11:41:30.149721+00:00",
-    "AstraZeneca": "2026-12-17T11:41:30.149722+00:00",
-    "BP": "2026-12-17T11:41:30.149723+00:00",
-    "Vodafone": "2026-12-17T11:41:30.149724+00:00",
-    "Louis Vuitton": "2026-12-17T11:41:30.149725+00:00",
-    "Chanel": "2026-12-17T11:41:30.149726+00:00",
-    "Hermes": "2026-12-17T11:41:30.149727+00:00",
-    "Dior": "2026-12-17T11:41:30.149727+00:00",
-    "L'Oreal": "2026-12-17T11:41:30.149728+00:00",
-    "Renault": "2026-12-17T11:41:30.149729+00:00",
-    "Airbus": "2026-12-17T11:41:30.149730+00:00",
-    "Danone": "2026-12-17T11:41:30.149731+00:00",
-    "EDF": "2026-12-17T11:41:30.149731+00:00",
-    "Samsung": "2026-12-17T11:41:30.149732+00:00",
-    "Hyundai": "2026-12-17T11:41:30.149733+00:00",
-    "LG": "2026-12-17T11:41:30.149734+00:00",
-    "Kia": "2026-12-17T11:41:30.149735+00:00",
-    "SK hynix": "2026-12-17T11:41:30.149736+00:00",
-    "Naver": "2026-12-17T11:41:30.149737+00:00",
-    "CJ": "2026-12-17T11:41:30.149738+00:00",
-    "Lotte": "2026-12-17T11:41:30.149738+00:00",
-    "Kakao": "2026-12-17T11:41:30.149739+00:00",
-    "Mercedes-Benz": "2026-12-17T11:41:30.149740+00:00",
-    "BMW": "2026-12-17T11:41:30.149741+00:00",
-    "Volkswagen": "2026-12-17T11:41:30.149742+00:00",
-    "Porsche": "2026-12-17T11:41:30.149743+00:00",
-    "Adidas": "2026-12-17T11:41:30.149745+00:00",
-    "Bosch": "2026-12-17T11:41:30.149745+00:00",
-    "Siemens": "2026-12-17T11:41:30.149746+00:00",
-    "SAP": "2026-12-17T11:41:30.149747+00:00",
-    "DHL": "2026-12-17T11:41:30.149748+00:00",
-    "Toyota": "2026-12-17T11:41:30.149749+00:00",
-    "Sony": "2026-12-17T11:41:30.149750+00:00",
-    "Nintendo": "2026-12-17T11:41:30.149751+00:00",
-    "Honda": "2026-12-17T11:41:30.149752+00:00",
-    "Canon": "2026-12-17T11:41:30.149753+00:00",
-    "Panasonic": "2026-12-17T11:41:30.149754+00:00",
-    "Uniqlo": "2026-12-17T11:41:30.149754+00:00",
-    "ASICS": "2026-12-17T11:41:30.149755+00:00",
-    "MUFG": "2026-12-17T11:41:30.149756+00:00",
-    "Huawei": "2026-12-17T11:41:30.149757+00:00",
-    "Alibaba": "2026-12-17T11:41:30.149758+00:00",
-    "TikTok": "2026-12-17T11:41:30.149759+00:00",
-    "Tencent": "2026-12-17T11:41:30.149760+00:00",
-    "Xiaomi": "2026-12-17T11:41:30.149760+00:00",
-    "BYD": "2026-12-17T11:41:30.149761+00:00",
-    "Lenovo": "2026-12-17T11:41:30.149762+00:00",
-    "JD.com": "2026-12-17T11:41:30.149763+00:00",
-    "Haier": "2026-12-17T11:41:30.149764+00:00",
-    "Apple": "2026-12-17T11:41:30.149765+00:00",
-    "Google": "2026-12-17T11:41:30.149766+00:00",
-    "Microsoft": "2026-12-17T11:41:30.149767+00:00",
-    "Amazon": "2026-12-17T11:41:30.149768+00:00",
-    "Nike": "2026-12-17T11:41:30.149768+00:00",
-    "Coca-Cola": "2026-12-17T11:41:30.149769+00:00",
-    "McDonald's": "2026-12-17T11:41:30.149771+00:00",
-    "Disney": "2026-12-17T11:41:30.149772+00:00",
-    "Meta": "2026-12-17T11:41:30.149773+00:00"
+    "Saudi Aramco": "2026-12-18T11:14:57.097103+00:00",
+    "SABIC": "2026-12-18T11:14:57.097106+00:00",
+    "stc": "2026-12-18T11:14:57.097109+00:00",
+    "Al Rajhi Bank": "2026-12-18T11:14:57.097110+00:00",
+    "Saudia": "2026-12-18T11:14:57.097112+00:00",
+    "Almarai": "2026-12-18T11:14:57.097113+00:00",
+    "Ma'aden": "2026-12-18T11:14:57.097115+00:00",
+    "ACWA Power": "2026-12-18T11:14:57.097117+00:00",
+    "Roshn": "2026-12-18T11:14:57.097119+00:00",
+    "RBC": "2026-12-18T11:14:57.097120+00:00",
+    "TD Bank": "2026-12-18T11:14:57.097121+00:00",
+    "Scotiabank": "2026-12-18T11:14:57.097123+00:00",
+    "Shopify": "2026-12-18T11:14:57.097124+00:00",
+    "Bombardier": "2026-12-18T11:14:57.097126+00:00",
+    "Cirque du Soleil": "2026-12-18T11:14:57.097127+00:00",
+    "Lululemon": "2026-12-18T11:14:57.097128+00:00",
+    "Canadian Tire": "2026-12-18T11:14:57.097129+00:00",
+    "Tim Hortons": "2026-12-18T11:14:57.097130+00:00",
+    "LEGO": "2026-12-18T11:14:57.097132+00:00",
+    "Novo Nordisk": "2026-12-18T11:14:57.097133+00:00",
+    "Maersk": "2026-12-18T11:14:57.097134+00:00",
+    "Carlsberg": "2026-12-18T11:14:57.097136+00:00",
+    "Arla": "2026-12-18T11:14:57.097138+00:00",
+    "Vestas": "2026-12-18T11:14:57.097139+00:00",
+    "Bang & Olufsen": "2026-12-18T11:14:57.097140+00:00",
+    "Orsted": "2026-12-18T11:14:57.097142+00:00",
+    "Danske Bank": "2026-12-18T11:14:57.097143+00:00",
+    "TSMC": "2026-12-18T11:14:57.097145+00:00",
+    "Foxconn": "2026-12-18T11:14:57.097146+00:00",
+    "ASUS": "2026-12-18T11:14:57.097147+00:00",
+    "Acer": "2026-12-18T11:14:57.097149+00:00",
+    "Pegatron": "2026-12-18T11:14:57.097150+00:00",
+    "MediaTek": "2026-12-18T11:14:57.097151+00:00",
+    "HTC": "2026-12-18T11:14:57.097152+00:00",
+    "Giant": "2026-12-18T11:14:57.097153+00:00",
+    "EVA Air": "2026-12-18T11:14:57.097154+00:00",
+    "Tata": "2026-12-18T11:14:57.097156+00:00",
+    "Reliance": "2026-12-18T11:14:57.097157+00:00",
+    "Infosys": "2026-12-18T11:14:57.097158+00:00",
+    "HCLTech": "2026-12-18T11:14:57.097159+00:00",
+    "Wipro": "2026-12-18T11:14:57.097160+00:00",
+    "Airtel": "2026-12-18T11:14:57.097162+00:00",
+    "SBI": "2026-12-18T11:14:57.097163+00:00",
+    "Adani": "2026-12-18T11:14:57.097165+00:00",
+    "Mahindra": "2026-12-18T11:14:57.097166+00:00",
+    "Inditex": "2026-12-18T11:14:57.097167+00:00",
+    "SEAT": "2026-12-18T11:14:57.097169+00:00",
+    "Iberia": "2026-12-18T11:14:57.097170+00:00",
+    "Telefonica": "2026-12-18T11:14:57.097171+00:00",
+    "Santander": "2026-12-18T11:14:57.097173+00:00",
+    "BBVA": "2026-12-18T11:14:57.097174+00:00",
+    "Mapfre": "2026-12-18T11:14:57.097175+00:00",
+    "Melia Hotels": "2026-12-18T11:14:57.097179+00:00",
+    "DIA": "2026-12-18T11:14:57.097181+00:00",
+    "Nokia": "2026-12-18T11:14:57.097182+00:00",
+    "KONE": "2026-12-18T11:14:57.097183+00:00",
+    "Supercell": "2026-12-18T11:14:57.097184+00:00",
+    "Metso": "2026-12-18T11:14:57.097185+00:00",
+    "Neste": "2026-12-18T11:14:57.097187+00:00",
+    "Marimekko": "2026-12-18T11:14:57.097188+00:00",
+    "Fiskars": "2026-12-18T11:14:57.097189+00:00",
+    "Valio": "2026-12-18T11:14:57.097190+00:00",
+    "Metsa": "2026-12-18T11:14:57.097191+00:00",
+    "IKEA": "2026-12-18T11:14:57.097192+00:00",
+    "Volvo": "2026-12-18T11:14:57.097193+00:00",
+    "H&M": "2026-12-18T11:14:57.097195+00:00",
+    "Ericsson": "2026-12-18T11:14:57.097196+00:00",
+    "Spotify": "2026-12-18T11:14:57.097197+00:00",
+    "Electrolux": "2026-12-18T11:14:57.097198+00:00",
+    "Skanska": "2026-12-18T11:14:57.097200+00:00",
+    "Tetra Pak": "2026-12-18T11:14:57.097201+00:00",
+    "SKF": "2026-12-18T11:14:57.097202+00:00",
+    "Nestle": "2026-12-18T11:14:57.097203+00:00",
+    "Rolex": "2026-12-18T11:14:57.097204+00:00",
+    "Swatch": "2026-12-18T11:14:57.097205+00:00",
+    "Novartis": "2026-12-18T11:14:57.097206+00:00",
+    "Roche": "2026-12-18T11:14:57.097207+00:00",
+    "UBS": "2026-12-18T11:14:57.097208+00:00",
+    "Lindt": "2026-12-18T11:14:57.097209+00:00",
+    "Omega": "2026-12-18T11:14:57.097211+00:00",
+    "Chopard": "2026-12-18T11:14:57.097212+00:00",
+    "Ferrari": "2026-12-18T11:14:57.097213+00:00",
+    "Lamborghini": "2026-12-18T11:14:57.097214+00:00",
+    "Gucci": "2026-12-18T11:14:57.097215+00:00",
+    "Prada": "2026-12-18T11:14:57.097216+00:00",
+    "Versace": "2026-12-18T11:14:57.097217+00:00",
+    "Fiat": "2026-12-18T11:14:57.097220+00:00",
+    "Pirelli": "2026-12-18T11:14:57.097221+00:00",
+    "Lavazza": "2026-12-18T11:14:57.097222+00:00",
+    "Eni": "2026-12-18T11:14:57.097223+00:00",
+    "Philips": "2026-12-18T11:14:57.097224+00:00",
+    "ASML": "2026-12-18T11:14:57.097225+00:00",
+    "ING": "2026-12-18T11:14:57.097226+00:00",
+    "Heineken": "2026-12-18T11:14:57.097226+00:00",
+    "KPN": "2026-12-18T11:14:57.097227+00:00",
+    "NXP": "2026-12-18T11:14:57.097229+00:00",
+    "Ahold Delhaize": "2026-12-18T11:14:57.097229+00:00",
+    "AkzoNobel": "2026-12-18T11:14:57.097230+00:00",
+    "Shell": "2026-12-18T11:14:57.097231+00:00",
+    "Rolls-Royce": "2026-12-18T11:14:57.097232+00:00",
+    "Bentley": "2026-12-18T11:14:57.097233+00:00",
+    "Burberry": "2026-12-18T11:14:57.097234+00:00",
+    "Dyson": "2026-12-18T11:14:57.097235+00:00",
+    "HSBC": "2026-12-18T11:14:57.097236+00:00",
+    "Unilever": "2026-12-18T11:14:57.097237+00:00",
+    "AstraZeneca": "2026-12-18T11:14:57.097238+00:00",
+    "BP": "2026-12-18T11:14:57.097239+00:00",
+    "Vodafone": "2026-12-18T11:14:57.097240+00:00",
+    "Louis Vuitton": "2026-12-18T11:14:57.097241+00:00",
+    "Chanel": "2026-12-18T11:14:57.097241+00:00",
+    "Hermes": "2026-12-18T11:14:57.097242+00:00",
+    "Dior": "2026-12-18T11:14:57.097243+00:00",
+    "L'Oreal": "2026-12-18T11:14:57.097244+00:00",
+    "Renault": "2026-12-18T11:14:57.097245+00:00",
+    "Airbus": "2026-12-18T11:14:57.097246+00:00",
+    "Danone": "2026-12-18T11:14:57.097247+00:00",
+    "EDF": "2026-12-18T11:14:57.097248+00:00",
+    "Samsung": "2026-12-18T11:14:57.097249+00:00",
+    "Hyundai": "2026-12-18T11:14:57.097250+00:00",
+    "LG": "2026-12-18T11:14:57.097250+00:00",
+    "Kia": "2026-12-18T11:14:57.097251+00:00",
+    "SK hynix": "2026-12-18T11:14:57.097252+00:00",
+    "Naver": "2026-12-18T11:14:57.097253+00:00",
+    "CJ": "2026-12-18T11:14:57.097254+00:00",
+    "Lotte": "2026-12-18T11:14:57.097255+00:00",
+    "Kakao": "2026-12-18T11:14:57.097256+00:00",
+    "Mercedes-Benz": "2026-12-18T11:14:57.097257+00:00",
+    "BMW": "2026-12-18T11:14:57.097258+00:00",
+    "Volkswagen": "2026-12-18T11:14:57.097259+00:00",
+    "Porsche": "2026-12-18T11:14:57.097260+00:00",
+    "Adidas": "2026-12-18T11:14:57.097261+00:00",
+    "Bosch": "2026-12-18T11:14:57.097262+00:00",
+    "Siemens": "2026-12-18T11:14:57.097263+00:00",
+    "SAP": "2026-12-18T11:14:57.097264+00:00",
+    "DHL": "2026-12-18T11:14:57.097265+00:00",
+    "Toyota": "2026-12-18T11:14:57.097266+00:00",
+    "Sony": "2026-12-18T11:14:57.097267+00:00",
+    "Nintendo": "2026-12-18T11:14:57.097268+00:00",
+    "Honda": "2026-12-18T11:14:57.097269+00:00",
+    "Canon": "2026-12-18T11:14:57.097270+00:00",
+    "Panasonic": "2026-12-18T11:14:57.097271+00:00",
+    "Uniqlo": "2026-12-18T11:14:57.097272+00:00",
+    "ASICS": "2026-12-18T11:14:57.097273+00:00",
+    "MUFG": "2026-12-18T11:14:57.097274+00:00",
+    "Huawei": "2026-12-18T11:14:57.097275+00:00",
+    "Alibaba": "2026-12-18T11:14:57.097275+00:00",
+    "TikTok": "2026-12-18T11:14:57.097276+00:00",
+    "Tencent": "2026-12-18T11:14:57.097278+00:00",
+    "Xiaomi": "2026-12-18T11:14:57.097278+00:00",
+    "BYD": "2026-12-18T11:14:57.097280+00:00",
+    "Lenovo": "2026-12-18T11:14:57.097280+00:00",
+    "JD.com": "2026-12-18T11:14:57.097281+00:00",
+    "Haier": "2026-12-18T11:14:57.097282+00:00",
+    "Apple": "2026-12-18T11:14:57.097283+00:00",
+    "Google": "2026-12-18T11:14:57.097284+00:00",
+    "Microsoft": "2026-12-18T11:14:57.097285+00:00",
+    "Amazon": "2026-12-18T11:14:57.097286+00:00",
+    "Nike": "2026-12-18T11:14:57.097288+00:00",
+    "Coca-Cola": "2026-12-18T11:14:57.097289+00:00",
+    "McDonald's": "2026-12-18T11:14:57.097290+00:00",
+    "Disney": "2026-12-18T11:14:57.097291+00:00",
+    "Meta": "2026-12-18T11:14:57.097292+00:00"
   }
 }
