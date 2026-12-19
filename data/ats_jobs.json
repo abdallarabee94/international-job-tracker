@@ -1,29 +1,155 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-18T11:14:57.096989+00:00",
+  "fetched_at": "2026-12-19T10:45:11.105315+00:00",
   "companies_scanned": 162,
-  "ats_boards_discovered": 72,
-  "jobs_found": 42,
+  "ats_boards_discovered": 69,
+  "jobs_found": 37,
   "jobs": [
     {
-      "id": "ats-workday-Principal--Cyber-Defense-Incident-Data-Analyst_R-99042",
-      "title": "Principal, Cyber Defense Incident Data Analyst",
-      "company": "Nike",
-      "location": "Beaverton, Oregon",
-      "salary_text": "base salary for this position ranges from $149,100.00 in our lowest geographic market to $313,900",
+      "id": "ats-greenhouse-8709925002",
+      "title": "Senior Assigned Support Engineer (AMER)",
+      "company": "GitLab",
+      "location": "Remote, Canada; Remote, United States",
+      "salary_text": "Salary Range $126,400 — $213,600 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, a",
       "salary_monthly_usd": null,
       "work": "Fully remote",
-      "eligibility": "Worldwide",
+      "eligibility": "Unverified",
       "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "Posted Yesterday",
-      "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Principal--Cyber-Defense-Incident-Data-Analyst_R-99042",
-      "source": "Workday — Official ATS",
-      "source_home": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Principal--Cyber-Defense-Incident-Data-Analyst_R-99042",
-      "source_id": "Principal--Cyber-Defense-Incident-Data-Analyst_R-99042",
-      "description_excerpt": "Open to remote work except in South Dakota, Vermont and West Virginia. The annual base salary for this position ranges from $149,100.00 in our lowest geographic market to $313,900.00 in our highest geographic market. Actual salary will vary based on a candidate's location, qualifications, skills and experience. Information about benefits can be found here . WHO WE ARE LOOKING FOR We’re looking for a Principal Cyber Defense Incident Data Analyst. As the Incident Response team investigates the incident, Data Analysts jumps into action to understand the data impact. This role solves complex problems using highly technical solutions and playbooks, driving clarity through analysis and reporting. ",
+      "published_at": "2026-12-18T16:06:59-05:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8709925002",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8709925002",
+      "source_id": "8709925002",
+      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
       "tags": [
         "ATS",
-        "Workday"
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-8701290002",
+      "title": "Senior Assigned Support Engineer (EMEA)",
+      "company": "GitLab",
+      "location": "Remote, United Kingdom",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-18T16:06:59-05:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8701290002",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8701290002",
+      "source_id": "8701290002",
+      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-8689243002",
+      "title": "Senior Backend Engineer, Core DevOps",
+      "company": "GitLab",
+      "location": "Remote, United Kingdom",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-18T16:06:59-05:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8689243002",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8689243002",
+      "source_id": "8689243002",
+      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-8687958002",
+      "title": "Senior Backend Engineer, Core DevOps: Artifact Central",
+      "company": "GitLab",
+      "location": "Remote, United States",
+      "salary_text": "Salary Range $139,200 — $174,000 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, a",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-18T16:06:59-05:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8687958002",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8687958002",
+      "source_id": "8687958002",
+      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-8692880002",
+      "title": "Senior Support Engineer",
+      "company": "GitLab",
+      "location": "Remote, South Korea",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-18T16:06:59-05:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692880002",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8692880002",
+      "source_id": "8692880002",
+      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-8944779002",
+      "title": "Sr. Manager, Support Engineering (Public Sector)",
+      "company": "GitLab",
+      "location": "Remote, United States",
+      "salary_text": "Salary Range $126,400 — $213,600 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, a",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-18T16:06:59-05:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8944779002",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8944779002",
+      "source_id": "8944779002",
+      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-8689236002",
+      "title": "Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST)",
+      "company": "GitLab",
+      "location": "Remote, United States",
+      "salary_text": "Salary Range $152,800 — $259,200 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, a",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-18T16:06:59-05:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8689236002",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8689236002",
+      "source_id": "8689236002",
+      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
+      "tags": [
+        "ATS",
+        "Greenhouse"
       ]
     },
     {
@@ -132,27 +258,6 @@
       ]
     },
     {
-      "id": "ats-greenhouse-8944779002",
-      "title": "Sr. Manager, Support Engineering (Public Sector)",
-      "company": "GitLab",
-      "location": "Remote, United States",
-      "salary_text": "Salary Range $126,400 — $213,600 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, a",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-12-02T14:44:51-05:00",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8944779002",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8944779002",
-      "source_id": "8944779002",
-      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ]
-    },
-    {
       "id": "ats-greenhouse-8324476",
       "title": "Contract Senior Data Analyst, Firefox",
       "company": "Mozilla",
@@ -195,195 +300,6 @@
       ]
     },
     {
-      "id": "ats-greenhouse-8709925002",
-      "title": "Senior Assigned Support Engineer (AMER)",
-      "company": "GitLab",
-      "location": "Remote, Canada; Remote, United States",
-      "salary_text": "Salary Range $126,400 — $213,600 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, a",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-12-01T12:24:31-05:00",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8709925002",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8709925002",
-      "source_id": "8709925002",
-      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ]
-    },
-    {
-      "id": "ats-greenhouse-8877510002",
-      "title": "Manager, Support Engineering (AMER)",
-      "company": "GitLab",
-      "location": "Remote, Canada; Remote, United States",
-      "salary_text": "Salary Range $115,200 — $194,400 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, a",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-12-01T12:23:50-05:00",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8877510002",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8877510002",
-      "source_id": "8877510002",
-      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ]
-    },
-    {
-      "id": "ats-workable-64B2F0AE97",
-      "title": "Support Specialist (APAC) - Remote",
-      "company": "360dialog",
-      "location": "Remote",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Worldwide",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-11-30",
-      "url": "https://apply.workable.com/j/64B2F0AE97",
-      "source": "Workable — Official ATS",
-      "source_home": "https://apply.workable.com/j/64B2F0AE97",
-      "source_id": "64B2F0AE97",
-      "description_excerpt": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap table, we are free to do what makes sense from the business, tech and product perspective. Our mission is to enable businesses to not only adapt messaging channels but also use them for performance use cases and drive revenue through them. We love to use state of the art engineering methods all over the place, in software development, tech operations but you will find them also in non-tech areas through the whole organization. We are lookin",
-      "tags": [
-        "ATS",
-        "Workable"
-      ]
-    },
-    {
-      "id": "ats-workable-6F7D195A92",
-      "title": "Support Specialist (EMEA) - Remote",
-      "company": "360dialog",
-      "location": "Remote",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Worldwide",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-11-30",
-      "url": "https://apply.workable.com/j/6F7D195A92",
-      "source": "Workable — Official ATS",
-      "source_home": "https://apply.workable.com/j/6F7D195A92",
-      "source_id": "6F7D195A92",
-      "description_excerpt": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap table, we are free to do what makes sense from the business, tech and product perspective. Our mission is to enable businesses to not only adapt messaging channels but also use them for performance use cases and drive revenue through them. We love to use state of the art engineering methods all over the place, in software development, tech operations but you will find them also in non-tech areas through the whole organization. We are lookin",
-      "tags": [
-        "ATS",
-        "Workable"
-      ]
-    },
-    {
-      "id": "ats-workable-F9998B9965",
-      "title": "Support Specialist (LATAM) - Remote",
-      "company": "360dialog",
-      "location": "Remote",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Worldwide",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-11-30",
-      "url": "https://apply.workable.com/j/F9998B9965",
-      "source": "Workable — Official ATS",
-      "source_home": "https://apply.workable.com/j/F9998B9965",
-      "source_id": "F9998B9965",
-      "description_excerpt": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap table, we are free to do what makes sense from the business, tech and product perspective. Our mission is to enable businesses to not only adapt messaging channels but also use them for performance use cases and drive revenue through them. We love to use state of the art engineering methods all over the place, in software development, tech operations but you will find them also in non-tech areas through the whole organization. We are lookin",
-      "tags": [
-        "ATS",
-        "Workable"
-      ]
-    },
-    {
-      "id": "ats-greenhouse-8692880002",
-      "title": "Senior Support Engineer",
-      "company": "GitLab",
-      "location": "Remote, South Korea",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-11-25T20:33:55-05:00",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692880002",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8692880002",
-      "source_id": "8692880002",
-      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ]
-    },
-    {
-      "id": "ats-greenhouse-8689236002",
-      "title": "Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST)",
-      "company": "GitLab",
-      "location": "Remote, United States",
-      "salary_text": "Salary Range $152,800 — $259,200 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, a",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-11-20T11:47:47-05:00",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8689236002",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8689236002",
-      "source_id": "8689236002",
-      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ]
-    },
-    {
-      "id": "ats-greenhouse-8687958002",
-      "title": "Senior Backend Engineer, Core DevOps: Artifact Central",
-      "company": "GitLab",
-      "location": "Remote, United States",
-      "salary_text": "Salary Range $139,200 — $174,000 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, a",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-11-18T09:53:43-05:00",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8687958002",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8687958002",
-      "source_id": "8687958002",
-      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ]
-    },
-    {
-      "id": "ats-greenhouse-8689243002",
-      "title": "Senior Backend Engineer, Core DevOps",
-      "company": "GitLab",
-      "location": "Remote, United Kingdom",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-11-17T16:01:06-05:00",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8689243002",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8689243002",
-      "source_id": "8689243002",
-      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ]
-    },
-    {
       "id": "ats-ashby-b3f21933-4009-4454-899a-8e8a17f7ddfb",
       "title": "Technical Account Manager (APJ)",
       "company": "Supabase",
@@ -402,27 +318,6 @@
       "tags": [
         "ATS",
         "Ashby"
-      ]
-    },
-    {
-      "id": "ats-greenhouse-8701290002",
-      "title": "Senior Assigned Support Engineer (EMEA)",
-      "company": "GitLab",
-      "location": "Remote, United Kingdom",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-11-06T15:25:07-05:00",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8701290002",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8701290002",
-      "source_id": "8701290002",
-      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
-      "tags": [
-        "ATS",
-        "Greenhouse"
       ]
     },
     {
@@ -531,27 +426,6 @@
       ]
     },
     {
-      "id": "ats-greenhouse-8177715",
-      "title": "Staff Technical Support Manager, Enterprise",
-      "company": "Mozilla",
-      "location": "Remote",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-10-30T08:42:56-04:00",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8177715",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8177715",
-      "source_id": "8177715",
-      "description_excerpt": "To learn the Hiring Ranges for this position, please select your location from the Apply Now dropdown menu. To learn more about our Hiring Range System, please click this link. Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this whi",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ]
-    },
-    {
       "id": "ats-greenhouse-8220780",
       "title": "Staff Technical Support Manager, Enterprise",
       "company": "Mozilla",
@@ -567,6 +441,27 @@
       "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8220780",
       "source_id": "8220780",
       "description_excerpt": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this while never losing our focus on our core mission – to make the internet better for people. The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-8177715",
+      "title": "Staff Technical Support Manager, Enterprise",
+      "company": "Mozilla",
+      "location": "Remote",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-10-30T08:42:56-04:00",
+      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8177715",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8177715",
+      "source_id": "8177715",
+      "description_excerpt": "To learn the Hiring Ranges for this position, please select your location from the Apply Now dropdown menu. To learn more about our Hiring Range System, please click this link. Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this whi",
       "tags": [
         "ATS",
         "Greenhouse"
@@ -1046,24 +941,6 @@
       "company": "Heineken"
     },
     {
-      "provider": "SmartRecruiters",
-      "board": "IKEABulgaria",
-      "region": "global",
-      "company": "IKEA"
-    },
-    {
-      "provider": "SmartRecruiters",
-      "board": "InterIKEAGroup",
-      "region": "global",
-      "company": "IKEA"
-    },
-    {
-      "provider": "SmartRecruiters",
-      "board": "external-referrals",
-      "region": "global",
-      "company": "IKEA"
-    },
-    {
       "provider": "Workable",
       "board": "360dialog-gmbh",
       "region": "global",
@@ -1420,6 +1297,10 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "company": "SK hynix",
+      "error": "Remote end closed connection without response"
+    },
+    {
       "company": "BMW",
       "error": "The read operation timed out"
     },
@@ -1482,6 +1363,12 @@
       "error": "Detected SAP SuccessFactors career portal; tenant-specific public APIs are not assumed. Kept for manual review; no authentication or access controls are bypassed."
     },
     {
+      "company": "Airbus",
+      "provider": "Workday",
+      "board": "ag|wd3|Airbus",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "company": "BBVA",
       "provider": "Workday",
       "board": "bbva|wd3|es",
@@ -1500,12 +1387,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "company": "Chanel",
-      "provider": "Workday",
-      "board": "cc|wd3|ChanelCareers",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|EU_Theory",
@@ -1515,24 +1396,24 @@
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|corporate_us_HelmutLang",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
-      "board": "fastretailing|wd3|headquarter_roles_au_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|headquarter_roles_india_Uniqlo",
+      "board": "fastretailing|wd3|graduates_au_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|headquarter_roles_vn_Uniqlo",
+      "board": "fastretailing|wd3|graduates_eu_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|graduates_hk_Theory",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1550,30 +1431,6 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_hk_Theory",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_hkm_Uniqlo",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_my_Uniqlo",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_ph_Uniqlo",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_sg_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -1586,13 +1443,13 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_us_FastRetailing",
+      "board": "fastretailing|wd3|headquarters_us_GU",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_us_GU",
+      "board": "fastretailing|wd3|retail_us_GU",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1658,13 +1515,19 @@
     {
       "company": "Nike",
       "provider": "Workday",
+      "board": "nike|wd1|nke",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Nike",
+      "provider": "Workday",
       "board": "nike|wd1|nke2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "company": "Samsung",
+      "company": "Santander",
       "provider": "Workday",
-      "board": "sec|wd3|Samsung_Careers",
+      "board": "santander|wd3|SantanderCareers",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1799,7 +1662,7 @@
       "board": "gitlab",
       "origin": "Remote-friendly watchlist",
       "ok": true,
-      "matching_jobs": 8
+      "matching_jobs": 7
     },
     {
       "company": "Mozilla",
@@ -1890,44 +1753,21 @@
       "matching_jobs": 0
     },
     {
-      "company": "IKEA",
-      "provider": "SmartRecruiters",
-      "board": "IKEABulgaria",
-      "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
-    },
-    {
-      "company": "IKEA",
-      "provider": "SmartRecruiters",
-      "board": "InterIKEAGroup",
-      "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
-    },
-    {
-      "company": "IKEA",
-      "provider": "SmartRecruiters",
-      "board": "external-referrals",
-      "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
-    },
-    {
       "company": "360dialog",
       "provider": "Workable",
       "board": "360dialog-gmbh",
       "origin": "Remote-friendly watchlist",
       "ok": true,
-      "matching_jobs": 16
+      "matching_jobs": 0
     },
     {
       "company": "Airbus",
       "provider": "Workday",
       "board": "ag|wd3|Airbus",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "BBVA",
@@ -1961,9 +1801,8 @@
       "provider": "Workday",
       "board": "cc|wd3|ChanelCareers",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
@@ -1981,58 +1820,58 @@
       "origin": "Company directory (162)",
       "ok": false,
       "matching_jobs": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|graduates_au_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|graduates_eu_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|graduates_hk_Theory",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarter_roles_au_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarter_roles_india_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarter_roles_vn_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
@@ -2057,18 +1896,16 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_hk_Theory",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_hkm_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
@@ -2083,18 +1920,16 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_my_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_ph_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
@@ -2119,9 +1954,8 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_us_FastRetailing",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
@@ -2145,8 +1979,9 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|retail_us_GU",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -2243,8 +2078,9 @@
       "provider": "Workday",
       "board": "nike|wd1|nke",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 1
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Nike",
@@ -2260,17 +2096,17 @@
       "provider": "Workday",
       "board": "santander|wd3|SantanderCareers",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Samsung",
       "provider": "Workday",
       "board": "sec|wd3|Samsung_Careers",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "TD Bank",
@@ -2292,167 +2128,167 @@
     }
   ],
   "checked_at_by_company": {
-    "Saudi Aramco": "2026-12-18T11:14:57.097103+00:00",
-    "SABIC": "2026-12-18T11:14:57.097106+00:00",
-    "stc": "2026-12-18T11:14:57.097109+00:00",
-    "Al Rajhi Bank": "2026-12-18T11:14:57.097110+00:00",
-    "Saudia": "2026-12-18T11:14:57.097112+00:00",
-    "Almarai": "2026-12-18T11:14:57.097113+00:00",
-    "Ma'aden": "2026-12-18T11:14:57.097115+00:00",
-    "ACWA Power": "2026-12-18T11:14:57.097117+00:00",
-    "Roshn": "2026-12-18T11:14:57.097119+00:00",
-    "RBC": "2026-12-18T11:14:57.097120+00:00",
-    "TD Bank": "2026-12-18T11:14:57.097121+00:00",
-    "Scotiabank": "2026-12-18T11:14:57.097123+00:00",
-    "Shopify": "2026-12-18T11:14:57.097124+00:00",
-    "Bombardier": "2026-12-18T11:14:57.097126+00:00",
-    "Cirque du Soleil": "2026-12-18T11:14:57.097127+00:00",
-    "Lululemon": "2026-12-18T11:14:57.097128+00:00",
-    "Canadian Tire": "2026-12-18T11:14:57.097129+00:00",
-    "Tim Hortons": "2026-12-18T11:14:57.097130+00:00",
-    "LEGO": "2026-12-18T11:14:57.097132+00:00",
-    "Novo Nordisk": "2026-12-18T11:14:57.097133+00:00",
-    "Maersk": "2026-12-18T11:14:57.097134+00:00",
-    "Carlsberg": "2026-12-18T11:14:57.097136+00:00",
-    "Arla": "2026-12-18T11:14:57.097138+00:00",
-    "Vestas": "2026-12-18T11:14:57.097139+00:00",
-    "Bang & Olufsen": "2026-12-18T11:14:57.097140+00:00",
-    "Orsted": "2026-12-18T11:14:57.097142+00:00",
-    "Danske Bank": "2026-12-18T11:14:57.097143+00:00",
-    "TSMC": "2026-12-18T11:14:57.097145+00:00",
-    "Foxconn": "2026-12-18T11:14:57.097146+00:00",
-    "ASUS": "2026-12-18T11:14:57.097147+00:00",
-    "Acer": "2026-12-18T11:14:57.097149+00:00",
-    "Pegatron": "2026-12-18T11:14:57.097150+00:00",
-    "MediaTek": "2026-12-18T11:14:57.097151+00:00",
-    "HTC": "2026-12-18T11:14:57.097152+00:00",
-    "Giant": "2026-12-18T11:14:57.097153+00:00",
-    "EVA Air": "2026-12-18T11:14:57.097154+00:00",
-    "Tata": "2026-12-18T11:14:57.097156+00:00",
-    "Reliance": "2026-12-18T11:14:57.097157+00:00",
-    "Infosys": "2026-12-18T11:14:57.097158+00:00",
-    "HCLTech": "2026-12-18T11:14:57.097159+00:00",
-    "Wipro": "2026-12-18T11:14:57.097160+00:00",
-    "Airtel": "2026-12-18T11:14:57.097162+00:00",
-    "SBI": "2026-12-18T11:14:57.097163+00:00",
-    "Adani": "2026-12-18T11:14:57.097165+00:00",
-    "Mahindra": "2026-12-18T11:14:57.097166+00:00",
-    "Inditex": "2026-12-18T11:14:57.097167+00:00",
-    "SEAT": "2026-12-18T11:14:57.097169+00:00",
-    "Iberia": "2026-12-18T11:14:57.097170+00:00",
-    "Telefonica": "2026-12-18T11:14:57.097171+00:00",
-    "Santander": "2026-12-18T11:14:57.097173+00:00",
-    "BBVA": "2026-12-18T11:14:57.097174+00:00",
-    "Mapfre": "2026-12-18T11:14:57.097175+00:00",
-    "Melia Hotels": "2026-12-18T11:14:57.097179+00:00",
-    "DIA": "2026-12-18T11:14:57.097181+00:00",
-    "Nokia": "2026-12-18T11:14:57.097182+00:00",
-    "KONE": "2026-12-18T11:14:57.097183+00:00",
-    "Supercell": "2026-12-18T11:14:57.097184+00:00",
-    "Metso": "2026-12-18T11:14:57.097185+00:00",
-    "Neste": "2026-12-18T11:14:57.097187+00:00",
-    "Marimekko": "2026-12-18T11:14:57.097188+00:00",
-    "Fiskars": "2026-12-18T11:14:57.097189+00:00",
-    "Valio": "2026-12-18T11:14:57.097190+00:00",
-    "Metsa": "2026-12-18T11:14:57.097191+00:00",
-    "IKEA": "2026-12-18T11:14:57.097192+00:00",
-    "Volvo": "2026-12-18T11:14:57.097193+00:00",
-    "H&M": "2026-12-18T11:14:57.097195+00:00",
-    "Ericsson": "2026-12-18T11:14:57.097196+00:00",
-    "Spotify": "2026-12-18T11:14:57.097197+00:00",
-    "Electrolux": "2026-12-18T11:14:57.097198+00:00",
-    "Skanska": "2026-12-18T11:14:57.097200+00:00",
-    "Tetra Pak": "2026-12-18T11:14:57.097201+00:00",
-    "SKF": "2026-12-18T11:14:57.097202+00:00",
-    "Nestle": "2026-12-18T11:14:57.097203+00:00",
-    "Rolex": "2026-12-18T11:14:57.097204+00:00",
-    "Swatch": "2026-12-18T11:14:57.097205+00:00",
-    "Novartis": "2026-12-18T11:14:57.097206+00:00",
-    "Roche": "2026-12-18T11:14:57.097207+00:00",
-    "UBS": "2026-12-18T11:14:57.097208+00:00",
-    "Lindt": "2026-12-18T11:14:57.097209+00:00",
-    "Omega": "2026-12-18T11:14:57.097211+00:00",
-    "Chopard": "2026-12-18T11:14:57.097212+00:00",
-    "Ferrari": "2026-12-18T11:14:57.097213+00:00",
-    "Lamborghini": "2026-12-18T11:14:57.097214+00:00",
-    "Gucci": "2026-12-18T11:14:57.097215+00:00",
-    "Prada": "2026-12-18T11:14:57.097216+00:00",
-    "Versace": "2026-12-18T11:14:57.097217+00:00",
-    "Fiat": "2026-12-18T11:14:57.097220+00:00",
-    "Pirelli": "2026-12-18T11:14:57.097221+00:00",
-    "Lavazza": "2026-12-18T11:14:57.097222+00:00",
-    "Eni": "2026-12-18T11:14:57.097223+00:00",
-    "Philips": "2026-12-18T11:14:57.097224+00:00",
-    "ASML": "2026-12-18T11:14:57.097225+00:00",
-    "ING": "2026-12-18T11:14:57.097226+00:00",
-    "Heineken": "2026-12-18T11:14:57.097226+00:00",
-    "KPN": "2026-12-18T11:14:57.097227+00:00",
-    "NXP": "2026-12-18T11:14:57.097229+00:00",
-    "Ahold Delhaize": "2026-12-18T11:14:57.097229+00:00",
-    "AkzoNobel": "2026-12-18T11:14:57.097230+00:00",
-    "Shell": "2026-12-18T11:14:57.097231+00:00",
-    "Rolls-Royce": "2026-12-18T11:14:57.097232+00:00",
-    "Bentley": "2026-12-18T11:14:57.097233+00:00",
-    "Burberry": "2026-12-18T11:14:57.097234+00:00",
-    "Dyson": "2026-12-18T11:14:57.097235+00:00",
-    "HSBC": "2026-12-18T11:14:57.097236+00:00",
-    "Unilever": "2026-12-18T11:14:57.097237+00:00",
-    "AstraZeneca": "2026-12-18T11:14:57.097238+00:00",
-    "BP": "2026-12-18T11:14:57.097239+00:00",
-    "Vodafone": "2026-12-18T11:14:57.097240+00:00",
-    "Louis Vuitton": "2026-12-18T11:14:57.097241+00:00",
-    "Chanel": "2026-12-18T11:14:57.097241+00:00",
-    "Hermes": "2026-12-18T11:14:57.097242+00:00",
-    "Dior": "2026-12-18T11:14:57.097243+00:00",
-    "L'Oreal": "2026-12-18T11:14:57.097244+00:00",
-    "Renault": "2026-12-18T11:14:57.097245+00:00",
-    "Airbus": "2026-12-18T11:14:57.097246+00:00",
-    "Danone": "2026-12-18T11:14:57.097247+00:00",
-    "EDF": "2026-12-18T11:14:57.097248+00:00",
-    "Samsung": "2026-12-18T11:14:57.097249+00:00",
-    "Hyundai": "2026-12-18T11:14:57.097250+00:00",
-    "LG": "2026-12-18T11:14:57.097250+00:00",
-    "Kia": "2026-12-18T11:14:57.097251+00:00",
-    "SK hynix": "2026-12-18T11:14:57.097252+00:00",
-    "Naver": "2026-12-18T11:14:57.097253+00:00",
-    "CJ": "2026-12-18T11:14:57.097254+00:00",
-    "Lotte": "2026-12-18T11:14:57.097255+00:00",
-    "Kakao": "2026-12-18T11:14:57.097256+00:00",
-    "Mercedes-Benz": "2026-12-18T11:14:57.097257+00:00",
-    "BMW": "2026-12-18T11:14:57.097258+00:00",
-    "Volkswagen": "2026-12-18T11:14:57.097259+00:00",
-    "Porsche": "2026-12-18T11:14:57.097260+00:00",
-    "Adidas": "2026-12-18T11:14:57.097261+00:00",
-    "Bosch": "2026-12-18T11:14:57.097262+00:00",
-    "Siemens": "2026-12-18T11:14:57.097263+00:00",
-    "SAP": "2026-12-18T11:14:57.097264+00:00",
-    "DHL": "2026-12-18T11:14:57.097265+00:00",
-    "Toyota": "2026-12-18T11:14:57.097266+00:00",
-    "Sony": "2026-12-18T11:14:57.097267+00:00",
-    "Nintendo": "2026-12-18T11:14:57.097268+00:00",
-    "Honda": "2026-12-18T11:14:57.097269+00:00",
-    "Canon": "2026-12-18T11:14:57.097270+00:00",
-    "Panasonic": "2026-12-18T11:14:57.097271+00:00",
-    "Uniqlo": "2026-12-18T11:14:57.097272+00:00",
-    "ASICS": "2026-12-18T11:14:57.097273+00:00",
-    "MUFG": "2026-12-18T11:14:57.097274+00:00",
-    "Huawei": "2026-12-18T11:14:57.097275+00:00",
-    "Alibaba": "2026-12-18T11:14:57.097275+00:00",
-    "TikTok": "2026-12-18T11:14:57.097276+00:00",
-    "Tencent": "2026-12-18T11:14:57.097278+00:00",
-    "Xiaomi": "2026-12-18T11:14:57.097278+00:00",
-    "BYD": "2026-12-18T11:14:57.097280+00:00",
-    "Lenovo": "2026-12-18T11:14:57.097280+00:00",
-    "JD.com": "2026-12-18T11:14:57.097281+00:00",
-    "Haier": "2026-12-18T11:14:57.097282+00:00",
-    "Apple": "2026-12-18T11:14:57.097283+00:00",
-    "Google": "2026-12-18T11:14:57.097284+00:00",
-    "Microsoft": "2026-12-18T11:14:57.097285+00:00",
-    "Amazon": "2026-12-18T11:14:57.097286+00:00",
-    "Nike": "2026-12-18T11:14:57.097288+00:00",
-    "Coca-Cola": "2026-12-18T11:14:57.097289+00:00",
-    "McDonald's": "2026-12-18T11:14:57.097290+00:00",
-    "Disney": "2026-12-18T11:14:57.097291+00:00",
-    "Meta": "2026-12-18T11:14:57.097292+00:00"
+    "Saudi Aramco": "2026-12-19T10:45:11.105423+00:00",
+    "SABIC": "2026-12-19T10:45:11.105428+00:00",
+    "stc": "2026-12-19T10:45:11.105431+00:00",
+    "Al Rajhi Bank": "2026-12-19T10:45:11.105432+00:00",
+    "Saudia": "2026-12-19T10:45:11.105435+00:00",
+    "Almarai": "2026-12-19T10:45:11.105437+00:00",
+    "Ma'aden": "2026-12-19T10:45:11.105439+00:00",
+    "ACWA Power": "2026-12-19T10:45:11.105441+00:00",
+    "Roshn": "2026-12-19T10:45:11.105443+00:00",
+    "RBC": "2026-12-19T10:45:11.105445+00:00",
+    "TD Bank": "2026-12-19T10:45:11.105446+00:00",
+    "Scotiabank": "2026-12-19T10:45:11.105449+00:00",
+    "Shopify": "2026-12-19T10:45:11.105450+00:00",
+    "Bombardier": "2026-12-19T10:45:11.105452+00:00",
+    "Cirque du Soleil": "2026-12-19T10:45:11.105453+00:00",
+    "Lululemon": "2026-12-19T10:45:11.105455+00:00",
+    "Canadian Tire": "2026-12-19T10:45:11.105457+00:00",
+    "Tim Hortons": "2026-12-19T10:45:11.105459+00:00",
+    "LEGO": "2026-12-19T10:45:11.105460+00:00",
+    "Novo Nordisk": "2026-12-19T10:45:11.105462+00:00",
+    "Maersk": "2026-12-19T10:45:11.105464+00:00",
+    "Carlsberg": "2026-12-19T10:45:11.105466+00:00",
+    "Arla": "2026-12-19T10:45:11.105468+00:00",
+    "Vestas": "2026-12-19T10:45:11.105470+00:00",
+    "Bang & Olufsen": "2026-12-19T10:45:11.105471+00:00",
+    "Orsted": "2026-12-19T10:45:11.105473+00:00",
+    "Danske Bank": "2026-12-19T10:45:11.105475+00:00",
+    "TSMC": "2026-12-19T10:45:11.105477+00:00",
+    "Foxconn": "2026-12-19T10:45:11.105479+00:00",
+    "ASUS": "2026-12-19T10:45:11.105480+00:00",
+    "Acer": "2026-12-19T10:45:11.105482+00:00",
+    "Pegatron": "2026-12-19T10:45:11.105484+00:00",
+    "MediaTek": "2026-12-19T10:45:11.105485+00:00",
+    "HTC": "2026-12-19T10:45:11.105487+00:00",
+    "Giant": "2026-12-19T10:45:11.105489+00:00",
+    "EVA Air": "2026-12-19T10:45:11.105490+00:00",
+    "Tata": "2026-12-19T10:45:11.105492+00:00",
+    "Reliance": "2026-12-19T10:45:11.105494+00:00",
+    "Infosys": "2026-12-19T10:45:11.105495+00:00",
+    "HCLTech": "2026-12-19T10:45:11.105497+00:00",
+    "Wipro": "2026-12-19T10:45:11.105499+00:00",
+    "Airtel": "2026-12-19T10:45:11.105500+00:00",
+    "SBI": "2026-12-19T10:45:11.105502+00:00",
+    "Adani": "2026-12-19T10:45:11.105505+00:00",
+    "Mahindra": "2026-12-19T10:45:11.105506+00:00",
+    "Inditex": "2026-12-19T10:45:11.105508+00:00",
+    "SEAT": "2026-12-19T10:45:11.105510+00:00",
+    "Iberia": "2026-12-19T10:45:11.105512+00:00",
+    "Telefonica": "2026-12-19T10:45:11.105513+00:00",
+    "Santander": "2026-12-19T10:45:11.105515+00:00",
+    "BBVA": "2026-12-19T10:45:11.105517+00:00",
+    "Mapfre": "2026-12-19T10:45:11.105518+00:00",
+    "Melia Hotels": "2026-12-19T10:45:11.105520+00:00",
+    "DIA": "2026-12-19T10:45:11.105522+00:00",
+    "Nokia": "2026-12-19T10:45:11.105523+00:00",
+    "KONE": "2026-12-19T10:45:11.105525+00:00",
+    "Supercell": "2026-12-19T10:45:11.105527+00:00",
+    "Metso": "2026-12-19T10:45:11.105528+00:00",
+    "Neste": "2026-12-19T10:45:11.105530+00:00",
+    "Marimekko": "2026-12-19T10:45:11.105532+00:00",
+    "Fiskars": "2026-12-19T10:45:11.105533+00:00",
+    "Valio": "2026-12-19T10:45:11.105535+00:00",
+    "Metsa": "2026-12-19T10:45:11.105536+00:00",
+    "IKEA": "2026-12-19T10:45:11.105538+00:00",
+    "Volvo": "2026-12-19T10:45:11.105540+00:00",
+    "H&M": "2026-12-19T10:45:11.105542+00:00",
+    "Ericsson": "2026-12-19T10:45:11.105544+00:00",
+    "Spotify": "2026-12-19T10:45:11.105545+00:00",
+    "Electrolux": "2026-12-19T10:45:11.105547+00:00",
+    "Skanska": "2026-12-19T10:45:11.105549+00:00",
+    "Tetra Pak": "2026-12-19T10:45:11.105550+00:00",
+    "SKF": "2026-12-19T10:45:11.105552+00:00",
+    "Nestle": "2026-12-19T10:45:11.105554+00:00",
+    "Rolex": "2026-12-19T10:45:11.105555+00:00",
+    "Swatch": "2026-12-19T10:45:11.105557+00:00",
+    "Novartis": "2026-12-19T10:45:11.105558+00:00",
+    "Roche": "2026-12-19T10:45:11.105560+00:00",
+    "UBS": "2026-12-19T10:45:11.105562+00:00",
+    "Lindt": "2026-12-19T10:45:11.105563+00:00",
+    "Omega": "2026-12-19T10:45:11.105565+00:00",
+    "Chopard": "2026-12-19T10:45:11.105567+00:00",
+    "Ferrari": "2026-12-19T10:45:11.105569+00:00",
+    "Lamborghini": "2026-12-19T10:45:11.105570+00:00",
+    "Gucci": "2026-12-19T10:45:11.105572+00:00",
+    "Prada": "2026-12-19T10:45:11.105574+00:00",
+    "Versace": "2026-12-19T10:45:11.105575+00:00",
+    "Fiat": "2026-12-19T10:45:11.105580+00:00",
+    "Pirelli": "2026-12-19T10:45:11.105582+00:00",
+    "Lavazza": "2026-12-19T10:45:11.105583+00:00",
+    "Eni": "2026-12-19T10:45:11.105585+00:00",
+    "Philips": "2026-12-19T10:45:11.105587+00:00",
+    "ASML": "2026-12-19T10:45:11.105588+00:00",
+    "ING": "2026-12-19T10:45:11.105590+00:00",
+    "Heineken": "2026-12-19T10:45:11.105592+00:00",
+    "KPN": "2026-12-19T10:45:11.105593+00:00",
+    "NXP": "2026-12-19T10:45:11.105595+00:00",
+    "Ahold Delhaize": "2026-12-19T10:45:11.105597+00:00",
+    "AkzoNobel": "2026-12-19T10:45:11.105598+00:00",
+    "Shell": "2026-12-19T10:45:11.105600+00:00",
+    "Rolls-Royce": "2026-12-19T10:45:11.105602+00:00",
+    "Bentley": "2026-12-19T10:45:11.105603+00:00",
+    "Burberry": "2026-12-19T10:45:11.105605+00:00",
+    "Dyson": "2026-12-19T10:45:11.105607+00:00",
+    "HSBC": "2026-12-19T10:45:11.105608+00:00",
+    "Unilever": "2026-12-19T10:45:11.105610+00:00",
+    "AstraZeneca": "2026-12-19T10:45:11.105612+00:00",
+    "BP": "2026-12-19T10:45:11.105613+00:00",
+    "Vodafone": "2026-12-19T10:45:11.105615+00:00",
+    "Louis Vuitton": "2026-12-19T10:45:11.105616+00:00",
+    "Chanel": "2026-12-19T10:45:11.105618+00:00",
+    "Hermes": "2026-12-19T10:45:11.105620+00:00",
+    "Dior": "2026-12-19T10:45:11.105621+00:00",
+    "L'Oreal": "2026-12-19T10:45:11.105623+00:00",
+    "Renault": "2026-12-19T10:45:11.105624+00:00",
+    "Airbus": "2026-12-19T10:45:11.105626+00:00",
+    "Danone": "2026-12-19T10:45:11.105627+00:00",
+    "EDF": "2026-12-19T10:45:11.105629+00:00",
+    "Samsung": "2026-12-19T10:45:11.105631+00:00",
+    "Hyundai": "2026-12-19T10:45:11.105632+00:00",
+    "LG": "2026-12-19T10:45:11.105634+00:00",
+    "Kia": "2026-12-19T10:45:11.105636+00:00",
+    "SK hynix": "2026-12-19T10:45:11.105637+00:00",
+    "Naver": "2026-12-19T10:45:11.105639+00:00",
+    "CJ": "2026-12-19T10:45:11.105641+00:00",
+    "Lotte": "2026-12-19T10:45:11.105642+00:00",
+    "Kakao": "2026-12-19T10:45:11.105644+00:00",
+    "Mercedes-Benz": "2026-12-19T10:45:11.105646+00:00",
+    "BMW": "2026-12-19T10:45:11.105647+00:00",
+    "Volkswagen": "2026-12-19T10:45:11.105649+00:00",
+    "Porsche": "2026-12-19T10:45:11.105651+00:00",
+    "Adidas": "2026-12-19T10:45:11.105652+00:00",
+    "Bosch": "2026-12-19T10:45:11.105654+00:00",
+    "Siemens": "2026-12-19T10:45:11.105655+00:00",
+    "SAP": "2026-12-19T10:45:11.105657+00:00",
+    "DHL": "2026-12-19T10:45:11.105659+00:00",
+    "Toyota": "2026-12-19T10:45:11.105660+00:00",
+    "Sony": "2026-12-19T10:45:11.105662+00:00",
+    "Nintendo": "2026-12-19T10:45:11.105663+00:00",
+    "Honda": "2026-12-19T10:45:11.105665+00:00",
+    "Canon": "2026-12-19T10:45:11.105666+00:00",
+    "Panasonic": "2026-12-19T10:45:11.105668+00:00",
+    "Uniqlo": "2026-12-19T10:45:11.105670+00:00",
+    "ASICS": "2026-12-19T10:45:11.105671+00:00",
+    "MUFG": "2026-12-19T10:45:11.105673+00:00",
+    "Huawei": "2026-12-19T10:45:11.105674+00:00",
+    "Alibaba": "2026-12-19T10:45:11.105676+00:00",
+    "TikTok": "2026-12-19T10:45:11.105677+00:00",
+    "Tencent": "2026-12-19T10:45:11.105679+00:00",
+    "Xiaomi": "2026-12-19T10:45:11.105681+00:00",
+    "BYD": "2026-12-19T10:45:11.105682+00:00",
+    "Lenovo": "2026-12-19T10:45:11.105684+00:00",
+    "JD.com": "2026-12-19T10:45:11.105685+00:00",
+    "Haier": "2026-12-19T10:45:11.105687+00:00",
+    "Apple": "2026-12-19T10:45:11.105688+00:00",
+    "Google": "2026-12-19T10:45:11.105690+00:00",
+    "Microsoft": "2026-12-19T10:45:11.105692+00:00",
+    "Amazon": "2026-12-19T10:45:11.105693+00:00",
+    "Nike": "2026-12-19T10:45:11.105695+00:00",
+    "Coca-Cola": "2026-12-19T10:45:11.105696+00:00",
+    "McDonald's": "2026-12-19T10:45:11.105698+00:00",
+    "Disney": "2026-12-19T10:45:11.105700+00:00",
+    "Meta": "2026-12-19T10:45:11.105701+00:00"
   }
 }
