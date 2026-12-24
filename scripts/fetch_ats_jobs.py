@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Discover public Greenhouse, Lever and Ashby boards from the company directory and import remote roles."""
-import concurrent.futures, json, re, time
+import concurrent.futures, json, re, sys, time
 from html import unescape
 from datetime import datetime, timezone
 from pathlib import Path
@@ -8,11 +8,13 @@ from urllib.parse import urlparse, parse_qs
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import qualify as Q
+
 ROOT = Path(__file__).resolve().parents[1]
 COMPANIES = ROOT / "data" / "companies.json"
 WATCHLIST = ROOT / "data" / "ats_watchlist.json"
 OUT = ROOT / "data" / "ats_jobs.json"
-KEYWORDS = ("customer support","technical support","fintech","trading support","it support","help desk","service desk","customer operations","kyc","onboarding","back office","operations analyst","rtm analyst","reporting analyst","data analyst","application support","cloud support","system administrator","devops","technical account manager","customer service","support specialist","support engineer")
 HEADERS = {"User-Agent": "CareerOS-International-Job-Tracker/1.0 (+public job-board discovery)"}
 
 def request_with_retry(req, timeout=15, attempts=4):
@@ -57,9 +59,8 @@ def plain(value):
     text = unescape(str(value or ""))
     return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", text))).strip()
 
-def role_match(title, description):
-    text = (clean(title) + " " + plain(description)).lower()
-    return any(word in text for word in KEYWORDS)
+def role_match(title):
+    return Q.classify_field(title) is not None
 
 def board_refs(html, final_url):
     text = unescape(html).replace("\\/", "/").replace("\\u002F", "/") + "\n" + final_url
@@ -172,7 +173,7 @@ def is_fully_remote(location, description, workplace=None):
 def normalize(company, provider, title, location, description, url, date, salary, workplace=None, job_id=""):
     title, description = clean(title), plain(description)
     # Match on the job title only: employer descriptions often mention "fintech" for every role.
-    if not title or not url or not role_match(title, ""):
+    if not title or not url or not role_match(title):
         return None
     if not is_fully_remote(location, description, workplace):
         return None
@@ -238,7 +239,7 @@ def fetch_smartrecruiters(slug, company):
     payload = json.loads(get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=100&offset=0")[0])
     out = []
     for item in payload.get("content", []):
-        if not role_match(item.get("name"), ""):
+        if not role_match(item.get("name")):
             continue
         try:
             detail = json.loads(get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings/{item.get('id')}")[0])
@@ -298,7 +299,7 @@ def fetch_workday(ref, company):
         if not postings: break
         for item in postings:
             title = item.get("title") or item.get("jobTitle")
-            if not role_match(title, ""): continue
+            if not role_match(title): continue
             external = item.get("externalPath") or ""
             try:
                 detail = json.loads(get(host + f"/wday/cxs/{tenant}/{site}" + external)[0])

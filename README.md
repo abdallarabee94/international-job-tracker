@@ -26,6 +26,10 @@ A bilingual (English / Arabic), responsive personal job-search workspace for an 
 - Arabic (default) / English interface, RTL / LTR layout, dark / light themes, and accent-color customization.
 - Application counts per tailored CV version.
 
+### No duplicate applications
+
+`duplicates.js` allows one application per job, whatever CV is used. A job is the same when its link matches, or when company and title match after removing words such as "Inc." and "Remote". A close title at the same company (another level or region) asks for confirmation. Applications made elsewhere can be loaded from a ledger file on the Applications page. That file stays in the browser. Never commit it: this repository is public.
+
 ## Automated discovery
 
 ### Daily scan at 08:00 Cairo time
@@ -34,10 +38,14 @@ A bilingual (English / Arabic), responsive personal job-search workspace for an 
 
 1. Scans company ATS boards (`scripts/fetch_ats_jobs.py`; a blocked site does not stop the run).
 2. Fetches the public feeds and qualifies every listing (`scripts/fetch_jobs.py` + `scripts/qualify.py`).
-3. Commits `data/jobs.json`, `data/job_history.json` and `data/daily_summary.json`.
+3. Commits `data/jobs.json`, `data/matches.json`, `data/job_history.json` and `data/daily_summary.json`.
 4. Deploys GitHub Pages (commits made by the workflow token do not trigger `deploy.yml`, so the pipeline deploys itself).
 
 Each listing gets: Egypt eligibility with the evidence sentence, salary normalized to monthly USD with the stated assumption (annual / 12, hourly x 173.33), a qualification result with reasons, a conservative match score (Strong / Possible / Weak) with strengths, weaknesses and missing skills, and first-seen / last-seen dates. A listing is "new" only on the first day it is seen. Listings that disappear from a source that answered are marked `not_listed` in the history (a signal to re-check, not proof of closure). If a source fails, its previous listings are kept and marked stale.
+
+Only target roles are kept, judged by the job title. Each one gets a `field`: `it_support`, `customer_support`, `cloud_support` or `other` (KYC, operations, reporting). A title that asks for another language, such as "Support Agent (German)", loses points.
+
+`data/matches.json` is the short list for other trackers: open jobs in the three support fields, not ruled out for Egypt, with a score of at least 40. It contains public listing data only.
 
 `data/daily_summary.json` holds the day's counts and up to 20 new qualified listings. If nothing qualifies, it says 0.
 
@@ -47,7 +55,9 @@ Each listing gets: Egypt eligibility with the evidence sentence, salary normaliz
 
 - Remotive
 - Remote OK
-- Jobicy
+- Jobicy (latest jobs, plus its Customer Support and DevOps & Infrastructure categories)
+- We Work Remotely (Customer Support and DevOps / Sysadmin RSS feeds, last 45 days)
+- Himalayas (searches limited to jobs open to Egypt, last 45 days)
 - Employer ATS results stored in `data/ats_jobs.json`
 - Manually reviewed employer listings stored in `data/curated_jobs.json`
 
