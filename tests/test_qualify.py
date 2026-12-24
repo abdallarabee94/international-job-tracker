@@ -82,6 +82,43 @@ class Matching(unittest.TestCase):
         self.assertEqual(m["decision"], "Weak Match")
 
 
+class Fields(unittest.TestCase):
+    def check(self, expected, *titles):
+        for title in titles:
+            self.assertEqual(Q.classify_field(title), expected, title)
+
+    def test_priority_fields(self):
+        self.check("it_support", "IT Support Specialist", "Tier 1 Help Desk Technician", "Technical Support Engineer", "Systems Administrator", "IT Administrator")
+        self.check("customer_support", "Customer Support Specialist", "Support Agent (Remote)", "Billing Support Specialist", "Client Services Representative", "CX Escalation Specialist")
+        self.check("cloud_support", "Cloud Support Engineer", "AWS Support Associate", "Associate Linux Support Engineer", "NOC Technician", "Junior DevOps Engineer")
+        self.check("other", "KYC Analyst", "Real-Time Analyst")
+
+    def test_unrelated_titles_are_dropped(self):
+        self.check(None, "Senior Recruiter", "Product Manager", "Account Executive", "Senior Backend Engineer, Core DevOps",
+                   "GCP Data Engineer", "Making it work: engineer", "Salesforce (Sales Cloud) Sales Lead", "")
+
+    def test_language_in_title(self):
+        job = {"title": "Customer Support Agent (German)", "eligibility": "Worldwide", "salary_monthly_usd": 1500}
+        self.assertEqual(Q.match_job(job)["other_language"], "german")
+        self.assertIsNone(Q.match_job(dict(job, title="Customer Support Agent (Arabic)"))["other_language"])
+
+    def test_senior_cloud_scores_lower(self):
+        base = {"eligibility": "Worldwide", "salary_monthly_usd": 3000}
+        score = lambda title: Q.match_job(dict(base, title=title))["score"]
+        self.assertLess(score("Senior Cloud Support Engineer"), score("Cloud Support Engineer"))
+
+
+class PostingKey(unittest.TestCase):
+    key = staticmethod(lambda company, title: Q.posting_key({"company": company, "title": title}))
+
+    def test_same_posting_on_two_boards(self):
+        self.assertEqual(self.key("Acme Inc.", "Support Agent (Remote)"), self.key("ACME", "Support Agent"))
+
+    def test_region_and_level_are_different_jobs(self):
+        self.assertNotEqual(self.key("Acme", "Support Engineer (EMEA)"), self.key("Acme", "Support Engineer (AMER)"))
+        self.assertNotEqual(self.key("Acme", "IT Support L1"), self.key("Acme", "IT Support L2"))
+
+
 class History(unittest.TestCase):
     def test_new_then_not_listed(self):
         h = {}

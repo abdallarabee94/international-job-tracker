@@ -34,6 +34,10 @@ PROFILE_SKILLS = {
     "complaint handling": ("complaint", "dispute", "escalation"),
     "reporting": ("reporting", "documentation", "reports"),
     "sla / kpi": ("sla", "kpi", "csat", "first response"),
+    "microsoft 365": ("microsoft 365", "office 365", "o365", "m365"),
+    "google workspace": ("google workspace", "g suite", "gsuite"),
+    "dns / domains / hosting": ("dns", "web hosting", "domain management", "cpanel"),
+    "user & access administration": ("user accounts", "account provisioning", "access management", "two-factor", "2fa", "mfa", "password reset"),
 }
 
 # Skills that a listing may require and the candidate's CV does not list.
@@ -42,7 +46,7 @@ GAP_SKILLS = {
     "GCP": r"\bgcp\b|google cloud", "Kubernetes": r"\bkubernetes\b|\bk8s\b", "Docker": r"\bdocker\b",
     "Terraform": r"\bterraform\b", "Linux administration": r"\blinux\b", "Networking (TCP/IP)": r"tcp/ip|\bnetworking\b",
     "Active Directory": r"active directory", "Salesforce": r"\bsalesforce\b", "Intercom": r"\bintercom\b",
-    "HubSpot": r"\bhubspot\b", "Power BI": r"power ?bi", "Tableau": r"\btableau\b", "Excel (advanced)": r"advanced excel|excel.{0,20}(pivot|vlookup)",
+    "HubSpot": r"\bhubspot\b", "Power BI": r"power ?bi", "Tableau": r"\btableau\b",
     "JavaScript": r"\bjavascript\b", "API / REST debugging": r"\bapi(s)?\b|\brest\b", "SSO / SAML": r"\bsso\b|\bsaml\b",
     "Workforce management tools": r"\b(nice iex|verint|aspect|calabrio)\b", "ITIL": r"\bitil\b",
 }
@@ -51,8 +55,11 @@ ROLE_TIERS = (
     (30, ("customer support", "customer service", "support specialist", "support representative", "support agent",
           "client support", "player support", "technical support", "tech support", "payments support", "fintech support",
           "kyc", "onboarding specialist", "back office", "customer operations", "customer care", "client services",
-          "member support", "account support", "support associate", "help desk", "helpdesk", "service desk")),
-    (22, ("it support", "application support", "support engineer", "support analyst", "cloud support", "operations specialist",
+          "member support", "account support", "support associate", "help desk", "helpdesk", "service desk",
+          "it support", "it specialist", "it technician", "desktop support", "support technician", "application support",
+          "support engineer", "support analyst", "cloud support", "hosting support", "customer experience specialist",
+          "customer experience associate", "customer experience agent", "client services")),
+    (22, ("cloud operations", "cloud administrator", "noc ", "it administrator", "operations specialist",
           "operations associate", "operations analyst", "rtm", "real time analyst", "real-time analyst", "workforce",
           "reporting analyst", "business operations", "client experience", "customer experience", "trust and safety",
           "trust & safety", "fraud analyst", "compliance analyst", "aml analyst")),
@@ -61,7 +68,38 @@ ROLE_TIERS = (
 )
 # Titles that mention a target keyword (e.g. "KYC", "Support") but are a different job family.
 NON_TARGET_TITLE = re.compile(r"\b(product manager|program manager|project manager|account executive|sales|marketing|recruiter|designer|counsel|attorney|lawyer|trader)\b", re.I)
+# Search fields, checked in this order. "IT" is matched in capitals only, so "make it work" does not count.
+FIELD_LABELS = {"cloud_support": "Cloud Support", "it_support": "IT Support", "customer_support": "Customer Support", "other": "Other target roles"}
+PRIORITY_FIELDS = ("it_support", "customer_support", "cloud_support")
+FIELD_PATTERNS = (
+    ("cloud_support", re.compile(
+        r"\bcloud\b.{0,25}\b(support|operations|ops|administrator|technician|engineer|specialist)\b"
+        r"|\b(support|operations)\b.{0,25}\bcloud\b"
+        r"|\b(aws|azure|gcp|linux|kubernetes)\b.{0,25}\b(support|administrator|engineer|specialist)\b"
+        r"|\bsupport\b.{0,25}\b(aws|azure|gcp|linux|kubernetes)\b"
+        r"|\b(hosting|infrastructure|platform) (support|operations|technician|administrator)\b"
+        r"|\bnoc\b|\bdevops\b", re.I)),
+    ("it_support", re.compile(
+        r"\b(?-i:IT)\b.{0,20}\b(support|help ?desk|service desk|specialist|technician|administrator|analyst|engineer|officer|operations|associate)\b"
+        r"|\binformation technology\b.{0,30}\b(support|help ?desk|specialist|technician|administrator|engineer)\b"
+        r"|\bhelp ?desk\b|\bservice desk\b|\bdesktop support\b|\bdeskside\b|\bend[- ]user support\b"
+        r"|\b(technical|tech|application|applications|software|product|systems?|network|msp) support\b"
+        r"|\bsupport (engineer|technician)\b|\bsystems? administrator\b|\bsys ?admin\b", re.I)),
+    ("customer_support", re.compile(
+        r"\b(customer|client|user|member|player|guest|merchant|community|publisher|seller|patient|payments?|billing|fintech|trading|crypto) (support|services?|care|happiness)\b"
+        r"|\b(customer|client) (experience|operations|solutions|success) (specialist|representative|agent|associate|advisor|coordinator|analyst)\b"
+        r"|\bcx (specialist|agent|associate|representative|escalation)\b"
+        r"|\bsupport (specialist|representative|agent|associate|advisor|advocate|analyst|coordinator|consultant|expert|hero)\b"
+        r"|\b(live )?chat (support|agent|operator)\b|\b(call|contact) cent(er|re)\b", re.I)),
+    ("other", re.compile(
+        r"\bkyc\b|\baml\b|\bonboarding (specialist|associate|analyst|support)\b|\bback office\b"
+        r"|\boperations (specialist|associate|analyst|coordinator)\b|\brtm\b|\breal[- ]time analyst\b|\bworkforce\b"
+        r"|\b(reporting|data|fraud|compliance|risk operations) analyst\b|\btrust (&|and) safety\b|\btechnical account manager\b", re.I)),
+)
+# A language named in the title is a requirement ("Support Agent (German)"). Arabic and English are the candidate's own.
+TITLE_LANGUAGE = re.compile(r"\b(german|french|spanish|portuguese|italian|dutch|japanese|korean|mandarin|cantonese|chinese|turkish|russian|polish|hebrew|vietnamese|thai|indonesian|swedish|norwegian|danish|finnish|greek|czech|hungarian|romanian|ukrainian|hindi)\b", re.I)
 SENIOR_MISMATCH = re.compile(r"\b(director|vice president|vp|head of|chief|principal|staff engineer|architect|tech lead)\b", re.I)
+SENIOR_CLOUD = re.compile(r"\b(senior|sr|snr|staff|lead|manager|iii)\b", re.I)
 HEAVY_ENGINEERING = re.compile(r"\b(software engineer|backend|frontend|full[- ]?stack|developer|machine learning|data engineer|security engineer|sre)\b", re.I)
 EXTRA_LANGUAGE = re.compile(r"\b(fluent|native|proficien\w*|business[- ]level)\b[^.]{0,40}\b(german|french|spanish|portuguese|italian|dutch|japanese|korean|mandarin|chinese|turkish|russian|polish|hebrew|vietnamese|thai|indonesian)\b|\b(german|french|spanish|portuguese|italian|dutch|japanese|korean|mandarin|turkish|russian|polish)\b[^.]{0,25}\b(required|fluent|native|mandatory|speaker)\b", re.I)
 SECTOR = re.compile(r"\b(fintech|forex|cfd|crypto\w*|blockchain|broker\w*|trading|payments?|financial services|bank\w*|exchange|wallet)\b", re.I)
@@ -89,6 +127,22 @@ def clean(value):
 def plain(html):
     # Unescape first: some ATS APIs (Greenhouse) send HTML as &lt;p&gt; entities.
     return clean(unescape(re.sub(r"<[^>]+>", " ", unescape(str(html or "")))))
+
+
+def classify_field(title):
+    """Return the search field a job title belongs to, or None when it is not a target role.
+
+    Titles only: descriptions mention "support" or "onboarding" in almost every listing,
+    which is what used to fill the feed with unrelated jobs."""
+    text = clean(title)
+    if not text or NON_TARGET_TITLE.search(text):
+        return None
+    if HEAVY_ENGINEERING.search(text) and not re.search(r"\bsupport\b", text, re.I):
+        return None
+    for field, pattern in FIELD_PATTERNS:
+        if pattern.search(text):
+            return field
+    return None
 
 
 def classify_eligibility(location, description):
@@ -194,12 +248,15 @@ def match_job(job):
     if SENIOR_MISMATCH.search(title):
         score -= 15
         weaknesses.append("Seniority (director / architect / lead) is above the profile.")
+    if SENIOR_CLOUD.search(title) and classify_field(title) == "cloud_support":
+        score -= 15
+        weaknesses.append("Senior cloud / DevOps level; your cloud experience is junior.")
     if HEAVY_ENGINEERING.search(title) and "support" not in title:
         score -= 20
         weaknesses.append("Software-engineering role; your CV is support-focused.")
-    lang = EXTRA_LANGUAGE.search(hay)
+    lang = TITLE_LANGUAGE.search(title) or EXTRA_LANGUAGE.search(hay)
     if lang:
-        score -= 15
+        score -= 25
         weaknesses.append(f"Requires another language: “{lang.group(0)[:60]}”.")
 
     elig = job.get("eligibility")
@@ -230,7 +287,7 @@ def match_job(job):
     if not role_points:
         score = min(score, 40)
     decision = "Strong Match" if score >= 70 else "Possible Match" if score >= 45 else "Weak Match"
-    return {"score": score, "decision": decision, "strengths": strengths, "weaknesses": weaknesses,
+    return {"score": score, "decision": decision, "other_language": lang.group(0)[:60] if lang else None, "strengths": strengths, "weaknesses": weaknesses,
             "missing_skills": gaps, "matched_skills": matched}
 
 
@@ -261,6 +318,19 @@ def canonical_url(url):
 
 def dedupe_key(job):
     return re.sub(r"[^a-z0-9]+", "", (clean(job.get("company")) + "|" + clean(job.get("title"))).lower())
+
+
+COMPANY_SUFFIX = re.compile(r"\b(inc|llc|ltd|limited|gmbh|corp|corporation|co|plc|bv|sa|ag)\b\.?", re.I)
+TITLE_NOISE = re.compile(r"\b(fully|100%|remote|worldwide|global|anywhere|work from home|wfh|full[- ]time|m/f/d|f/m/d|m/w/d)\b", re.I)
+
+
+def posting_key(job):
+    """Looser than dedupe_key: the same posting copied by two boards, e.g. "Acme Inc." /
+    "Support Agent (Remote)" and "Acme" / "Support Agent". Region and level stay, because
+    "Support Engineer (EMEA)" and "Support Engineer (AMER)" are different jobs."""
+    company = COMPANY_SUFFIX.sub(" ", clean(job.get("company")))
+    title = TITLE_NOISE.sub(" ", clean(job.get("title")))
+    return re.sub(r"[^a-z0-9]+", "", (company + "|" + title).lower())
 
 
 def update_history(history, jobs, ok_sources, now=None):
