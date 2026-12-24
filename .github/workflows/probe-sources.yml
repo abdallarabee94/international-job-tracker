@@ -1,0 +1,35 @@
+name: Temporary source probe
+on:
+  push:
+    branches: ["claude/project-thread-66oip6"]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import json, urllib.request as r
+          H={"User-Agent":"CareerOS-JobTracker/1.0"}
+          def g(u):
+              try:
+                  with r.urlopen(r.Request(u,headers=H),timeout=40) as x: return x.status,x.read().decode("utf-8","replace")
+              except Exception as e: return getattr(e,"code",0),str(e)
+          for u in ["https://himalayas.app/jobs/api/search?q=customer%20support&country=EG&sort=recent",
+                    "https://himalayas.app/jobs/api/search?q=help%20desk&worldwide=true&sort=recent",
+                    "https://jobicy.com/api/jobs?count=100&industry=supporting","https://jobicy.com/api/jobs?count=100&tag=help%20desk","https://jobicy.com/api/jobs?get=industries",
+                    "https://remoteok.com/api?tag=customer-support","https://remoteok.com/api?tags=customer%20support",
+                    "https://remotive.com/api/remote-jobs?category=customer-support","https://remotive.com/api/remote-jobs?limit=500"]:
+              s,b=g(u); print("\n###",s,len(b),u)
+              try:
+                  d=json.loads(b); J=d if isinstance(d,list) else d.get("jobs") or d
+                  print("n",len(J), {k:v for k,v in d.items() if k!="jobs" and len(str(v))<200} if isinstance(d,dict) else "")
+                  for j in (J if isinstance(J,list) else [])[:12]: print(" -",j.get("title") or j.get("jobTitle") or j.get("position"),"|",j.get("companyName") or j.get("company_name") or j.get("company"),"|",str(j.get("locationRestrictions",j.get("jobGeo",j.get("candidate_required_location",j.get("location")))))[:160],"|",j.get("timezoneRestrictions"),j.get("minSalary"),j.get("currency"),j.get("salaryPeriod"),j.get("pubDate"))
+                  if isinstance(J,list) and "himalayas" in u: x=dict(J[0]); x["description"]=str(x.get("description"))[:200]; print(json.dumps(x)[:1500])
+                  if not isinstance(J,list): print(str(J)[:1500])
+              except Exception as e: print("ERR",e,b[:300])
+          for c in ["remote-customer-support-jobs","remote-devops-sysadmin-jobs"]:
+              s,b=g(f"https://weworkremotely.com/categories/{c}.rss"); i=b.find("<item>"); print("\n###",s,len(b),c,b.count("<item>")); print(b[i:i+1800])
+              import re; print(re.findall(r"<region>(.*?)</region>",b)); print(re.findall(r"<title>(.*?)</title>",b))
+          PY
