@@ -97,7 +97,7 @@ FIELD_PATTERNS = (
         r"|\b(reporting|data|fraud|compliance|risk operations) analyst\b|\btrust (&|and) safety\b|\btechnical account manager\b", re.I)),
 )
 # A language named in the title is a requirement ("Support Agent (German)"). Arabic and English are the candidate's own.
-TITLE_LANGUAGE = re.compile(r"\b(german|french|spanish|portuguese|italian|dutch|japanese|korean|mandarin|cantonese|chinese|turkish|russian|polish|hebrew|vietnamese|thai|indonesian|swedish|norwegian|danish|finnish|greek|czech|hungarian|romanian|ukrainian|hindi)\b", re.I)
+TITLE_LANGUAGE = re.compile(r"\b(german|french|spanish|portuguese|italian|dutch|japanese|korean|mandarin|cantonese|chinese|turkish|russian|polish|hebrew|vietnamese|thai|indonesian|swedish|norwegian|danish|finnish|greek|czech|hungarian|romanian|ukrainian|hindi)\b|\bfr/en\b|\ben/fr\b", re.I)
 SENIOR_MISMATCH = re.compile(r"\b(director|vice president|vp|head of|chief|principal|staff engineer|architect|tech lead)\b", re.I)
 SENIOR_CLOUD = re.compile(r"\b(senior|sr|snr|staff|lead|manager|iii)\b", re.I)
 HEAVY_ENGINEERING = re.compile(r"\b(software engineer|backend|frontend|full[- ]?stack|developer|machine learning|data engineer|security engineer|sre)\b", re.I)
