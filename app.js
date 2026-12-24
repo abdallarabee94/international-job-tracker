@@ -22,6 +22,8 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
  let lang=localStorage.getItem(LK)==="en"?"en":"ar";
  let accent=localStorage.getItem(CK)||"#8175f5";
  const originals=new WeakMap();
+ // An <option> with no value attribute uses its text as the value, so translating it would save "تم التقديم" instead of "Applied".
+ const keepOptionValue=(node,source)=>{const o=node.parentElement;if(o?.tagName==="OPTION"&&!o.hasAttribute("value"))o.setAttribute("value",source);};
  function walkTranslate(root=document.body){
   const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
   let n;
@@ -30,6 +32,7 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
    if(!originals.has(n))originals.set(n,n.nodeValue);
    const source=originals.get(n).trim();
    if(!source)continue;
+   keepOptionValue(n,source);
    const translated=words[source];
    const next=lang==="ar"?(translated||source):source;
    if(n.nodeValue!==next)n.nodeValue=next;
@@ -71,7 +74,7 @@ const KEY="careeros.jobs.v1",THEME="careeros.theme.v1",STATUSES=["Saved","Ready 
  const palette=$("#paletteToggle");
  if(palette)palette.onclick=()=>{switchPage("settings");if(picker){picker.focus();picker.click()}};
  const observer=new MutationObserver(records=>records.forEach(record=>{
-  if(record.type==="childList")record.addedNodes.forEach(node=>{if(node.nodeType===1)walkTranslate(node);else if(node.nodeType===3){if(!originals.has(node))originals.set(node,node.nodeValue);const src=originals.get(node).trim();if(lang==="ar"&&words[src])node.nodeValue=words[src]}});
+  if(record.type==="childList")record.addedNodes.forEach(node=>{if(node.nodeType===1)walkTranslate(node);else if(node.nodeType===3){if(!originals.has(node))originals.set(node,node.nodeValue);const src=originals.get(node).trim();keepOptionValue(node,src);if(lang==="ar"&&words[src])node.nodeValue=words[src]}});
   else if(record.type==="characterData"){if(!originals.has(record.target))originals.set(record.target,record.target.nodeValue);const src=originals.get(record.target).trim();const next=lang==="ar"?(words[src]||src):src;if(record.target.nodeValue!==next)record.target.nodeValue=next}
  }));
  observer.observe(document.body,{subtree:true,childList:true,characterData:true});
