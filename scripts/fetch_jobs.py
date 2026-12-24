@@ -21,6 +21,7 @@ DAILY_NEW_LIMIT = 20
 KEYWORDS = ("customer support","technical support","fintech","trading support","it support","help desk","service desk","customer operations","kyc","onboarding","back office","operations analyst","rtm analyst","reporting analyst","data analyst","application support","cloud support","system administrator","devops","technical account manager","customer service","support specialist","support engineer")
 
 MAX_AGE_DAYS = 45
+MATCH_MIN_SCORE = 40
 SOURCES = (
     {"name":"Remotive","url":"https://remotive.com/remote-jobs"},
     {"name":"Remote OK","url":"https://remoteok.com"},
@@ -158,7 +159,7 @@ def enrich(job):
     loc=job.pop("_location_raw",None); desc=job.pop("_desc_raw",None)
     automated=job.get("source") in AUTO_SOURCES or str(job.get("id","")).startswith("ats-")
     if automated:
-        status,evidence=Q.classify_eligibility(loc if loc is not None else job.get("location"),desc if desc is not None else job.get("description_excerpt"))
+        status,evidence=Q.classify_eligibility(loc if loc is not None else job.get("location"),desc if desc is not None else job.get("description_excerpt"),job.get("title"))
         job["eligibility"]=status; job["eligibility_evidence"]=evidence
         job["salary_text"]=Q.plain(job.get("salary_text"))
         job["description_excerpt"]=Q.plain(job.get("description_excerpt"))[:700]
@@ -183,7 +184,7 @@ def matches_payload(jobs, now):
     """Open jobs in the three priority fields that Egypt is not ruled out of. This is the short
     list other trackers read; it holds public listing data only, never application history."""
     keep=[j for j in jobs if j["field"] in Q.PRIORITY_FIELDS and j["eligibility"]!="Not eligible"
-          and j["match"]["score"]>=45 and not j["match"].get("other_language")
+          and j["match"]["score"]>=MATCH_MIN_SCORE and not j["match"].get("other_language")
           and (not j["salary_monthly_usd"] or j["salary_monthly_usd"]>=Q.MIN_MONTHLY_USD)]
     cols=("id","title","company","field","location","url","source","published_at","first_seen_at","is_new","eligibility","eligibility_evidence","salary_text","salary_monthly_usd")
     return {"schema_version":1,"fetched_at":now.isoformat(),

@@ -10,10 +10,6 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: |
-          python3 scripts/fetch_jobs.py
-          python3 - <<'PY'
-          import json
-          s=json.load(open("data/daily_summary.json")); print({k:s[k] for k in ("total_listings","qualified","by_source","by_field","by_eligibility","matches","source_errors")})
-          for j in json.load(open("data/jobs.json"))["jobs"][:70]: print(j["match"]["score"],j["qualification"]["qualified"],j["field"],"|",j["title"],"|",j["company"],"|",j["location"][:40],"|",j["eligibility"],j["salary_monthly_usd"],j["match"]["other_language"],j["source"],j["published_at"][:10])
-          print("=== MATCHES"); print(open("data/matches.json").read())
-          PY
+          python3 scripts/fetch_ats_jobs.py; python3 scripts/fetch_jobs.py
+      - uses: actions/upload-artifact@v4
+        with: {name: data, path: data, retention-days: 1}

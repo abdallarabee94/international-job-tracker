@@ -145,12 +145,18 @@ def classify_field(title):
     return None
 
 
-def classify_eligibility(location, description):
+TITLE_US_ONLY = re.compile(r"\b(us|usa|u\.s\.)[- ](remote|only|based)\b|\b(remote|only)[-, (]+(us|usa|u\.s\.)(?![a-z])", re.I)
+
+
+def classify_eligibility(location, description, title=""):
     """Return (status, evidence). status ∈ Egypt accepted | Worldwide | Not eligible | Unverified."""
     loc, desc = clean(location), plain(description)
     low_loc = loc.lower()
     if EGYPT_EXCLUDED.search(desc) or EGYPT_EXCLUDED.search(loc):
         return "Not eligible", "Listing explicitly excludes Egypt."
+    us_only = TITLE_US_ONLY.search(clean(title))
+    if us_only:
+        return "Not eligible", f"Job title limits it to the United States: “{us_only.group(0)}”."
     if EGYPT_ACCEPTED.search(low_loc):
         return "Egypt accepted", f"Location names Egypt: “{loc}”."
     if EGYPT_ACCEPTED_DESC.search(desc):
@@ -224,6 +230,8 @@ def match_job(job):
         if any(w in title for w in words):
             role_points = points
             break
+    if not role_points and classify_field(job.get("title")) in PRIORITY_FIELDS:
+        role_points = 22
     if role_points and NON_TARGET_TITLE.search(title):
         role_points = 0
         weaknesses.append("Different job family (product / sales / marketing / recruiting) despite a matching keyword.")
@@ -248,7 +256,7 @@ def match_job(job):
     if SENIOR_MISMATCH.search(title):
         score -= 15
         weaknesses.append("Seniority (director / architect / lead) is above the profile.")
-    if SENIOR_CLOUD.search(title) and classify_field(title) == "cloud_support":
+    if SENIOR_CLOUD.search(title) and classify_field(job.get("title")) == "cloud_support":
         score -= 15
         weaknesses.append("Senior cloud / DevOps level; your cloud experience is junior.")
     if HEAVY_ENGINEERING.search(title) and "support" not in title:

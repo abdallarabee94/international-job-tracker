@@ -79,6 +79,9 @@
   if(SUBMITTED.has(data.status)&&(!data.applicationDate||!String(data.confirmation||"").trim())){
    $("#appError").textContent="“"+data.status+"” needs an application date and a confirmation. Without proof, keep it at “Ready to apply”.";return;
   }
+  const earlier=SUBMITTED.has(data.status)&&!SUBMITTED.has(editing.status)&&window.careerosGuard?.applied(data,editing.id);
+  if(earlier?.match==="same"){$("#appError").textContent="Already applied: "+careerosGuard.describe(earlier.record)+". One application per job, even with a different CV.";return;}
+  if(earlier&&!confirm("Similar job found: "+careerosGuard.describe(earlier.record)+"\n\nIs yours a different job?"))return;
   FIELDS.forEach(f=>{editing[f]=data[f]??"";});
   editing.salary=data.salary?Number(data.salary):"";
   editing.matchScore=data.matchScore?Number(data.matchScore):"";

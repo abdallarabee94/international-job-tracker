@@ -19,6 +19,10 @@ class Eligibility(unittest.TestCase):
         self.check("US Only", "", "Not eligible")
         self.check("New York, NY or Remote", "", "Not eligible")
 
+    def test_us_only_in_title(self):
+        self.assertEqual(Q.classify_eligibility("Worldwide", "", "Customer Support Representative (US-REMOTE)")[0], "Not eligible")
+        self.assertEqual(Q.classify_eligibility("Worldwide", "", "Help us support users")[0], "Worldwide")
+
     def test_worldwide(self):
         self.check("Worldwide", "Great team", "Worldwide")
         self.check("Anywhere", "", "Worldwide")
