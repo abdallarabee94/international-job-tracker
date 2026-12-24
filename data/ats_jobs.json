@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-24T12:24:10.315921+00:00",
+  "fetched_at": "2026-12-24T20:45:24.925818+00:00",
   "companies_scanned": 162,
   "ats_boards_discovered": 70,
-  "jobs_found": 37,
+  "jobs_found": 56,
   "jobs": [
     {
       "id": "ats-greenhouse-5082470101",
@@ -27,27 +27,6 @@
       ]
     },
     {
-      "id": "ats-greenhouse-8995871002",
-      "title": "Manager, Support Engineering (EMEA)",
-      "company": "GitLab",
-      "location": "Remote, United Kingdom",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-12-23T15:03:20-05:00",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995871002",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8995871002",
-      "source_id": "8995871002",
-      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ]
-    },
-    {
       "id": "ats-greenhouse-8501766",
       "title": "Committee Support Specialist, Affiliations Committee (Contract)",
       "company": "Wikimedia Foundation",
@@ -63,6 +42,48 @@
       "source_home": "https://job-boards.greenhouse.io/wikimedia/jobs/8501766",
       "source_id": "8501766",
       "description_excerpt": "Summary The Wikimedia movement aims to ensure everyone, everywhere has access to free knowledge. In order to better support the growth of a thriving, inclusive free knowledge movement, the Wikimedia Foundation is focused on building strong and diverse communities of knowledge contributors around the world. Our goal of ‘knowledge equity’ includes a particular emphasis on traditionally excluded groups (e.g., women, people of color, minority or marginalized groups, ‘the global south,’ indigenous communities). As an organization we are committed to providing safe spaces for the global, robust, diverse community of volunteers we serve and equitable processes for all participants. One of the ways ",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-8950794002",
+      "title": "Junior Talent Operations Specialist",
+      "company": "GitLab",
+      "location": "Remote, United States",
+      "salary_text": "Salary Range $71,200 — $121,200 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, a",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-22T11:46:53-05:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950794002",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8950794002",
+      "source_id": "8950794002",
+      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-8949468002",
+      "title": "Senior TA Operations Specialist",
+      "company": "GitLab",
+      "location": "Remote, United States",
+      "salary_text": "Salary Range $104,800 — $176,400 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, a",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-22T11:46:52-05:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8949468002",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8949468002",
+      "source_id": "8949468002",
+      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
       "tags": [
         "ATS",
         "Greenhouse"
@@ -132,63 +153,105 @@
       ]
     },
     {
-      "id": "ats-greenhouse-8689243002",
-      "title": "Senior Backend Engineer, Core DevOps",
-      "company": "GitLab",
-      "location": "Remote, United Kingdom",
+      "id": "ats-greenhouse-8501912",
+      "title": "People Operations Associate Generalist",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "salary_text": "base salary range (excluding equity and bonus): $87,550 — $103,000 USD Application Limit: Candidates may submit a maximum of 3 applications within a 6-mont",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-21T14:56:18-05:00",
+      "url": "https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912",
+      "source_id": "8501912",
+      "description_excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-5083071101",
+      "title": "Junior Quality and Billing Operations Specialist | Edlight",
+      "company": "Boosta",
+      "location": "Remote, Ukraine",
       "salary_text": "",
       "salary_monthly_usd": null,
       "work": "Fully remote",
       "eligibility": "Unverified",
       "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-12-22T11:46:29-05:00",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8689243002",
+      "published_at": "2026-12-21T04:36:23-05:00",
+      "url": "https://job-boards.eu.greenhouse.io/boosta/jobs/5083071101",
       "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8689243002",
-      "source_id": "8689243002",
-      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
+      "source_home": "https://job-boards.eu.greenhouse.io/boosta/jobs/5083071101",
+      "source_id": "5083071101",
+      "description_excerpt": "Hi! We are Boosta, a holding tech company that creates, develops, and invests in digital businesses with global potential. Today, we collaborate with over 800 specialists from different parts of the world, and millions of users use our products and services. We’re looking for a Junior Quality and Billing Operations Specialist to join Edlight — a business that builds AI products and expert services for students and professionals. Facts that speak for us: Over half a million unique customers; 80+ experts on the team; Full-cycle product development — from discovery to scaling; Focus on Tier-1 markets. What you’ll be focusing on: Processing fraud alerts from payment providers; Managing new charg",
       "tags": [
         "ATS",
         "Greenhouse"
       ]
     },
     {
-      "id": "ats-greenhouse-8687958002",
-      "title": "Senior Backend Engineer, Core DevOps: Artifact Central",
-      "company": "GitLab",
-      "location": "Remote, United States",
-      "salary_text": "Salary Range $139,200 — $174,000 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, a",
+      "id": "ats-ashby-14a394e1-2325-4a8d-9506-e109ed8d0902",
+      "title": "Support Associate",
+      "company": "Supabase",
+      "location": "Remote, AMER",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-19T00:04:18.808+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902",
+      "source_id": "14a394e1-2325-4a8d-9506-e109ed8d0902",
+      "description_excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Associates to provide world-class customer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the engineering and growth teams. ABOUT THE ROLE This is your entry point into a technical career where you'll handle a high volume of non-technical customer requests",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-8432019",
+      "title": "Senior Legal Operations Associate",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "salary_text": "base salary range (excluding equity and bonus): $117,385 — $138,100 USD Application Limit: Candidates may submit a maximum of 3 applications within a 6-mont",
       "salary_monthly_usd": null,
       "work": "Fully remote",
       "eligibility": "Unverified",
       "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-12-22T11:46:29-05:00",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8687958002",
+      "published_at": "2026-12-17T18:42:28-05:00",
+      "url": "https://www.coinbase.com/careers/positions/8432019?gh_jid=8432019",
       "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8687958002",
-      "source_id": "8687958002",
-      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
+      "source_home": "https://www.coinbase.com/careers/positions/8432019?gh_jid=8432019",
+      "source_id": "8432019",
+      "description_excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person",
       "tags": [
         "ATS",
         "Greenhouse"
       ]
     },
     {
-      "id": "ats-greenhouse-8689236002",
-      "title": "Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST)",
-      "company": "GitLab",
-      "location": "Remote, United States",
-      "salary_text": "Salary Range $152,800 — $259,200 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, a",
+      "id": "ats-greenhouse-8473395",
+      "title": "Trust & Safety Lead, Product and Community Practice",
+      "company": "Wikimedia Foundation",
+      "location": "Remote",
+      "salary_text": "pay range of this position for applicants based within the United States is US$ 119,998 to US$ 182,971 with multiple individualized factors, including cost of living in the locatio",
       "salary_monthly_usd": null,
       "work": "Fully remote",
       "eligibility": "Unverified",
       "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-12-22T11:46:29-05:00",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8689236002",
+      "published_at": "2026-12-17T10:20:48-05:00",
+      "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8473395",
       "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8689236002",
-      "source_id": "8689236002",
-      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
+      "source_home": "https://job-boards.greenhouse.io/wikimedia/jobs/8473395",
+      "source_id": "8473395",
+      "description_excerpt": "TRUST & SAFETY LEAD, PRODUCT AND COMMUNITY PRACTICE Reports to VP, Community Resilience & Sustainability Supports Wikimedia community, Wikimedia Foundation staff Location is 100% remote with a regular overlap requirement of 9:00 AM – 12:00 PM Pacific Time. Summary The Wikimedia movement aims to ensure everyone, everywhere has access to the sum of free knowledge. As a movement and an organization we are committed to providing safe spaces for the global and resilient community of volunteers we serve. Safety on Wikimedia projects is produced by three groups who rarely have opportunities to sit in the same room: the volunteers that hold the tools and make decisions about most matters related to ",
       "tags": [
         "ATS",
         "Greenhouse"
@@ -216,66 +279,66 @@
       ]
     },
     {
-      "id": "ats-greenhouse-8475722",
-      "title": "Senior Software Engineer, Consumer - Onboarding",
-      "company": "Coinbase",
-      "location": "Remote - Singapore",
-      "salary_text": "base salary range (excluding equity and bonus): $191,100 — $191,100 SGD Application Limit: Candidates may submit a maximum of 3 applications within a 6-mont",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-12-15T10:29:38-05:00",
-      "url": "https://www.coinbase.com/careers/positions/8475722?gh_jid=8475722",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://www.coinbase.com/careers/positions/8475722?gh_jid=8475722",
-      "source_id": "8475722",
-      "description_excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ]
-    },
-    {
-      "id": "ats-greenhouse-8477646",
-      "title": "Senior Technical Program Manager, Onboarding, Growth & Yield",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "salary_text": "base salary range (excluding equity and bonus): $148,835 — $175,100 USD Application Limit: Candidates may submit a maximum of 3 applications within a 6-mont",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
-      "published_at": "2026-12-12T13:22:10-05:00",
-      "url": "https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646",
-      "source_id": "8477646",
-      "description_excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ]
-    },
-    {
-      "id": "ats-greenhouse-7903661",
-      "title": "Senior Product Manager – Universal KYC (MetaMask Passport)",
+      "id": "ats-greenhouse-8334532",
+      "title": "Senior Systems Administrator",
       "company": "Consensys",
-      "location": "EMEA - Remote, UNITED STATES - Remote",
-      "salary_text": "pay range (not including bonus, equity or other benefits) $130,000 — $187,000 USD In the rapidly evolving Web3 space, we believe that everyone is a builder",
+      "location": "UNITED STATES - Remote, EMEA - Remote, LATAM - Remote, CANADA - Remote",
+      "salary_text": "pay range (not including bonus, equity or other benefits) $138,745 — $202,336 USD In the rapidly evolving Web3 space, we believe that everyone is a builder",
       "salary_monthly_usd": null,
       "work": "Fully remote",
       "eligibility": "Unverified",
       "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
       "published_at": "2026-12-10T04:58:38-05:00",
-      "url": "https://job-boards.greenhouse.io/consensys/jobs/7903661",
+      "url": "https://job-boards.greenhouse.io/consensys/jobs/8334532",
       "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/consensys/jobs/7903661",
-      "source_id": "7903661",
-      "description_excerpt": "Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions in cumulative transaction volume, it's the most trusted self-custodial financial platform on the internet. Now we're building the operating system for your money: one place to hold, move, grow, and use anything you own. Join a remote-first, global team rebuilding how money works: a problem that touches everyone, every day. About M",
+      "source_home": "https://job-boards.greenhouse.io/consensys/jobs/8334532",
+      "source_id": "8334532",
+      "description_excerpt": "Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions in cumulative transaction volume, it's the most trusted self-custodial financial platform on the internet. Now we're building the operating system for your money: one place to hold, move, grow, and use anything you own. Join a remote-first, global team rebuilding how money works: a problem that touches everyone, every day. About t",
       "tags": [
         "ATS",
         "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-ashby-56454582-c177-4e7b-97b7-afa10b1d113a",
+      "title": "Talent Operations Coordinator",
+      "company": "Supabase",
+      "location": "Remote, EMEA",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-09T19:56:01.946+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/56454582-c177-4e7b-97b7-afa10b1d113a",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/56454582-c177-4e7b-97b7-afa10b1d113a",
+      "source_id": "56454582-c177-4e7b-97b7-afa10b1d113a",
+      "description_excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABOUT THE ROLE Supabase is looking for a Talent Operations Coordinator to help us run a high-quality, high-touch recruiting operation as we scale across multiple business units. You’ll sit on the Talent team and support the systems, workflows, and candidate experience that keep hiring moving smoothly in a globally distributed, remote-first, async company. You’ll work across Ashby, Notion, and other recruiting tooling to",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
+    },
+    {
+      "id": "ats-ashby-64ebe2e9-3a86-4efe-96af-b53f734907cb",
+      "title": "Vendor Operations Specialist",
+      "company": "Oyster",
+      "location": "Spain",
+      "salary_text": "PLN 128K - PLN 160K",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-09T06:39:29.016+00:00",
+      "url": "https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb",
+      "source_id": "64ebe2e9-3a86-4efe-96af-b53f734907cb",
+      "description_excerpt": "✨ ONE PLATFORM, A WHOLE WORLD OF OPPORTUNITY The best jobs have always clustered in a handful of the world's wealthiest cities. But talent is everywhere. Oyster set out to close that gap - building a global employment platform that lets companies hire, pay, and care for brilliant people anywhere. We're proof that a high-performing culture doesn't need an office. Distributed across 60+ countries since 2020, we've built something the industry keeps noticing: - Ranked #10 of 250 on TIME and Statista's 2026 list of America's Top WorkTech Companies https://www.oysterhr.com/library/oyster-hr-named-10-of-americas-top-worktech-companies-of-2026-by-time - Named one of America's Greatest Startup Workp",
+      "tags": [
+        "ATS",
+        "Ashby"
       ]
     },
     {
@@ -293,6 +356,27 @@
       "source": "Greenhouse — Official ATS",
       "source_home": "https://www.coinbase.com/careers/positions/8350017?gh_jid=8350017",
       "source_id": "8350017",
+      "description_excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-8054055",
+      "title": "Senior IT Automation Engineer",
+      "company": "Coinbase",
+      "location": "Remote - India",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-07T18:46:55-05:00",
+      "url": "https://www.coinbase.com/careers/positions/8054055?gh_jid=8054055",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://www.coinbase.com/careers/positions/8054055?gh_jid=8054055",
+      "source_id": "8054055",
       "description_excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person",
       "tags": [
         "ATS",
@@ -336,6 +420,90 @@
       "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
       "source_id": "8324482",
       "description_excerpt": "The Gecko platform is the core engine of our product experience. To maintain competitiveness and user satisfaction, we must move beyond surface-level metrics to understand the deep correlations between engine performance and real-world user behavior. We currently face challenges with data quality, such as bot contamination in nightly telemetry, which obscures our understanding of true performance trends. A dedicated analyst is required to bridge the gap between engineering telemetry and actionable product strategy, ensuring that leadership has high-fidelity data to prioritize performance guardrails and technical budgets. Engineering Deliverables Automated Dashboards: Create and maintain high",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-ashby-1644123f-c20c-4e1e-a55e-d8c81a8bfa47",
+      "title": "Sr. AML Compliance Associate",
+      "company": "Kraken",
+      "location": "Ireland",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-12-01T00:25:14.759+00:00",
+      "url": "https://jobs.ashbyhq.com/kraken.com/1644123f-c20c-4e1e-a55e-d8c81a8bfa47",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/kraken.com/1644123f-c20c-4e1e-a55e-d8c81a8bfa47",
+      "source_id": "1644123f-c20c-4e1e-a55e-d8c81a8bfa47",
+      "description_excerpt": "BUILDING THE FUTURE OF OPEN FINANCE Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. THE TEAM Founded in 2011, Kraken is one of the world's longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients. Our Compliance team plays a key role in accelerating th",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-5017380101",
+      "title": "Trading Operations Specialist",
+      "company": "PrimeXBT",
+      "location": "Remote",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-11-24T03:13:12-05:00",
+      "url": "https://job-boards.eu.greenhouse.io/primexbt/jobs/5017380101",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.eu.greenhouse.io/primexbt/jobs/5017380101",
+      "source_id": "5017380101",
+      "description_excerpt": "Key Responsibilities Trade & Platform Operations Monitor trading platforms to ensure uptime and execution quality Oversee trade flow, execution, and pricing in real time Identify and escalate execution issues, slippage anomalies, or pricing gaps Manage trading sessions, market openings/closings, and instrument configurations Liquidity & Pricing Monitor liquidity feeds and ensure competitive spreads and depth Liaise with liquidity providers to resolve pricing or execution issues Analyze spread widening, latency, and execution quality (markouts, slippage) Assist in optimizing routing and aggregation settings Risk & Exposure Monitoring Monitor client positions, exposure, and overall risk in rea",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-3821346",
+      "title": "Embedded & Desktop Linux Systems Engineer - Optimisation",
+      "company": "Canonical",
+      "location": "Home based - Worldwide",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-11-22T07:45:59-05:00",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/3821346",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/canonical/jobs/3821346",
+      "source_id": "3821346",
+      "description_excerpt": "Work across the full Linux stack from kernel through GUI to optimise Ubuntu, the world’s most widely used Linux desktop and server, for the latest silicon. The role is a fast-paced, problem-solving role that’s challenging yet very exciting. The right candidate must be resourceful, articulate, and able to deliver on a wide variety of solutions across PC and IoT technologies. Our teams partner with specialist engineers from major silicon companies to integrate next-generation features and performance enhancements for upcoming hardware. Location: This is a Globally remote role What your day will look like Design and implement the best Ubuntu integration for the latest IoT and server-class hardw",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-8402367",
+      "title": "International Expansion Operations Associate",
+      "company": "Coinbase",
+      "location": "Remote - UK",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-11-20T13:48:51-05:00",
+      "url": "https://www.coinbase.com/careers/positions/8402367?gh_jid=8402367",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://www.coinbase.com/careers/positions/8402367?gh_jid=8402367",
+      "source_id": "8402367",
+      "description_excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person",
       "tags": [
         "ATS",
         "Greenhouse"
@@ -468,6 +636,27 @@
       ]
     },
     {
+      "id": "ats-ashby-c061444f-2053-4967-aeff-4b11f4a88713",
+      "title": "Senior IT Engineer, Identity and Access Management",
+      "company": "1Password",
+      "location": "Remote (United States | Canada)",
+      "salary_text": "base salary for this role is between $117,000 USD and $164,000 USD, plus immediate participation in 1Password's benefits program (health, dental,",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-10-29T17:31:39.723+00:00",
+      "url": "https://jobs.ashbyhq.com/1password/c061444f-2053-4967-aeff-4b11f4a88713",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/1password/c061444f-2053-4967-aeff-4b11f4a88713",
+      "source_id": "c061444f-2053-4967-aeff-4b11f4a88713",
+      "description_excerpt": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity by helping organizations discover and secure identities and credentials, establish just-in-time access, and protect every interaction across humans, machines, and AI agents. What began as the leading enterprise password manager has grown into something bigger: a modern approach to identity security built for the way people and AI agents",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
+    },
+    {
       "id": "ats-ashby-4857bb69-da99-4027-87f1-a6a4d03699b3",
       "title": "Support Engineer (APAC - Weekends)",
       "company": "Supabase",
@@ -483,6 +672,27 @@
       "source_home": "https://jobs.ashbyhq.com/supabase/4857bb69-da99-4027-87f1-a6a4d03699b3",
       "source_id": "4857bb69-da99-4027-87f1-a6a4d03699b3",
       "description_excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Engineers to provide world-class developer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the product engineering and growth teams. You will: - Provide initial and timely responses to all support cases for a variety of topics, from billing or pre-sales requests to optimi",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
+    },
+    {
+      "id": "ats-ashby-5d09daeb-2d7e-42de-9151-81a1341195c4",
+      "title": "Cloud Platform Engineer",
+      "company": "Supabase",
+      "location": "Remote, Global",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-10-09T08:36:35.363+00:00",
+      "url": "https://jobs.ashbyhq.com/supabase/5d09daeb-2d7e-42de-9151-81a1341195c4",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/supabase/5d09daeb-2d7e-42de-9151-81a1341195c4",
+      "source_id": "5d09daeb-2d7e-42de-9151-81a1341195c4",
+      "description_excerpt": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABOUT THE ROLE As a Cloud Platform Engineer at Supabase, you’ll join Cloud Engineering, part of Engineering Operations, and shape the foundations that let engineering teams build, ship, and operate infrastructure safely and independently across AWS and GCP. This is a role spanning cloud governance, platform engineering, and hands-on operations. You’ll work across AWS and GCP account structure, identity and access manage",
       "tags": [
         "ATS",
         "Ashby"
@@ -507,6 +717,48 @@
       "tags": [
         "ATS",
         "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-6076909",
+      "title": "Ubuntu Linux Kernel Engineer - Silicon Enablement",
+      "company": "Canonical",
+      "location": "Home based - Worldwide",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-10-07T16:19:58-04:00",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/6076909",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/canonical/jobs/6076909",
+      "source_id": "6076909",
+      "description_excerpt": "Ubuntu Linux is already the most popular Linux distribution in the world, and its mission is to remain at the forefront of the global software ecosystem. As the industry evolves, we are expanding our support for a wider array of System on Chip (SoC) platforms to ensure that every user receives a high-performance and reliable experience. There is growing and vital demand from major silicon manufacturers such as NVIDIA, AMD, Qualcomm, MediaTek, and Renesas to provide Ubuntu Linux as the foundational platform for their next-generation hardware. The Canonical Kernel Team is responsible for the build, maintenance, and distribution of the Linux kernel for Ubuntu. We are looking for engineers who s",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-ashby-25e52edb-3d1a-43ab-a6d1-ad2a36f0c8ee",
+      "title": "Senior Staff Cloud Platform Engineer",
+      "company": "1Password",
+      "location": "Remote (United States | Canada)",
+      "salary_text": "base salary for this role is between $230,000 USD and $334,000 USD, plus immediate participation in 1Password's benefits program (health, dental,",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-10-06T15:54:01.199+00:00",
+      "url": "https://jobs.ashbyhq.com/1password/25e52edb-3d1a-43ab-a6d1-ad2a36f0c8ee",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/1password/25e52edb-3d1a-43ab-a6d1-ad2a36f0c8ee",
+      "source_id": "25e52edb-3d1a-43ab-a6d1-ad2a36f0c8ee",
+      "description_excerpt": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity by helping organizations discover and secure identities and credentials, establish just-in-time access, and protect every interaction across humans, machines, and AI agents. What began as the leading enterprise password manager has grown into something bigger: a modern approach to identity security built for the way people and AI agents",
+      "tags": [
+        "ATS",
+        "Ashby"
       ]
     },
     {
@@ -552,6 +804,27 @@
       ]
     },
     {
+      "id": "ats-ashby-2cbe185d-e8d7-47f9-9a1a-5314470ef4f5",
+      "title": "Staff IT Engineer",
+      "company": "1Password",
+      "location": "Remote (United States | Canada)",
+      "salary_text": "base salary for this role is between $143,000 USD and $207,000 USD, plus immediate participation in 1Password's benefits program (health, dental,",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-09-03T03:14:56.665+00:00",
+      "url": "https://jobs.ashbyhq.com/1password/2cbe185d-e8d7-47f9-9a1a-5314470ef4f5",
+      "source": "Ashby — Official ATS",
+      "source_home": "https://jobs.ashbyhq.com/1password/2cbe185d-e8d7-47f9-9a1a-5314470ef4f5",
+      "source_id": "2cbe185d-e8d7-47f9-9a1a-5314470ef4f5",
+      "description_excerpt": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity by helping organizations discover and secure identities and credentials, establish just-in-time access, and protect every interaction across humans, machines, and AI agents. What began as the leading enterprise password manager has grown into something bigger: a modern approach to identity security built for the way people and AI agents",
+      "tags": [
+        "ATS",
+        "Ashby"
+      ]
+    },
+    {
       "id": "ats-greenhouse-6448444",
       "title": "Associate Linux Support Engineer",
       "company": "Canonical",
@@ -567,6 +840,27 @@
       "source_home": "https://job-boards.greenhouse.io/canonical/jobs/6448444",
       "source_id": "6448444",
       "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1100+ colleagues in 75+ countries and very few office based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder led, profitable and g",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-6132532",
+      "title": "Cloud Field Engineer",
+      "company": "Canonical",
+      "location": "Home based - Worldwide",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-08-05T18:23:33-04:00",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/6132532",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/canonical/jobs/6132532",
+      "source_id": "6132532",
+      "description_excerpt": "Help global companies embrace the latest private cloud infrastructure, Linux and cloud native operations, and open source applications. Our team applies expert insights to real-world customer problems, enabling the enterprise adoption of Linux Ubuntu, OpenStack, Kubernetes and a wide range of associated technology. This role has very diverse responsibilities. The team members are Linux and cloud solutions architects for our customers, designing private and public cloud solutions fitting their workload needs. They are the cloud consultants who work hands-on with the technologies by deploying, testing and handing over the solution to our support or managed services team at the end of a project",
       "tags": [
         "ATS",
         "Greenhouse"
@@ -594,6 +888,69 @@
       ]
     },
     {
+      "id": "ats-greenhouse-5370815",
+      "title": "Junior Linux Kernel Engineer - Ubuntu",
+      "company": "Canonical",
+      "location": "Home based - Worldwide",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-08-05T18:23:33-04:00",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/5370815",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/canonical/jobs/5370815",
+      "source_id": "5370815",
+      "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-6010955",
+      "title": "Lead Linux Kernel Engineer - Ubuntu",
+      "company": "Canonical",
+      "location": "Home based - Worldwide",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-08-05T18:23:33-04:00",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/6010955",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/canonical/jobs/6010955",
+      "source_id": "6010955",
+      "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-5151903",
+      "title": "Linux Kernel Engineer",
+      "company": "Canonical",
+      "location": "Home based - Worldwide",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-08-05T18:23:33-04:00",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/5151903",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/canonical/jobs/5151903",
+      "source_id": "5151903",
+      "description_excerpt": "This is a general track for applications to any team at Canonical that works with the Linux kernel, across all seniority levels. Apply here if you are an exceptional software engineer who wants to work on both stable and cutting edge Linux kernels for Ubuntu and its wider ecosystem. Canonical has a large and rapidly growing kernel team that underpins Ubuntu and open source more widely across a very wide range of hardware and use cases. We partner with the biggest kernel contributors - the silicon companies - to ensure that their work reaches the widest possible audience as quickly as possible, with a 10 year enterprise security commitment. The Canonical Linux Kernel Organization has teams in",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
       "id": "ats-greenhouse-6635593",
       "title": "Software Support Engineer",
       "company": "Canonical",
@@ -609,6 +966,48 @@
       "source_home": "https://job-boards.greenhouse.io/canonical/jobs/6635593",
       "source_id": "6635593",
       "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-6076942",
+      "title": "Ubuntu Linux Kernel Engineer - BIOS/Firmware",
+      "company": "Canonical",
+      "location": "Home Based - APAC",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-08-05T18:23:33-04:00",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/6076942",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/canonical/jobs/6076942",
+      "source_id": "6076942",
+      "description_excerpt": "With a proven track record now spanning decades, Ubuntu is now the go-to Linux distribution for x86/amd64 environments. To stay at the forefront of consumer choice, Canonical - the company behind Ubuntu Linux - is expanding its investment into PC platform stability, reliability, and performance. The Canonical Kernel Team - those responsible for the build, maintenance, and distribution of the Linux kernel for Ubuntu - is looking for an individual to take ownership of aspects pertaining to the boot process, BIOS, UEFI, ACPI, and other platform firmware components as they pertain to the Ubuntu Linux kernel. The successful candidate will be able to demonstrate a strong understanding of ACPI, ide",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ]
+    },
+    {
+      "id": "ats-greenhouse-7965671",
+      "title": "Ubuntu Linux Kernel Test Engineer",
+      "company": "Canonical",
+      "location": "Home Based - APAC; Office Based - Beijing, China; Office Based - Taipei, Taiwan",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "ATS location/description only; Egypt eligibility is unverified unless explicitly stated.",
+      "published_at": "2026-08-05T18:23:33-04:00",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/7965671",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/canonical/jobs/7965671",
+      "source_id": "7965671",
+      "description_excerpt": "Ubuntu is the most widely used Linux distribution in the world, delivering kernels across a vast matrix of versions, architectures, and configurations – with up to 15 years of security and maintenance commitments for Long Term Support (LTS) releases. Ensuring the quality and reliability of these kernels demands a dedicated, systematic approach to testing at scale. The Canonical Kernel Team is looking for a Test Engineer to take ownership of our kernel testing strategy and infrastructure. You will design and maintain test plans covering functional correctness, stability, performance, and security. You will build and evolve automated test frameworks – including stress testing, fuzzing, code co",
       "tags": [
         "ATS",
         "Greenhouse"
@@ -941,8 +1340,8 @@
       "company": "Heineken"
     },
     {
-      "provider": "SmartRecruiters",
-      "board": "IkanoRetail",
+      "provider": "SAP SuccessFactors",
+      "board": "career5.successfactors.eu/sfcareer/jobreqcareer",
       "region": "global",
       "company": "IKEA"
     },
@@ -1299,6 +1698,14 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "company": "Dior",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "LG",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "company": "BMW",
       "error": "The read operation timed out"
     },
@@ -1367,6 +1774,12 @@
       "error": "Detected SAP SuccessFactors career portal; tenant-specific public APIs are not assumed. Kept for manual review; no authentication or access controls are bypassed."
     },
     {
+      "company": "IKEA",
+      "provider": "SAP SuccessFactors",
+      "board": "career5.successfactors.eu/sfcareer/jobreqcareer",
+      "error": "Detected SAP SuccessFactors career portal; tenant-specific public APIs are not assumed. Kept for manual review; no authentication or access controls are bypassed."
+    },
+    {
       "company": "Airbus",
       "provider": "Workday",
       "board": "ag|wd3|Airbus",
@@ -1399,25 +1812,19 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|EU_Theory",
+      "board": "fastretailing|wd3|corporate_us_HelmutLang",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|corporate_us_HelmutLang",
-      "error": "HTTP Error 403: Forbidden"
+      "board": "fastretailing|wd3|graduates_au_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|graduates_eu_Uniqlo",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
-      "board": "fastretailing|wd3|graduates_hk_Theory",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1429,19 +1836,49 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|headquarter_roles_india_Uniqlo",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
       "board": "fastretailing|wd3|headquarter_roles_vn_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_us_FastRetailing",
+      "board": "fastretailing|wd3|headquarters_eu_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_hk_Theory",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_hkm_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_id_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_ph_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_sg_Uniqlo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Uniqlo",
+      "provider": "Workday",
+      "board": "fastretailing|wd3|headquarters_th_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1453,25 +1890,19 @@
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|headquarters_useu_JBrand",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Uniqlo",
-      "provider": "Workday",
       "board": "fastretailing|wd3|retail_us_GU",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|retail_us_Theory",
+      "board": "fastretailing|wd3|store_staff_au_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
-      "board": "fastretailing|wd3|store_staff_au_Uniqlo",
+      "board": "fastretailing|wd3|store_staff_eu_Uniqlo",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1496,12 +1927,6 @@
       "company": "Lindt",
       "provider": "Workday",
       "board": "lindtspruengli|wd103|LindtSpruengliGroupCareers",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Metsa",
-      "provider": "Workday",
-      "board": "metsagroup|wd103|MetsaGroup_Careers",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -1539,12 +1964,6 @@
       "provider": "Workday",
       "board": "td|wd3|TD_Bank_Careers",
       "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Unilever",
-      "provider": "Workday",
-      "board": "unilever|wd3|Unilever_Experienced_Professionals",
-      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "board_status": [
@@ -1554,7 +1973,7 @@
       "board": "1password",
       "origin": "Remote-friendly watchlist",
       "ok": true,
-      "matching_jobs": 1
+      "matching_jobs": 4
     },
     {
       "company": "Buffer",
@@ -1587,7 +2006,7 @@
       "board": "kraken.com",
       "origin": "Remote-friendly watchlist",
       "ok": true,
-      "matching_jobs": 0
+      "matching_jobs": 1
     },
     {
       "company": "Oyster",
@@ -1595,7 +2014,7 @@
       "board": "oyster",
       "origin": "Remote-friendly watchlist",
       "ok": true,
-      "matching_jobs": 0
+      "matching_jobs": 1
     },
     {
       "company": "Supabase",
@@ -1603,7 +2022,7 @@
       "board": "supabase",
       "origin": "Remote-friendly watchlist",
       "ok": true,
-      "matching_jobs": 12
+      "matching_jobs": 15
     },
     {
       "company": "Zapier",
@@ -1627,7 +2046,7 @@
       "board": "boosta",
       "origin": "Remote-friendly watchlist",
       "ok": true,
-      "matching_jobs": 1
+      "matching_jobs": 2
     },
     {
       "company": "Canonical",
@@ -1635,7 +2054,7 @@
       "board": "canonical",
       "origin": "Remote-friendly watchlist",
       "ok": true,
-      "matching_jobs": 3
+      "matching_jobs": 11
     },
     {
       "company": "Coinbase",
@@ -1643,7 +2062,7 @@
       "board": "coinbase",
       "origin": "Remote-friendly watchlist",
       "ok": true,
-      "matching_jobs": 8
+      "matching_jobs": 10
     },
     {
       "company": "Consensys",
@@ -1667,7 +2086,7 @@
       "board": "gitlab",
       "origin": "Remote-friendly watchlist",
       "ok": true,
-      "matching_jobs": 7
+      "matching_jobs": 5
     },
     {
       "company": "Mozilla",
@@ -1683,7 +2102,7 @@
       "board": "primexbt",
       "origin": "Remote-friendly watchlist",
       "ok": true,
-      "matching_jobs": 1
+      "matching_jobs": 2
     },
     {
       "company": "Remote",
@@ -1699,7 +2118,7 @@
       "board": "wikimedia",
       "origin": "Remote-friendly watchlist",
       "ok": true,
-      "matching_jobs": 1
+      "matching_jobs": 2
     },
     {
       "company": "Binance",
@@ -1759,10 +2178,10 @@
     },
     {
       "company": "IKEA",
-      "provider": "SmartRecruiters",
-      "board": "IkanoRetail",
+      "provider": "SAP SuccessFactors",
+      "board": "career5.successfactors.eu/sfcareer/jobreqcareer",
       "origin": "Company directory (162)",
-      "ok": true,
+      "ok": false,
       "matching_jobs": 0
     },
     {
@@ -1823,9 +2242,8 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|EU_Theory",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
@@ -1834,15 +2252,16 @@
       "origin": "Company directory (162)",
       "ok": false,
       "matching_jobs": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|graduates_au_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -1858,9 +2277,8 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|graduates_hk_Theory",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
@@ -1876,9 +2294,8 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarter_roles_india_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
@@ -1894,8 +2311,9 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_eu_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -1910,24 +2328,27 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_hk_Theory",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_hkm_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_id_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -1942,33 +2363,35 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_ph_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_sg_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_th_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_us_FastRetailing",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
@@ -1984,9 +2407,8 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|headquarters_useu_JBrand",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
@@ -2002,9 +2424,8 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|retail_us_Theory",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "Uniqlo",
@@ -2020,8 +2441,9 @@
       "provider": "Workday",
       "board": "fastretailing|wd3|store_staff_eu_Uniqlo",
       "origin": "Company directory (162)",
-      "ok": true,
-      "matching_jobs": 0
+      "ok": false,
+      "matching_jobs": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "Uniqlo",
@@ -2072,9 +2494,8 @@
       "provider": "Workday",
       "board": "metsagroup|wd103|MetsaGroup_Careers",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     },
     {
       "company": "MUFG",
@@ -2135,173 +2556,172 @@
       "provider": "Workday",
       "board": "unilever|wd3|Unilever_Experienced_Professionals",
       "origin": "Company directory (162)",
-      "ok": false,
-      "matching_jobs": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matching_jobs": 0
     }
   ],
   "checked_at_by_company": {
-    "Saudi Aramco": "2026-12-24T12:24:10.316048+00:00",
-    "SABIC": "2026-12-24T12:24:10.316054+00:00",
-    "stc": "2026-12-24T12:24:10.316057+00:00",
-    "Al Rajhi Bank": "2026-12-24T12:24:10.316059+00:00",
-    "Saudia": "2026-12-24T12:24:10.316062+00:00",
-    "Almarai": "2026-12-24T12:24:10.316064+00:00",
-    "Ma'aden": "2026-12-24T12:24:10.316067+00:00",
-    "ACWA Power": "2026-12-24T12:24:10.316069+00:00",
-    "Roshn": "2026-12-24T12:24:10.316072+00:00",
-    "RBC": "2026-12-24T12:24:10.316074+00:00",
-    "TD Bank": "2026-12-24T12:24:10.316076+00:00",
-    "Scotiabank": "2026-12-24T12:24:10.316079+00:00",
-    "Shopify": "2026-12-24T12:24:10.316081+00:00",
-    "Bombardier": "2026-12-24T12:24:10.316083+00:00",
-    "Cirque du Soleil": "2026-12-24T12:24:10.316085+00:00",
-    "Lululemon": "2026-12-24T12:24:10.316088+00:00",
-    "Canadian Tire": "2026-12-24T12:24:10.316090+00:00",
-    "Tim Hortons": "2026-12-24T12:24:10.316092+00:00",
-    "LEGO": "2026-12-24T12:24:10.316094+00:00",
-    "Novo Nordisk": "2026-12-24T12:24:10.316096+00:00",
-    "Maersk": "2026-12-24T12:24:10.316098+00:00",
-    "Carlsberg": "2026-12-24T12:24:10.316100+00:00",
-    "Arla": "2026-12-24T12:24:10.316103+00:00",
-    "Vestas": "2026-12-24T12:24:10.316105+00:00",
-    "Bang & Olufsen": "2026-12-24T12:24:10.316107+00:00",
-    "Orsted": "2026-12-24T12:24:10.316109+00:00",
-    "Danske Bank": "2026-12-24T12:24:10.316111+00:00",
-    "TSMC": "2026-12-24T12:24:10.316114+00:00",
-    "Foxconn": "2026-12-24T12:24:10.316116+00:00",
-    "ASUS": "2026-12-24T12:24:10.316118+00:00",
-    "Acer": "2026-12-24T12:24:10.316120+00:00",
-    "Pegatron": "2026-12-24T12:24:10.316122+00:00",
-    "MediaTek": "2026-12-24T12:24:10.316124+00:00",
-    "HTC": "2026-12-24T12:24:10.316126+00:00",
-    "Giant": "2026-12-24T12:24:10.316127+00:00",
-    "EVA Air": "2026-12-24T12:24:10.316129+00:00",
-    "Tata": "2026-12-24T12:24:10.316131+00:00",
-    "Reliance": "2026-12-24T12:24:10.316133+00:00",
-    "Infosys": "2026-12-24T12:24:10.316135+00:00",
-    "HCLTech": "2026-12-24T12:24:10.316137+00:00",
-    "Wipro": "2026-12-24T12:24:10.316139+00:00",
-    "Airtel": "2026-12-24T12:24:10.316141+00:00",
-    "SBI": "2026-12-24T12:24:10.316143+00:00",
-    "Adani": "2026-12-24T12:24:10.316146+00:00",
-    "Mahindra": "2026-12-24T12:24:10.316148+00:00",
-    "Inditex": "2026-12-24T12:24:10.316150+00:00",
-    "SEAT": "2026-12-24T12:24:10.316152+00:00",
-    "Iberia": "2026-12-24T12:24:10.316154+00:00",
-    "Telefonica": "2026-12-24T12:24:10.316156+00:00",
-    "Santander": "2026-12-24T12:24:10.316158+00:00",
-    "BBVA": "2026-12-24T12:24:10.316160+00:00",
-    "Mapfre": "2026-12-24T12:24:10.316162+00:00",
-    "Melia Hotels": "2026-12-24T12:24:10.316164+00:00",
-    "DIA": "2026-12-24T12:24:10.316166+00:00",
-    "Nokia": "2026-12-24T12:24:10.316168+00:00",
-    "KONE": "2026-12-24T12:24:10.316170+00:00",
-    "Supercell": "2026-12-24T12:24:10.316172+00:00",
-    "Metso": "2026-12-24T12:24:10.316174+00:00",
-    "Neste": "2026-12-24T12:24:10.316176+00:00",
-    "Marimekko": "2026-12-24T12:24:10.316178+00:00",
-    "Fiskars": "2026-12-24T12:24:10.316180+00:00",
-    "Valio": "2026-12-24T12:24:10.316182+00:00",
-    "Metsa": "2026-12-24T12:24:10.316184+00:00",
-    "IKEA": "2026-12-24T12:24:10.316186+00:00",
-    "Volvo": "2026-12-24T12:24:10.316188+00:00",
-    "H&M": "2026-12-24T12:24:10.316190+00:00",
-    "Ericsson": "2026-12-24T12:24:10.316192+00:00",
-    "Spotify": "2026-12-24T12:24:10.316194+00:00",
-    "Electrolux": "2026-12-24T12:24:10.316196+00:00",
-    "Skanska": "2026-12-24T12:24:10.316198+00:00",
-    "Tetra Pak": "2026-12-24T12:24:10.316200+00:00",
-    "SKF": "2026-12-24T12:24:10.316202+00:00",
-    "Nestle": "2026-12-24T12:24:10.316204+00:00",
-    "Rolex": "2026-12-24T12:24:10.316206+00:00",
-    "Swatch": "2026-12-24T12:24:10.316208+00:00",
-    "Novartis": "2026-12-24T12:24:10.316210+00:00",
-    "Roche": "2026-12-24T12:24:10.316212+00:00",
-    "UBS": "2026-12-24T12:24:10.316214+00:00",
-    "Lindt": "2026-12-24T12:24:10.316216+00:00",
-    "Omega": "2026-12-24T12:24:10.316218+00:00",
-    "Chopard": "2026-12-24T12:24:10.316220+00:00",
-    "Ferrari": "2026-12-24T12:24:10.316222+00:00",
-    "Lamborghini": "2026-12-24T12:24:10.316224+00:00",
-    "Gucci": "2026-12-24T12:24:10.316226+00:00",
-    "Prada": "2026-12-24T12:24:10.316228+00:00",
-    "Versace": "2026-12-24T12:24:10.316231+00:00",
-    "Fiat": "2026-12-24T12:24:10.316235+00:00",
-    "Pirelli": "2026-12-24T12:24:10.316237+00:00",
-    "Lavazza": "2026-12-24T12:24:10.316239+00:00",
-    "Eni": "2026-12-24T12:24:10.316241+00:00",
-    "Philips": "2026-12-24T12:24:10.316243+00:00",
-    "ASML": "2026-12-24T12:24:10.316245+00:00",
-    "ING": "2026-12-24T12:24:10.316247+00:00",
-    "Heineken": "2026-12-24T12:24:10.316250+00:00",
-    "KPN": "2026-12-24T12:24:10.316252+00:00",
-    "NXP": "2026-12-24T12:24:10.316254+00:00",
-    "Ahold Delhaize": "2026-12-24T12:24:10.316256+00:00",
-    "AkzoNobel": "2026-12-24T12:24:10.316258+00:00",
-    "Shell": "2026-12-24T12:24:10.316260+00:00",
-    "Rolls-Royce": "2026-12-24T12:24:10.316263+00:00",
-    "Bentley": "2026-12-24T12:24:10.316265+00:00",
-    "Burberry": "2026-12-24T12:24:10.316267+00:00",
-    "Dyson": "2026-12-24T12:24:10.316269+00:00",
-    "HSBC": "2026-12-24T12:24:10.316271+00:00",
-    "Unilever": "2026-12-24T12:24:10.316273+00:00",
-    "AstraZeneca": "2026-12-24T12:24:10.316276+00:00",
-    "BP": "2026-12-24T12:24:10.316278+00:00",
-    "Vodafone": "2026-12-24T12:24:10.316280+00:00",
-    "Louis Vuitton": "2026-12-24T12:24:10.316282+00:00",
-    "Chanel": "2026-12-24T12:24:10.316284+00:00",
-    "Hermes": "2026-12-24T12:24:10.316287+00:00",
-    "Dior": "2026-12-24T12:24:10.316289+00:00",
-    "L'Oreal": "2026-12-24T12:24:10.316291+00:00",
-    "Renault": "2026-12-24T12:24:10.316294+00:00",
-    "Airbus": "2026-12-24T12:24:10.316296+00:00",
-    "Danone": "2026-12-24T12:24:10.316298+00:00",
-    "EDF": "2026-12-24T12:24:10.316300+00:00",
-    "Samsung": "2026-12-24T12:24:10.316302+00:00",
-    "Hyundai": "2026-12-24T12:24:10.316304+00:00",
-    "LG": "2026-12-24T12:24:10.316306+00:00",
-    "Kia": "2026-12-24T12:24:10.316309+00:00",
-    "SK hynix": "2026-12-24T12:24:10.316311+00:00",
-    "Naver": "2026-12-24T12:24:10.316313+00:00",
-    "CJ": "2026-12-24T12:24:10.316315+00:00",
-    "Lotte": "2026-12-24T12:24:10.316317+00:00",
-    "Kakao": "2026-12-24T12:24:10.316320+00:00",
-    "Mercedes-Benz": "2026-12-24T12:24:10.316322+00:00",
-    "BMW": "2026-12-24T12:24:10.316324+00:00",
-    "Volkswagen": "2026-12-24T12:24:10.316325+00:00",
-    "Porsche": "2026-12-24T12:24:10.316327+00:00",
-    "Adidas": "2026-12-24T12:24:10.316328+00:00",
-    "Bosch": "2026-12-24T12:24:10.316330+00:00",
-    "Siemens": "2026-12-24T12:24:10.316332+00:00",
-    "SAP": "2026-12-24T12:24:10.316333+00:00",
-    "DHL": "2026-12-24T12:24:10.316335+00:00",
-    "Toyota": "2026-12-24T12:24:10.316337+00:00",
-    "Sony": "2026-12-24T12:24:10.316338+00:00",
-    "Nintendo": "2026-12-24T12:24:10.316340+00:00",
-    "Honda": "2026-12-24T12:24:10.316342+00:00",
-    "Canon": "2026-12-24T12:24:10.316343+00:00",
-    "Panasonic": "2026-12-24T12:24:10.316345+00:00",
-    "Uniqlo": "2026-12-24T12:24:10.316347+00:00",
-    "ASICS": "2026-12-24T12:24:10.316348+00:00",
-    "MUFG": "2026-12-24T12:24:10.316350+00:00",
-    "Huawei": "2026-12-24T12:24:10.316352+00:00",
-    "Alibaba": "2026-12-24T12:24:10.316353+00:00",
-    "TikTok": "2026-12-24T12:24:10.316355+00:00",
-    "Tencent": "2026-12-24T12:24:10.316357+00:00",
-    "Xiaomi": "2026-12-24T12:24:10.316358+00:00",
-    "BYD": "2026-12-24T12:24:10.316360+00:00",
-    "Lenovo": "2026-12-24T12:24:10.316361+00:00",
-    "JD.com": "2026-12-24T12:24:10.316363+00:00",
-    "Haier": "2026-12-24T12:24:10.316365+00:00",
-    "Apple": "2026-12-24T12:24:10.316366+00:00",
-    "Google": "2026-12-24T12:24:10.316368+00:00",
-    "Microsoft": "2026-12-24T12:24:10.316369+00:00",
-    "Amazon": "2026-12-24T12:24:10.316371+00:00",
-    "Nike": "2026-12-24T12:24:10.316373+00:00",
-    "Coca-Cola": "2026-12-24T12:24:10.316374+00:00",
-    "McDonald's": "2026-12-24T12:24:10.316376+00:00",
-    "Disney": "2026-12-24T12:24:10.316378+00:00",
-    "Meta": "2026-12-24T12:24:10.316379+00:00"
+    "Saudi Aramco": "2026-12-24T20:45:24.925939+00:00",
+    "SABIC": "2026-12-24T20:45:24.925942+00:00",
+    "stc": "2026-12-24T20:45:24.925945+00:00",
+    "Al Rajhi Bank": "2026-12-24T20:45:24.925947+00:00",
+    "Saudia": "2026-12-24T20:45:24.925948+00:00",
+    "Almarai": "2026-12-24T20:45:24.925950+00:00",
+    "Ma'aden": "2026-12-24T20:45:24.925952+00:00",
+    "ACWA Power": "2026-12-24T20:45:24.925954+00:00",
+    "Roshn": "2026-12-24T20:45:24.925956+00:00",
+    "RBC": "2026-12-24T20:45:24.925957+00:00",
+    "TD Bank": "2026-12-24T20:45:24.925958+00:00",
+    "Scotiabank": "2026-12-24T20:45:24.925960+00:00",
+    "Shopify": "2026-12-24T20:45:24.925962+00:00",
+    "Bombardier": "2026-12-24T20:45:24.925963+00:00",
+    "Cirque du Soleil": "2026-12-24T20:45:24.925965+00:00",
+    "Lululemon": "2026-12-24T20:45:24.925966+00:00",
+    "Canadian Tire": "2026-12-24T20:45:24.925967+00:00",
+    "Tim Hortons": "2026-12-24T20:45:24.925969+00:00",
+    "LEGO": "2026-12-24T20:45:24.925971+00:00",
+    "Novo Nordisk": "2026-12-24T20:45:24.925972+00:00",
+    "Maersk": "2026-12-24T20:45:24.925973+00:00",
+    "Carlsberg": "2026-12-24T20:45:24.925974+00:00",
+    "Arla": "2026-12-24T20:45:24.925977+00:00",
+    "Vestas": "2026-12-24T20:45:24.925978+00:00",
+    "Bang & Olufsen": "2026-12-24T20:45:24.925980+00:00",
+    "Orsted": "2026-12-24T20:45:24.925982+00:00",
+    "Danske Bank": "2026-12-24T20:45:24.925983+00:00",
+    "TSMC": "2026-12-24T20:45:24.925984+00:00",
+    "Foxconn": "2026-12-24T20:45:24.925986+00:00",
+    "ASUS": "2026-12-24T20:45:24.925987+00:00",
+    "Acer": "2026-12-24T20:45:24.925989+00:00",
+    "Pegatron": "2026-12-24T20:45:24.925990+00:00",
+    "MediaTek": "2026-12-24T20:45:24.925991+00:00",
+    "HTC": "2026-12-24T20:45:24.925993+00:00",
+    "Giant": "2026-12-24T20:45:24.925994+00:00",
+    "EVA Air": "2026-12-24T20:45:24.925996+00:00",
+    "Tata": "2026-12-24T20:45:24.925997+00:00",
+    "Reliance": "2026-12-24T20:45:24.925999+00:00",
+    "Infosys": "2026-12-24T20:45:24.926000+00:00",
+    "HCLTech": "2026-12-24T20:45:24.926002+00:00",
+    "Wipro": "2026-12-24T20:45:24.926003+00:00",
+    "Airtel": "2026-12-24T20:45:24.926004+00:00",
+    "SBI": "2026-12-24T20:45:24.926005+00:00",
+    "Adani": "2026-12-24T20:45:24.926008+00:00",
+    "Mahindra": "2026-12-24T20:45:24.926009+00:00",
+    "Inditex": "2026-12-24T20:45:24.926010+00:00",
+    "SEAT": "2026-12-24T20:45:24.926012+00:00",
+    "Iberia": "2026-12-24T20:45:24.926013+00:00",
+    "Telefonica": "2026-12-24T20:45:24.926015+00:00",
+    "Santander": "2026-12-24T20:45:24.926016+00:00",
+    "BBVA": "2026-12-24T20:45:24.926017+00:00",
+    "Mapfre": "2026-12-24T20:45:24.926018+00:00",
+    "Melia Hotels": "2026-12-24T20:45:24.926020+00:00",
+    "DIA": "2026-12-24T20:45:24.926021+00:00",
+    "Nokia": "2026-12-24T20:45:24.926023+00:00",
+    "KONE": "2026-12-24T20:45:24.926024+00:00",
+    "Supercell": "2026-12-24T20:45:24.926025+00:00",
+    "Metso": "2026-12-24T20:45:24.926027+00:00",
+    "Neste": "2026-12-24T20:45:24.926028+00:00",
+    "Marimekko": "2026-12-24T20:45:24.926029+00:00",
+    "Fiskars": "2026-12-24T20:45:24.926030+00:00",
+    "Valio": "2026-12-24T20:45:24.926032+00:00",
+    "Metsa": "2026-12-24T20:45:24.926033+00:00",
+    "IKEA": "2026-12-24T20:45:24.926034+00:00",
+    "Volvo": "2026-12-24T20:45:24.926035+00:00",
+    "H&M": "2026-12-24T20:45:24.926037+00:00",
+    "Ericsson": "2026-12-24T20:45:24.926038+00:00",
+    "Spotify": "2026-12-24T20:45:24.926039+00:00",
+    "Electrolux": "2026-12-24T20:45:24.926041+00:00",
+    "Skanska": "2026-12-24T20:45:24.926042+00:00",
+    "Tetra Pak": "2026-12-24T20:45:24.926044+00:00",
+    "SKF": "2026-12-24T20:45:24.926045+00:00",
+    "Nestle": "2026-12-24T20:45:24.926046+00:00",
+    "Rolex": "2026-12-24T20:45:24.926048+00:00",
+    "Swatch": "2026-12-24T20:45:24.926049+00:00",
+    "Novartis": "2026-12-24T20:45:24.926050+00:00",
+    "Roche": "2026-12-24T20:45:24.926051+00:00",
+    "UBS": "2026-12-24T20:45:24.926053+00:00",
+    "Lindt": "2026-12-24T20:45:24.926054+00:00",
+    "Omega": "2026-12-24T20:45:24.926055+00:00",
+    "Chopard": "2026-12-24T20:45:24.926057+00:00",
+    "Ferrari": "2026-12-24T20:45:24.926058+00:00",
+    "Lamborghini": "2026-12-24T20:45:24.926060+00:00",
+    "Gucci": "2026-12-24T20:45:24.926061+00:00",
+    "Prada": "2026-12-24T20:45:24.926062+00:00",
+    "Versace": "2026-12-24T20:45:24.926064+00:00",
+    "Fiat": "2026-12-24T20:45:24.926067+00:00",
+    "Pirelli": "2026-12-24T20:45:24.926068+00:00",
+    "Lavazza": "2026-12-24T20:45:24.926070+00:00",
+    "Eni": "2026-12-24T20:45:24.926071+00:00",
+    "Philips": "2026-12-24T20:45:24.926073+00:00",
+    "ASML": "2026-12-24T20:45:24.926074+00:00",
+    "ING": "2026-12-24T20:45:24.926075+00:00",
+    "Heineken": "2026-12-24T20:45:24.926077+00:00",
+    "KPN": "2026-12-24T20:45:24.926078+00:00",
+    "NXP": "2026-12-24T20:45:24.926080+00:00",
+    "Ahold Delhaize": "2026-12-24T20:45:24.926081+00:00",
+    "AkzoNobel": "2026-12-24T20:45:24.926082+00:00",
+    "Shell": "2026-12-24T20:45:24.926083+00:00",
+    "Rolls-Royce": "2026-12-24T20:45:24.926085+00:00",
+    "Bentley": "2026-12-24T20:45:24.926086+00:00",
+    "Burberry": "2026-12-24T20:45:24.926087+00:00",
+    "Dyson": "2026-12-24T20:45:24.926089+00:00",
+    "HSBC": "2026-12-24T20:45:24.926090+00:00",
+    "Unilever": "2026-12-24T20:45:24.926091+00:00",
+    "AstraZeneca": "2026-12-24T20:45:24.926093+00:00",
+    "BP": "2026-12-24T20:45:24.926094+00:00",
+    "Vodafone": "2026-12-24T20:45:24.926095+00:00",
+    "Louis Vuitton": "2026-12-24T20:45:24.926097+00:00",
+    "Chanel": "2026-12-24T20:45:24.926098+00:00",
+    "Hermes": "2026-12-24T20:45:24.926099+00:00",
+    "Dior": "2026-12-24T20:45:24.926101+00:00",
+    "L'Oreal": "2026-12-24T20:45:24.926102+00:00",
+    "Renault": "2026-12-24T20:45:24.926103+00:00",
+    "Airbus": "2026-12-24T20:45:24.926105+00:00",
+    "Danone": "2026-12-24T20:45:24.926106+00:00",
+    "EDF": "2026-12-24T20:45:24.926108+00:00",
+    "Samsung": "2026-12-24T20:45:24.926109+00:00",
+    "Hyundai": "2026-12-24T20:45:24.926110+00:00",
+    "LG": "2026-12-24T20:45:24.926111+00:00",
+    "Kia": "2026-12-24T20:45:24.926113+00:00",
+    "SK hynix": "2026-12-24T20:45:24.926114+00:00",
+    "Naver": "2026-12-24T20:45:24.926116+00:00",
+    "CJ": "2026-12-24T20:45:24.926117+00:00",
+    "Lotte": "2026-12-24T20:45:24.926118+00:00",
+    "Kakao": "2026-12-24T20:45:24.926120+00:00",
+    "Mercedes-Benz": "2026-12-24T20:45:24.926121+00:00",
+    "BMW": "2026-12-24T20:45:24.926122+00:00",
+    "Volkswagen": "2026-12-24T20:45:24.926124+00:00",
+    "Porsche": "2026-12-24T20:45:24.926125+00:00",
+    "Adidas": "2026-12-24T20:45:24.926126+00:00",
+    "Bosch": "2026-12-24T20:45:24.926128+00:00",
+    "Siemens": "2026-12-24T20:45:24.926129+00:00",
+    "SAP": "2026-12-24T20:45:24.926130+00:00",
+    "DHL": "2026-12-24T20:45:24.926131+00:00",
+    "Toyota": "2026-12-24T20:45:24.926133+00:00",
+    "Sony": "2026-12-24T20:45:24.926134+00:00",
+    "Nintendo": "2026-12-24T20:45:24.926135+00:00",
+    "Honda": "2026-12-24T20:45:24.926137+00:00",
+    "Canon": "2026-12-24T20:45:24.926138+00:00",
+    "Panasonic": "2026-12-24T20:45:24.926140+00:00",
+    "Uniqlo": "2026-12-24T20:45:24.926141+00:00",
+    "ASICS": "2026-12-24T20:45:24.926143+00:00",
+    "MUFG": "2026-12-24T20:45:24.926144+00:00",
+    "Huawei": "2026-12-24T20:45:24.926145+00:00",
+    "Alibaba": "2026-12-24T20:45:24.926147+00:00",
+    "TikTok": "2026-12-24T20:45:24.926148+00:00",
+    "Tencent": "2026-12-24T20:45:24.926149+00:00",
+    "Xiaomi": "2026-12-24T20:45:24.926150+00:00",
+    "BYD": "2026-12-24T20:45:24.926152+00:00",
+    "Lenovo": "2026-12-24T20:45:24.926153+00:00",
+    "JD.com": "2026-12-24T20:45:24.926155+00:00",
+    "Haier": "2026-12-24T20:45:24.926156+00:00",
+    "Apple": "2026-12-24T20:45:24.926157+00:00",
+    "Google": "2026-12-24T20:45:24.926158+00:00",
+    "Microsoft": "2026-12-24T20:45:24.926159+00:00",
+    "Amazon": "2026-12-24T20:45:24.926160+00:00",
+    "Nike": "2026-12-24T20:45:24.926162+00:00",
+    "Coca-Cola": "2026-12-24T20:45:24.926163+00:00",
+    "McDonald's": "2026-12-24T20:45:24.926164+00:00",
+    "Disney": "2026-12-24T20:45:24.926166+00:00",
+    "Meta": "2026-12-24T20:45:24.926167+00:00"
   }
 }
