@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "fetched_at": "2026-12-24T20:45:25.013845+00:00",
+  "fetched_at": "2026-12-25T12:09:20.045908+00:00",
   "job_count": 174,
   "qualified_count": 7,
-  "new_count": 119,
+  "new_count": 7,
   "sources": [
     {
       "name": "Remotive",
@@ -89,8 +89,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-technical-customer-support-engineer-emea-4638281643",
@@ -147,8 +147,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-msp-technical-support-specialist-3009611758",
@@ -207,8 +207,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "360dialog-support-specialist-emea-2026-12",
@@ -270,7 +270,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -327,8 +327,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-senior-systems-administrator",
@@ -381,7 +381,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-17T11:41:30.213545+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -439,8 +439,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "bamboo-works-customer-support-fintech-crypto-2026-12",
@@ -515,7 +515,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -584,7 +584,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -643,8 +643,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-technical-support-engineer-remote-mena",
@@ -705,8 +705,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-support-specialist",
@@ -764,8 +764,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-customer-onboarding-specialist-emea",
@@ -823,8 +823,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-it-service-desk-support",
@@ -882,8 +882,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-technical-support-representative-emea",
@@ -941,8 +941,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -999,8 +999,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "boosta-brainer-support-agent-freelance",
@@ -1060,7 +1060,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -1118,7 +1118,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -1188,7 +1188,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -1245,8 +1245,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-technical-support-specialist-chromatography-gc-lc-emea",
@@ -1303,8 +1303,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-technical-support-engineer-iii",
@@ -1361,8 +1361,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-regional-customer-support-agent",
@@ -1418,8 +1418,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-5000283101",
@@ -1478,7 +1478,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -1537,7 +1537,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-23T12:16:13.049064+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -1597,7 +1597,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-21T12:57:24.692353+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -1656,8 +1656,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-salesforce-support-engineer-bau",
@@ -1715,8 +1715,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-senior-customer-support-engineer-emea-remote-3117024698",
@@ -1772,8 +1772,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-carrot-it-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -1828,7 +1828,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -1884,8 +1884,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-telecommunications-customer-support-specialist",
@@ -1940,8 +1940,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-it-support-remote",
@@ -1996,8 +1996,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-l1-l2-technical-support-officer",
@@ -2053,8 +2053,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-ashby-8999613e-cbca-4a00-9516-09681a46749e",
@@ -2109,7 +2109,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -2171,8 +2171,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-manara-technical-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -2232,8 +2232,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-5017380101",
@@ -2290,8 +2290,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8473395",
@@ -2350,8 +2350,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-ping-identity-technical-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
@@ -2407,8 +2407,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-internal-support-engineer",
@@ -2463,8 +2463,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-170935",
@@ -2523,8 +2523,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-elation-health-director-customer-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -2581,7 +2581,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-12T20:43:08.540178+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -2642,7 +2642,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -2696,7 +2696,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -2750,7 +2750,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -2804,7 +2804,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -2861,8 +2861,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-170560",
@@ -2922,8 +2922,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-ashby-5d09daeb-2d7e-42de-9151-81a1341195c4",
@@ -2978,8 +2978,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-170954",
@@ -3040,8 +3040,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-170506",
@@ -3102,8 +3102,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-163621",
@@ -3164,8 +3164,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-170417",
@@ -3224,7 +3224,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-22T12:39:56.202700+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -3282,8 +3282,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-technical-support-representative-french-x5",
@@ -3341,8 +3341,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-ping-identity-principal-technical-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
@@ -3399,8 +3399,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8346064",
@@ -3458,7 +3458,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -3517,7 +3517,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -3570,8 +3570,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-devops",
@@ -3624,8 +3624,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-171146",
@@ -3685,8 +3685,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "remotive-2091220",
@@ -3745,7 +3745,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-18T11:14:57.164910+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -3802,8 +3802,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-ping-identity-contract-support-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
@@ -3860,8 +3860,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-microsoft-d365-f-o-support-analyst-fr-en",
@@ -3917,8 +3917,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-swedish-speaking-euro-1-500-per-month-customer-support-advocates",
@@ -3974,8 +3974,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8350017",
@@ -4032,7 +4032,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -4089,8 +4089,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-it-service-desk-analyst-remote-german-french",
@@ -4145,8 +4145,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-service-desk-agent-german-speaking",
@@ -4201,8 +4201,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-170352",
@@ -4261,7 +4261,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-22T12:39:56.202700+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -4321,8 +4321,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "remotive-2091171",
@@ -4380,7 +4380,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -4440,8 +4440,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-volkswagen-ag-middle-contact-center-agent-roadside-assistance?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -4499,8 +4499,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8709925002",
@@ -4555,7 +4555,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -4617,8 +4617,67 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-23T12:16:13.049064+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
+    },
+    {
+      "id": "jobicy-171334",
+      "title": "Technical Onboarding Specialist (Night Shift)",
+      "company": "Nextiva",
+      "location": "Ukraine",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-25T01:12:39+00:00",
+      "url": "https://jobicy.com/jobs/171334-technical-onboarding-specialist-night-shift-3",
+      "source": "Jobicy",
+      "source_home": "https://jobicy.com/remote-jobs",
+      "source_id": "171334",
+      "description_excerpt": "Build what's NEXT. At Nextiva , we're focused on one mission: delivering better business outcomes at the moment of customer interaction. Our AI-native operating system, NEXT , brings conversations, people, and AI together to transform how businesses connect and grow. We move fast, take ownership of delivering results, and stay curious about what's possible. AI is part of how we work, helping us solve problems faster and create better experiences for our customers. Here, you'll work alongside pe",
+      "tags": [
+        "Technical Support",
+        "Full-Time",
+        "Any"
+      ],
+      "eligibility_evidence": "Location is restricted to “Ukraine”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "other",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 13,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: technical support, kyc / aml."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "technical support",
+          "kyc / aml"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": true
     },
     {
       "id": "we-work-remotely-crowdstrike-technical-support-engineer-windows-os-remote-gbr?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -4675,8 +4734,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8501912",
@@ -4733,8 +4792,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-5083071101",
@@ -4791,8 +4850,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-156000",
@@ -4850,126 +4909,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
-    },
-    {
-      "id": "jobicy-170148",
-      "title": "Advanced Support Specialist RMS",
-      "company": "Cloudbeds",
-      "location": "LATAM",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-20T09:17:21+00:00",
-      "url": "https://jobicy.com/jobs/170148-advanced-support-specialist-rms",
-      "source": "Jobicy",
-      "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "170148",
-      "description_excerpt": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powe",
-      "tags": [
-        "Technical Support",
-        "Full-Time",
-        "Any"
-      ],
-      "eligibility_evidence": "Location is restricted to “LATAM”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "customer_support",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 13,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: customer support, technical support."
-        ],
-        "weaknesses": [
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "customer support",
-          "technical support"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
-    },
-    {
-      "id": "jobicy-170122",
-      "title": "Advanced Support Specialist - Integrations",
-      "company": "Cloudbeds",
-      "location": "Czechia, Greece, Ireland, Poland, Portugal, Romania, UK",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-20T09:13:40+00:00",
-      "url": "https://jobicy.com/jobs/170122-advanced-support-specialist-integrations",
-      "source": "Jobicy",
-      "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "170122",
-      "description_excerpt": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powe",
-      "tags": [
-        "Technical Support",
-        "Full-Time",
-        "Any"
-      ],
-      "eligibility_evidence": "Location is restricted to “Czechia, Greece, Ireland, Poland, Portugal, Romania, UK”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "customer_support",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 13,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: customer support, technical support."
-        ],
-        "weaknesses": [
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "customer support",
-          "technical support"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8432019",
@@ -5026,8 +4967,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -5084,8 +5025,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-chenega-advanced-solutions-and-intelligence-services-llc-help-desk-technician-tier-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -5142,8 +5083,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8054055",
@@ -5200,8 +5141,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-dropbox-senior-atlassian-cloud-engineer-jira-service-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
@@ -5257,8 +5198,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-custom-data-processing-sr-retail-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -5315,8 +5256,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-core-support-expert-french-x5",
@@ -5372,8 +5313,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8402367",
@@ -5430,8 +5371,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-170188",
@@ -5490,8 +5431,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-ashby-c061444f-2053-4967-aeff-4b11f4a88713",
@@ -5549,7 +5490,122 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
+    },
+    {
+      "id": "jobicy-171364",
+      "title": "Support Engineer - EMEA - FTC",
+      "company": "Kinsta",
+      "location": "Czechia",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-25T03:12:48+00:00",
+      "url": "https://jobicy.com/jobs/171364-support-engineer-emea-ftc",
+      "source": "Jobicy",
+      "source_home": "https://jobicy.com/remote-jobs",
+      "source_id": "171364",
+      "description_excerpt": "Kinsta is one of the top providers of managed hosting for WordPress, with a growing club of 230,000+ businesses including startups, universities, and Fortune 500 firms. We’re motivated by excellent quality and proud to have received a 97% satisfaction rating from our customers. That's because, to us, each day is a chance to grow . As a team, we continuously inspire each other to learn new and better ways to make an impact. We own our jobs proudly - our leaders don't hold our hands, but they're",
+      "tags": [
+        "Technical Support",
+        "Contract",
+        "Any"
+      ],
+      "eligibility_evidence": "Location is restricted to “Czechia”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "it_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 9,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: technical support."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "technical support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": true
+    },
+    {
+      "id": "we-work-remotely-ao-platinum-agency-launch-your-remote-career-entry-level-customer-service-representative-we?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "title": "Launch Your Remote Career – Entry Level Customer Service Representative | We Train You",
+      "company": "AO Platinum Agency",
+      "location": "USA Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-25T00:20:25+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/ao-platinum-agency-launch-your-remote-career-entry-level-customer-service-representative-we?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "source": "We Work Remotely",
+      "source_home": "https://weworkremotely.com",
+      "source_id": "ao-platinum-agency-launch-your-remote-career-entry-level-customer-service-representative-we?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "description_excerpt": "Headquarters: Build a Career Around Your Life – Not the Other Way Around Position: Remote Customer Service Representative – Entry Level Company: Globe Life AO Work Type: Full-Time / Part-Time (You Choose) Location: Work from Anywhere in the U.S. Income Potential: $60,000 to $150,000+ per year | Full Training Provided | No Experience Needed Redefine What a Career Looks Like What if your career could align with your lifestyle instead of forcing you into a 9-to-5 mold? At Globe Life AO , we’re giv",
+      "tags": [
+        "Customer Support",
+        "Full-Time"
+      ],
+      "eligibility_evidence": "Location is restricted to “USA Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "customer_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 9,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": true
     },
     {
@@ -5607,8 +5663,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "remote-ok-1139465",
@@ -5674,8 +5730,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-worldvia-customer-support-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -5731,8 +5787,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-170152",
@@ -5789,8 +5845,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-ashby-14a394e1-2325-4a8d-9506-e109ed8d0902",
@@ -5846,8 +5902,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-pinpoint-customer-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -5903,8 +5959,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
@@ -5957,8 +6013,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-disabled-veteran-solutions-customer-service-agent-fully-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -6014,8 +6070,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-henry-schein-one-support-technician-v?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -6071,8 +6127,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-keeper-security-senior-devops-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
@@ -6125,8 +6181,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-anovia-platform-operations-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -6184,8 +6240,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-cypress-global-services-inc-customer-support-rep-csr-us-night-shift-work-from-home?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -6241,8 +6297,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8950794002",
@@ -6297,8 +6353,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8949468002",
@@ -6353,65 +6409,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
-    },
-    {
-      "id": "jobicy-150748",
-      "title": "IT Administrator",
-      "company": "Kalshi",
-      "location": "USA",
-      "salary_text": "$ 80000 - $ 90000 yearly",
-      "salary_monthly_usd": 6666.67,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-18T02:28:30+00:00",
-      "url": "https://jobicy.com/jobs/150748-it-administrator",
-      "source": "Jobicy",
-      "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "150748",
-      "description_excerpt": "Kalshi is defining a new category Kalshi has defined a new category: prediction markets. Kalshi allows people to trade on the outcome of any events and turn any question about the future into a financial asset. Kalshi fought for years and legalized prediction markets in the US for the first time in history. Kalshi is currently the fastest growing financial market in America, and has thousands of markets across politics, economics, financials, weather, tech, AI, culture and more. We believe pred",
-      "tags": [
-        "DevOps & Infrastructure",
-        "Full-Time",
-        "Any"
-      ],
-      "eligibility_evidence": "Location is restricted to “USA”, which does not include Egypt.",
-      "salary_range_monthly_usd": {
-        "min": 6666.67,
-        "max": 7500.0
-      },
-      "salary_assumption": "Annual salary ÷ 12.",
-      "field": "it_support",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": true
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible."
-        ]
-      },
-      "match": {
-        "score": 7,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Published pay ≈ $6,667/month."
-        ],
-        "weaknesses": [
-          "Not open to Egypt-based candidates."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-cx-associate-german-voice-1228528000",
@@ -6471,8 +6470,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-ashby-2cbe185d-e8d7-47f9-9a1a-5314470ef4f5",
@@ -6527,7 +6526,65 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
+    },
+    {
+      "id": "we-work-remotely-prestige-veteran-medical-consulting-client-relations-support-coordinator-crsc-temp-to-permanent?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "title": "Client Relations Support Coordinator (CRSC) - Temp-to-Permanent",
+      "company": "Prestige Veteran Medical Consulting",
+      "location": "USA Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-25T08:00:24+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/prestige-veteran-medical-consulting-client-relations-support-coordinator-crsc-temp-to-permanent?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "source": "We Work Remotely",
+      "source_home": "https://weworkremotely.com",
+      "source_id": "prestige-veteran-medical-consulting-client-relations-support-coordinator-crsc-temp-to-permanent?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "description_excerpt": "Headquarters: URL: https://prestigeveteranmctx.com/ This is a remote position. Client Relations Support Coordinator (CRSC): Temp-to-Permanent Prestige Veteran Medical Consulting Remote: Texas residents only Department: Client Relations Reports to: Client Relations Supervisor Employment: Temp-to-permanent, part-time (exactly 32 paid hours weekly), hourly, non-exempt Pay: $15.50–$17.00 per hour , paid bi-weekly Please read before applying This is a role for independent, experienced remote workers",
+      "tags": [
+        "Customer Support",
+        "Full-Time"
+      ],
+      "eligibility_evidence": "Location is restricted to “USA Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "customer_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 5,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support, reporting."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support",
+          "reporting"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": true
     },
     {
@@ -6586,7 +6643,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-23T12:16:13.049064+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -6640,7 +6697,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -6694,7 +6751,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -6748,7 +6805,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-17T11:41:30.213545+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -6802,7 +6859,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -6856,7 +6913,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -6910,7 +6967,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -6964,7 +7021,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -7018,7 +7075,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -7072,7 +7129,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -7126,7 +7183,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -7180,7 +7237,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -7233,7 +7290,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T22:29:17.536115+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -7289,7 +7346,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -7347,7 +7404,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T12:24:10.407569+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -7403,8 +7460,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-170842",
@@ -7463,8 +7520,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-infocision-management-corporation-work-at-home-call-center-representative-alabama-only?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -7520,8 +7577,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-partners-behavioral-health-management-access-member-services-specialist-remote-nc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -7577,45 +7634,43 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
-      "id": "jobicy-171216",
-      "title": "Senior Platform Operations Coordinator, Ads Marketplace",
-      "company": "Life360",
-      "location": "USA",
-      "salary_text": "$ 76500 - $ 100000 yearly",
-      "salary_monthly_usd": 6375.0,
+      "id": "jobicy-171403",
+      "title": "Trust & Safety Policy - User Rights Policy Senior Specialist (IE)",
+      "company": "Reddit",
+      "location": "Ireland",
+      "salary_text": "",
+      "salary_monthly_usd": null,
       "work": "Fully remote",
       "eligibility": "Not eligible",
-      "published_at": "2026-12-24T15:11:16+00:00",
-      "url": "https://jobicy.com/jobs/171216-senior-platform-operations-coordinator-ads-marketplace",
+      "published_at": "2026-12-25T05:13:14+00:00",
+      "url": "https://jobicy.com/jobs/171403-trust-safety-policy-user-rights-policy-senior-specialist-ie",
       "source": "Jobicy",
       "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "171216",
-      "description_excerpt": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver reports, and crash detection with emergency dispatch. Life360 serves approximately 107.7 million monthly active users (MAU), as of September 30, 2026, across more than 180 countries. Life360 delivers p",
+      "source_id": "171403",
+      "description_excerpt": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . Reddit is seeking an experienced, detail-ori",
       "tags": [
-        "Marketing & Sales",
-        "Full-Time",
-        "Director"
+        "Legal & Compliance",
+        "Contract",
+        "Senior"
       ],
-      "eligibility_evidence": "Location is restricted to “USA”, which does not include Egypt.",
-      "salary_range_monthly_usd": {
-        "min": 6375.0,
-        "max": 8333.33
-      },
-      "salary_assumption": "Annual salary ÷ 12.",
-      "field": "cloud_support",
+      "eligibility_evidence": "Location is restricted to “Ireland”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "other",
       "qualification": {
         "qualified": false,
         "checks": {
           "fully_remote": true,
           "egypt_eligible": false,
-          "salary_ok": true
+          "salary_ok": false
         },
         "reasons": [
-          "Egypt eligibility: Not eligible."
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
         ]
       },
       "match": {
@@ -7623,22 +7678,75 @@
         "decision": "Weak Match",
         "other_language": null,
         "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: reporting.",
-          "Published pay ≈ $6,375/month."
+          "Job title matches a target role family."
         ],
         "weaknesses": [
-          "Senior cloud / DevOps level; your cloud experience is junior.",
-          "Not open to Egypt-based candidates."
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
         ],
         "missing_skills": [],
-        "matched_skills": [
-          "reporting"
-        ]
+        "matched_skills": []
       },
       "listing_status": "open",
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "first_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": true
+    },
+    {
+      "id": "jobicy-171400",
+      "title": "Operations Analyst",
+      "company": "Caylent",
+      "location": "Argentina",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-25T05:13:09+00:00",
+      "url": "https://jobicy.com/jobs/171400-operations-analyst-5",
+      "source": "Jobicy",
+      "source_home": "https://jobicy.com/remote-jobs",
+      "source_id": "171400",
+      "description_excerpt": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s Claude platform to help customers modernize their technology, build intelligent products, and move AI from experimentation into production. Our capabilities span generative and agentic AI, cloud migr",
+      "tags": [
+        "Product & Operations",
+        "Full-Time",
+        "Any"
+      ],
+      "eligibility_evidence": "Location is restricted to “Argentina”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "other",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [
+          "AWS"
+        ],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": true
     },
     {
@@ -7698,8 +7806,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-171202",
@@ -7756,124 +7864,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
-    },
-    {
-      "id": "jobicy-171170",
-      "title": "Senior Data Analyst",
-      "company": "ShopFully",
-      "location": "Italy",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-24T13:10:54+00:00",
-      "url": "https://jobicy.com/jobs/171170-senior-data-analyst-8",
-      "source": "Jobicy",
-      "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "171170",
-      "description_excerpt": "We are the platform turning browsing into shopping . We connect 200 million shoppers with deals they love while boosting local sales for hundreds of top retailers and brands. We help consumers save time and money while making smart shopping decisions, and we support retailers and brands in engaging customers from online research to in-store purchases. In 2024, Shopfully joined forces with the North American company Flipp , creating a global leader in the sector. Together, we reach 400 million h",
-      "tags": [
-        "Data Science & Analytics",
-        "Full-Time",
-        "Senior"
-      ],
-      "eligibility_evidence": "Location is restricted to “Italy”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "other",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family."
-        ],
-        "weaknesses": [
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
-    },
-    {
-      "id": "jobicy-171135",
-      "title": "BSA/AML Officer",
-      "company": "Polygon Labs",
-      "location": "USA",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-24T10:11:11+00:00",
-      "url": "https://jobicy.com/jobs/171135-bsa-aml-officer",
-      "source": "Jobicy",
-      "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "171135",
-      "description_excerpt": "About Polygon Labs Polygon Labs is a global blockchain payments company building and operating infrastructure to move money instantly, reliably, and at internet scale, with the mission to move all money onchain. It is building the Polygon Open Money Stack, an open and integrated stack of services and technologies to instantly and reliably move money anywhere, and put it to work. Its infrastructure has facilitated trillions of dollars in onchain value transfer and supported millions of transacti",
-      "tags": [
-        "Legal & Compliance",
-        "Full-Time",
-        "Director"
-      ],
-      "eligibility_evidence": "Location is restricted to “USA”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "other",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Skills in listing that match your CV: fintech, crypto, kyc / aml.",
-          "FinTech / trading / crypto / payments sector matches your 8+ years."
-        ],
-        "weaknesses": [
-          "Job title is outside the target role families.",
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "fintech",
-          "crypto",
-          "kyc / aml"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-171090",
@@ -7930,7 +7922,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T12:24:10.407569+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -7987,8 +7979,61 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-22T12:39:56.202700+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
+    },
+    {
+      "id": "remote-ok-1139501",
+      "title": "Order Operations Analyst",
+      "company": "Juniper Square",
+      "location": "US Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-24T04:20:21+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1139501",
+      "description_excerpt": "About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. Weâre the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, weâve built the scale to match o",
+      "tags": [
+        "other"
+      ],
+      "eligibility_evidence": "Location is restricted to “US Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "other",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": true
     },
     {
       "id": "we-work-remotely-fortuity-bilingual-customer-service-representative-english-spanish-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -8045,8 +8090,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "remote-ok-1139475",
@@ -8098,8 +8143,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "remote-ok-1139467",
@@ -8151,8 +8196,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-170829",
@@ -8210,8 +8255,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "remote-ok-1139429",
@@ -8269,7 +8314,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T12:24:10.407569+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -8327,7 +8372,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-22T12:39:56.202700+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -8382,7 +8427,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-22T12:39:56.202700+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -8441,8 +8486,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "remote-ok-1139395",
@@ -8494,8 +8539,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "remote-ok-1139382",
@@ -8549,7 +8594,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-23T12:16:13.049064+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -8607,8 +8652,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-163493",
@@ -8662,7 +8707,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-21T12:57:24.692353+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -8721,7 +8766,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-21T12:57:24.692353+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -8782,7 +8827,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-21T12:57:24.692353+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -8839,8 +8884,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-153466",
@@ -8897,65 +8942,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
-    },
-    {
-      "id": "jobicy-162995",
-      "title": "Principal Consultant (DevOps)",
-      "company": "Xebia",
-      "location": "USA",
-      "salary_text": "$ 152131 - $ 152131 yearly",
-      "salary_monthly_usd": 12677.58,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-18T02:30:56+00:00",
-      "url": "https://jobicy.com/jobs/162995-principal-consultant-devops",
-      "source": "Jobicy",
-      "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "162995",
-      "description_excerpt": "Xebia is a pioneering Software Engineering and IT consultancy company, transforming and executing at the intersection of Domain and Technology to create digital leaders for our people, clients, partners, and communities. With over 20 years of experience, we help the world’s top 250 companies and category leaders overcome digital challenges, embrace innovation, adopt new technology, and implement new business models. In addition to high-quality consulting, we also provide offshoring and nearshor",
-      "tags": [
-        "DevOps & Infrastructure",
-        "Full-Time",
-        "Senior"
-      ],
-      "eligibility_evidence": "Location is restricted to “USA”, which does not include Egypt.",
-      "salary_range_monthly_usd": {
-        "min": 12677.58,
-        "max": 12677.58
-      },
-      "salary_assumption": "Annual salary ÷ 12.",
-      "field": "cloud_support",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": true
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Published pay ≈ $12,678/month."
-        ],
-        "weaknesses": [
-          "Seniority (director / architect / lead) is above the profile.",
-          "Not open to Egypt-based candidates."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-18T11:14:57.164910+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -9009,8 +8996,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-appgate-cybersecurity-inc-cloud-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
@@ -9066,8 +9053,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-valsoft-corporation-it-operations-security-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
@@ -9122,8 +9109,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-intermedia-devops-engineer-aws?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
@@ -9178,8 +9165,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-intermedia-sr-devops-engineer-2-unite-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
@@ -9233,8 +9220,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-docker-contract-part-time-finance-data-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
@@ -9289,8 +9276,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-8324476",
@@ -9343,7 +9330,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -9403,8 +9390,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-metamask-senior-systems-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
@@ -9457,8 +9444,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-3821346",
@@ -9513,8 +9500,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-ashby-b3f21933-4009-4454-899a-8e8a17f7ddfb",
@@ -9567,7 +9554,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -9623,8 +9610,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-ashby-25e52edb-3d1a-43ab-a6d1-ad2a36f0c8ee",
@@ -9680,7 +9667,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-12T20:43:08.540178+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -9735,7 +9722,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "is_new": false
     },
     {
@@ -9792,8 +9779,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-5370815",
@@ -9848,8 +9835,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-6010955",
@@ -9905,8 +9892,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-5151903",
@@ -9961,8 +9948,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-6076942",
@@ -10017,8 +10004,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     },
     {
       "id": "ats-greenhouse-7965671",
@@ -10073,8 +10060,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-25T12:09:20.045908+00:00",
+      "is_new": false
     }
   ]
 }
