@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-25T12:09:20.045908+00:00",
+  "fetched_at": "2026-12-26T11:41:33.061241+00:00",
   "note": "Check the shared application ledger before applying: one application per job, whatever the CV.",
-  "count": 34,
+  "count": 32,
   "by_field": {
-    "it_support": 22,
+    "it_support": 20,
     "customer_support": 12,
     "cloud_support": 0
   },
@@ -183,27 +183,6 @@
       "qualified": false,
       "match_score": 66,
       "missing_skills": []
-    },
-    {
-      "id": "himalayas-technical-support-engineer-remote-mena",
-      "title": "Technical Support Engineer | [Remote | MENA]",
-      "company": "MoneyHash",
-      "field": "it_support",
-      "location": "Egypt and 147 other countries",
-      "url": "https://himalayas.app/companies/moneyhash/jobs/technical-support-engineer-remote-mena?utm_source=api",
-      "source": "Himalayas",
-      "published_at": "2026-12-04T17:01:13+00:00",
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": false,
-      "eligibility": "Egypt accepted",
-      "eligibility_evidence": "Location names Egypt: “Egypt and 147 other countries”.",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "qualified": false,
-      "match_score": 63,
-      "missing_skills": [
-        "API / REST debugging"
-      ]
     },
     {
       "id": "himalayas-support-specialist",
@@ -451,25 +430,6 @@
       "eligibility_evidence": "Listing says remote but does not state which countries are eligible.",
       "salary_text": "pay range of this position for applicants based within the United States is US$33.69/hr to US$52",
       "salary_monthly_usd": 5839.6,
-      "qualified": false,
-      "match_score": 48,
-      "missing_skills": []
-    },
-    {
-      "id": "jobicy-163453",
-      "title": "Developer Support Engineer",
-      "company": "RevenueCat",
-      "field": "it_support",
-      "location": "APAC, EMEA, LATAM, Canada, USA",
-      "url": "https://jobicy.com/jobs/163453-developer-support-engineer-2",
-      "source": "Jobicy",
-      "published_at": "2026-12-21T01:09:21+00:00",
-      "first_seen_at": "2026-12-21T12:57:24.692353+00:00",
-      "is_new": false,
-      "eligibility": "Unverified",
-      "eligibility_evidence": "Region “APAC, EMEA, LATAM, Canada, USA” may include Egypt; confirm with the employer.",
-      "salary_text": "$ 118000 - $ 118000 yearly",
-      "salary_monthly_usd": 9833.33,
       "qualified": false,
       "match_score": 48,
       "missing_skills": []
