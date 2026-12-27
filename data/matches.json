@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-26T11:41:33.061241+00:00",
+  "fetched_at": "2026-12-27T11:49:17.690341+00:00",
   "note": "Check the shared application ledger before applying: one application per job, whatever the CV.",
   "count": 32,
   "by_field": {
-    "it_support": 20,
-    "customer_support": 12,
+    "it_support": 21,
+    "customer_support": 11,
     "cloud_support": 0
   },
   "jobs": [
@@ -185,23 +185,25 @@
       "missing_skills": []
     },
     {
-      "id": "himalayas-support-specialist",
-      "title": "Support Specialist",
-      "company": "TensorPass",
-      "field": "customer_support",
-      "location": "Worldwide",
-      "url": "https://himalayas.app/companies/tensorpass/jobs/support-specialist?utm_source=api",
+      "id": "himalayas-technical-support-engineer-remote-mena",
+      "title": "Technical Support Engineer | [Remote | MENA]",
+      "company": "MoneyHash",
+      "field": "it_support",
+      "location": "Egypt and 147 other countries",
+      "url": "https://himalayas.app/companies/moneyhash/jobs/technical-support-engineer-remote-mena?utm_source=api",
       "source": "Himalayas",
-      "published_at": "2026-12-09T23:11:28+00:00",
+      "published_at": "2026-12-04T17:01:13+00:00",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
       "is_new": false,
-      "eligibility": "Worldwide",
-      "eligibility_evidence": "Location is “Worldwide” with no country restriction.",
+      "eligibility": "Egypt accepted",
+      "eligibility_evidence": "Location names Egypt: “Egypt and 147 other countries”.",
       "salary_text": "",
       "salary_monthly_usd": null,
       "qualified": false,
-      "match_score": 62,
-      "missing_skills": []
+      "match_score": 63,
+      "missing_skills": [
+        "API / REST debugging"
+      ]
     },
     {
       "id": "himalayas-it-service-desk-support",
