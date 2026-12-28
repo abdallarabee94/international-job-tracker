@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-27T11:49:17.690341+00:00",
+  "fetched_at": "2026-12-28T14:10:16.567888+00:00",
   "note": "Check the shared application ledger before applying: one application per job, whatever the CV.",
-  "count": 32,
+  "count": 33,
   "by_field": {
-    "it_support": 21,
+    "it_support": 22,
     "customer_support": 11,
     "cloud_support": 0
   },
@@ -26,6 +26,25 @@
       "salary_monthly_usd": 800.0,
       "qualified": true,
       "match_score": 72,
+      "missing_skills": []
+    },
+    {
+      "id": "himalayas-technical-customer-support-engineer-emea-weekend-coverage-7078136095",
+      "title": "Technical Customer Support Engineer, EMEA (Weekend Coverage)",
+      "company": "Hercules",
+      "field": "it_support",
+      "location": "Egypt and 147 other countries",
+      "url": "https://himalayas.app/companies/hercules/jobs/technical-customer-support-engineer-emea-weekend-coverage-7078136095?utm_source=api",
+      "source": "Himalayas",
+      "published_at": "2026-12-28T03:01:13+00:00",
+      "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
+      "is_new": true,
+      "eligibility": "Egypt accepted",
+      "eligibility_evidence": "Location names Egypt: “Egypt and 147 other countries”.",
+      "salary_text": "$ 60000 - $ 120000 yearly",
+      "salary_monthly_usd": 5000.0,
+      "qualified": true,
+      "match_score": 60,
       "missing_skills": []
     },
     {

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T11:49:17.690341+00:00",
-  "cairo_date": "2026-12-27",
-  "cairo_time": "13:49",
-  "total_listings": 170,
-  "qualified": 7,
-  "new_listings": 9,
-  "new_qualified": 0,
-  "no_longer_listed_since_last_run": 12,
+  "generated_at": "2026-12-28T14:10:16.567888+00:00",
+  "cairo_date": "2026-12-28",
+  "cairo_time": "16:10",
+  "total_listings": 175,
+  "qualified": 8,
+  "new_listings": 14,
+  "new_qualified": 1,
+  "no_longer_listed_since_last_run": 9,
   "by_source": {
     "12twenty — Official Greenhouse ATS": 1,
     "360dialog — Official Workable ATS": 1,
@@ -15,163 +15,140 @@
     "Boosta — Official Greenhouse ATS": 1,
     "FinSet — Official JOIN listing": 1,
     "Greenhouse — Official ATS": 30,
-    "Himalayas": 32,
-    "Jobicy": 39,
-    "Remote OK": 7,
+    "Himalayas": 33,
+    "Jobicy": 44,
+    "Remote OK": 6,
     "Remotive": 4,
     "We Work Remotely": 32
   },
   "by_field": {
-    "cloud_support": 26,
+    "cloud_support": 27,
     "customer_support": 43,
-    "it_support": 65,
-    "other": 36
+    "it_support": 68,
+    "other": 37
   },
-  "matches": 32,
+  "matches": 33,
   "by_eligibility": {
-    "Egypt accepted": 28,
-    "Not eligible": 109,
+    "Egypt accepted": 29,
+    "Not eligible": 113,
     "Unverified": 13,
     "Worldwide": 20
   },
   "by_match": {
-    "Possible Match": 29,
+    "Possible Match": 30,
     "Strong Match": 2,
-    "Weak Match": 139
+    "Weak Match": 143
   },
-  "top_new_qualified": [],
+  "top_new_qualified": [
+    {
+      "id": "himalayas-technical-customer-support-engineer-emea-weekend-coverage-7078136095",
+      "title": "Technical Customer Support Engineer, EMEA (Weekend Coverage)",
+      "company": "Hercules",
+      "url": "https://himalayas.app/companies/hercules/jobs/technical-customer-support-engineer-emea-weekend-coverage-7078136095?utm_source=api",
+      "salary_monthly_usd": 5000.0,
+      "eligibility": "Egypt accepted",
+      "match_score": 60
+    }
+  ],
   "no_longer_listed": [
+    {
+      "first_seen_at": "2026-12-21T12:57:24.692353+00:00",
+      "status": "not_listed",
+      "last_seen_at": "2026-12-27T11:49:17.690341+00:00",
+      "title": "Sr. Manager of IT & Operations",
+      "company": "Osano",
+      "url": "https://jobicy.com/jobs/163493-sr-manager-of-it-operations",
+      "source": "Jobicy",
+      "not_listed_since": "2026-12-28T14:10:16.567888+00:00",
+      "key": "osanosrmanagerofitoperations"
+    },
     {
       "first_seen_at": "2026-12-22T12:39:56.202700+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "title": "Client Services Representative",
-      "company": "Spark Advisors",
-      "url": "https://jobicy.com/jobs/170352-client-services-representative",
+      "last_seen_at": "2026-12-27T11:49:17.690341+00:00",
+      "title": "Technical Account Manager I",
+      "company": "Huntress",
+      "url": "https://jobicy.com/jobs/170432-technical-account-manager-i",
       "source": "Jobicy",
-      "not_listed_since": "2026-12-27T11:49:17.690341+00:00",
-      "key": "sparkadvisorsclientservicesrepresentative"
+      "not_listed_since": "2026-12-28T14:10:16.567888+00:00",
+      "key": "huntresstechnicalaccountmanageri"
+    },
+    {
+      "first_seen_at": "2026-12-22T12:39:56.202700+00:00",
+      "status": "not_listed",
+      "last_seen_at": "2026-12-27T11:49:17.690341+00:00",
+      "title": "Technical Customer Support Associate (Day Weekend and Bank Holiday Shifts)",
+      "company": "Jamf",
+      "url": "https://jobicy.com/jobs/170417-technical-customer-support-associate-day-weekend-and-bank-holiday-shifts",
+      "source": "Jobicy",
+      "not_listed_since": "2026-12-28T14:10:16.567888+00:00",
+      "key": "jamftechnicalcustomersupportassociatedayweekendandbankholidayshifts"
     },
     {
       "first_seen_at": "2026-12-23T12:16:13.049064+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "title": "DevOps Engineer (Remote Opportunity)",
-      "company": "Mind Computing",
-      "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
-      "source": "Remote OK",
-      "not_listed_since": "2026-12-27T11:49:17.690341+00:00",
-      "key": "mindcomputingdevopsengineerremoteopportunity"
-    },
-    {
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "status": "not_listed",
-      "last_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "title": "Technical Support Specialist , US East Coast",
-      "company": "Nash",
-      "url": "https://jobicy.com/jobs/163621-technical-support-specialist-us-east-coast",
+      "last_seen_at": "2026-12-27T11:49:17.690341+00:00",
+      "title": "L3 Technical Support Engineer - Enterprise Networking & AV Solution",
+      "company": "NETGEAR",
+      "url": "https://jobicy.com/jobs/170737-l3-technical-support-engineer-enterprise-networking-av-solution",
       "source": "Jobicy",
-      "not_listed_since": "2026-12-27T11:49:17.690341+00:00",
-      "key": "nashtechnicalsupportspecialistuseastcoast"
+      "not_listed_since": "2026-12-28T14:10:16.567888+00:00",
+      "key": "netgearl3technicalsupportengineerenterprisenetworkingavsolution"
     },
     {
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "first_seen_at": "2026-12-23T12:16:13.049064+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "title": "Technical Account Manager",
-      "company": "ClickUp",
-      "url": "https://jobicy.com/jobs/156247-technical-account-manager-7",
+      "last_seen_at": "2026-12-27T11:49:17.690341+00:00",
+      "title": "Senior IT Operations Specialist",
+      "company": "Hopper",
+      "url": "https://jobicy.com/jobs/170575-senior-it-operations-specialist",
       "source": "Jobicy",
-      "not_listed_since": "2026-12-27T11:49:17.690341+00:00",
-      "key": "clickuptechnicalaccountmanager"
+      "not_listed_since": "2026-12-28T14:10:16.567888+00:00",
+      "key": "hoppersenioritoperationsspecialist"
     },
     {
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "title": "Named Technical Support Engineer",
-      "company": "Roboflow",
-      "url": "https://jobicy.com/jobs/153634-named-technical-support-engineer",
+      "last_seen_at": "2026-12-27T11:49:17.690341+00:00",
+      "title": "Advanced Support Specialist - Payments, Thailand",
+      "company": "Cloudbeds",
+      "url": "https://jobicy.com/jobs/170560-advanced-support-specialist-payments-thailand-2",
       "source": "Jobicy",
-      "not_listed_since": "2026-12-27T11:49:17.690341+00:00",
-      "key": "roboflownamedtechnicalsupportengineer"
+      "not_listed_since": "2026-12-28T14:10:16.567888+00:00",
+      "key": "cloudbedsadvancedsupportspecialistpaymentsthailand"
     },
     {
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "title": "Middle Contact Center Agent (Roadside Assistance)",
-      "company": "Volkswagen AG",
-      "url": "https://weworkremotely.com/remote-jobs/volkswagen-ag-middle-contact-center-agent-roadside-assistance?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "not_listed_since": "2026-12-27T11:49:17.690341+00:00",
-      "key": "volkswagenagmiddlecontactcenteragentroadsideassistance"
-    },
-    {
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "status": "not_listed",
-      "last_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "title": "Customer Support Rep (CSR) US Night shift - Work from home",
-      "company": "Cypress Global Services, Inc",
-      "url": "https://weworkremotely.com/remote-jobs/cypress-global-services-inc-customer-support-rep-csr-us-night-shift-work-from-home?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "not_listed_since": "2026-12-27T11:49:17.690341+00:00",
-      "key": "cypressglobalservicesinccustomersupportrepcsrusnightshiftworkfromhome"
-    },
-    {
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "status": "not_listed",
-      "last_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "title": "Principal Technical Account Manager",
-      "company": "Ping Identity",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-principal-technical-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "We Work Remotely",
-      "not_listed_since": "2026-12-27T11:49:17.690341+00:00",
-      "key": "pingidentityprincipaltechnicalaccountmanager"
-    },
-    {
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "status": "not_listed",
-      "last_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "title": "Support Specialist",
-      "company": "TensorPass",
-      "url": "https://himalayas.app/companies/tensorpass/jobs/support-specialist?utm_source=api",
-      "source": "Himalayas",
-      "not_listed_since": "2026-12-27T11:49:17.690341+00:00",
-      "key": "tensorpasssupportspecialist"
-    },
-    {
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "status": "not_listed",
-      "last_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "title": "Microsoft D365 F&O Support Analyst FR/EN",
-      "company": "Concentrix",
-      "url": "https://himalayas.app/companies/concentrix/jobs/microsoft-d365-f-o-support-analyst-fr-en?utm_source=api",
-      "source": "Himalayas",
-      "not_listed_since": "2026-12-27T11:49:17.690341+00:00",
-      "key": "concentrixmicrosoftd365fosupportanalystfren"
-    },
-    {
-      "first_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "status": "not_listed",
-      "last_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "title": "Workforce Modernization Architect",
-      "company": "Career Team",
-      "url": "https://jobicy.com/jobs/171751-workforce-modernization-architect",
+      "last_seen_at": "2026-12-27T11:49:17.690341+00:00",
+      "title": "Advanced Support Specialist, Reports",
+      "company": "Cloudbeds",
+      "url": "https://jobicy.com/jobs/170506-advanced-support-specialist-reports",
       "source": "Jobicy",
-      "not_listed_since": "2026-12-27T11:49:17.690341+00:00",
-      "key": "careerteamworkforcemodernizationarchitect"
+      "not_listed_since": "2026-12-28T14:10:16.567888+00:00",
+      "key": "cloudbedsadvancedsupportspecialistreports"
     },
     {
-      "first_seen_at": "2026-12-26T11:41:33.061241+00:00",
+      "first_seen_at": "2026-12-27T11:49:17.690341+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "title": "Billing Operations Analyst 1",
-      "company": "Twilio",
-      "url": "https://jobicy.com/jobs/171696-billing-operations-analyst-1-2",
+      "last_seen_at": "2026-12-27T11:49:17.690341+00:00",
+      "title": "Advancement Data and Reporting Analyst - 2025960",
+      "company": "World Relief",
+      "url": "https://jobicy.com/jobs/172098-advancement-data-and-reporting-analyst-2025960",
       "source": "Jobicy",
-      "not_listed_since": "2026-12-27T11:49:17.690341+00:00",
-      "key": "twiliobillingoperationsanalyst1"
+      "not_listed_since": "2026-12-28T14:10:16.567888+00:00",
+      "key": "worldreliefadvancementdataandreportinganalyst2025960"
+    },
+    {
+      "first_seen_at": "2026-12-27T11:49:17.690341+00:00",
+      "status": "not_listed",
+      "last_seen_at": "2026-12-27T11:49:17.690341+00:00",
+      "title": "Senior Data Analyst (Customer Success Operations)",
+      "company": "Docplanner",
+      "url": "https://jobicy.com/jobs/172025-senior-data-analyst-customer-success-operations-2",
+      "source": "Jobicy",
+      "not_listed_since": "2026-12-28T14:10:16.567888+00:00",
+      "key": "docplannerseniordataanalystcustomersuccessoperations"
     }
   ],
   "source_errors": [],
