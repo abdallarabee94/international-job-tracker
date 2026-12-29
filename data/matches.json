@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-28T14:10:16.567888+00:00",
+  "fetched_at": "2026-12-29T13:34:15.290666+00:00",
   "note": "Check the shared application ledger before applying: one application per job, whatever the CV.",
   "count": 33,
   "by_field": {
@@ -38,7 +38,7 @@
       "source": "Himalayas",
       "published_at": "2026-12-28T03:01:13+00:00",
       "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "is_new": true,
+      "is_new": false,
       "eligibility": "Egypt accepted",
       "eligibility_evidence": "Location names Egypt: “Egypt and 147 other countries”.",
       "salary_text": "$ 60000 - $ 120000 yearly",
@@ -220,6 +220,27 @@
       "salary_monthly_usd": null,
       "qualified": false,
       "match_score": 63,
+      "missing_skills": [
+        "API / REST debugging"
+      ]
+    },
+    {
+      "id": "himalayas-integrations-support-engineer-remote-emea",
+      "title": "Integrations Support Engineer [Remote | EMEA]",
+      "company": "MoneyHash",
+      "field": "it_support",
+      "location": "Egypt and 147 other countries",
+      "url": "https://himalayas.app/companies/moneyhash/jobs/integrations-support-engineer-remote-emea?utm_source=api",
+      "source": "Himalayas",
+      "published_at": "2026-12-28T22:17:06+00:00",
+      "first_seen_at": "2026-12-29T13:34:15.290666+00:00",
+      "is_new": true,
+      "eligibility": "Egypt accepted",
+      "eligibility_evidence": "Location names Egypt: “Egypt and 147 other countries”.",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "qualified": false,
+      "match_score": 55,
       "missing_skills": [
         "API / REST debugging"
       ]
@@ -567,25 +588,6 @@
       "is_new": false,
       "eligibility": "Worldwide",
       "eligibility_evidence": "Location is “Worldwide” with no country restriction.",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "qualified": false,
-      "match_score": 46,
-      "missing_skills": []
-    },
-    {
-      "id": "himalayas-it-support-remote",
-      "title": "IT Support - Remote",
-      "company": "Müller`s Solutions",
-      "field": "it_support",
-      "location": "Egypt",
-      "url": "https://himalayas.app/companies/muller-s-solutions/jobs/it-support-remote?utm_source=api",
-      "source": "Himalayas",
-      "published_at": "2026-11-19T18:15:14+00:00",
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": false,
-      "eligibility": "Egypt accepted",
-      "eligibility_evidence": "Location names Egypt: “Egypt”.",
       "salary_text": "",
       "salary_monthly_usd": null,
       "qualified": false,
