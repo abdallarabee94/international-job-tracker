@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T13:34:15.290666+00:00",
-  "cairo_date": "2026-12-29",
-  "cairo_time": "15:34",
-  "total_listings": 173,
+  "generated_at": "2026-12-30T12:50:38.129848+00:00",
+  "cairo_date": "2026-12-30",
+  "cairo_time": "14:50",
+  "total_listings": 174,
   "qualified": 8,
   "new_listings": 11,
-  "new_qualified": 0,
-  "no_longer_listed_since_last_run": 13,
+  "new_qualified": 1,
+  "no_longer_listed_since_last_run": 10,
   "by_source": {
     "12twenty — Official Greenhouse ATS": 1,
     "360dialog — Official Workable ATS": 1,
@@ -15,174 +15,151 @@
     "Boosta — Official Greenhouse ATS": 1,
     "FinSet — Official JOIN listing": 1,
     "Greenhouse — Official ATS": 30,
-    "Himalayas": 33,
-    "Jobicy": 39,
-    "Remote OK": 9,
+    "Himalayas": 35,
+    "Jobicy": 38,
+    "Remote OK": 8,
     "Remotive": 4,
-    "We Work Remotely": 32
+    "We Work Remotely": 33
   },
   "by_field": {
-    "cloud_support": 26,
+    "cloud_support": 30,
     "customer_support": 42,
-    "it_support": 70,
-    "other": 35
+    "it_support": 71,
+    "other": 31
   },
-  "matches": 33,
+  "matches": 35,
   "by_eligibility": {
-    "Egypt accepted": 29,
-    "Not eligible": 110,
+    "Egypt accepted": 31,
+    "Not eligible": 108,
     "Unverified": 14,
-    "Worldwide": 20
+    "Worldwide": 21
   },
   "by_match": {
-    "Possible Match": 30,
+    "Possible Match": 33,
     "Strong Match": 2,
-    "Weak Match": 141
+    "Weak Match": 139
   },
-  "top_new_qualified": [],
+  "top_new_qualified": [
+    {
+      "id": "himalayas-customer-service-specialist",
+      "title": "Customer Service Specialist",
+      "company": "Hire Hangar",
+      "url": "https://himalayas.app/companies/hire-hangar/jobs/customer-service-specialist?utm_source=api",
+      "salary_monthly_usd": 800.0,
+      "eligibility": "Egypt accepted",
+      "match_score": 56
+    }
+  ],
   "no_longer_listed": [
     {
-      "first_seen_at": "2026-12-22T12:39:56.202700+00:00",
+      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "title": "Cloud Operations Engineer I (Weekend Shift)",
-      "company": "Jamf",
-      "url": "https://jobicy.com/jobs/170402-cloud-operations-engineer-i-weekend-shift",
-      "source": "Jobicy",
-      "not_listed_since": "2026-12-29T13:34:15.290666+00:00",
-      "key": "jamfcloudoperationsengineeriweekendshift"
-    },
-    {
-      "first_seen_at": "2026-12-24T12:24:10.407569+00:00",
-      "status": "not_listed",
-      "last_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "title": "Customer Success Associate (Technical Implementation) - Mexico or Colombia",
-      "company": "Workera AI",
-      "url": "https://jobicy.com/jobs/171083-customer-success-associate-technical-implementation-mexico-or-colombia",
-      "source": "Jobicy",
-      "not_listed_since": "2026-12-29T13:34:15.290666+00:00",
-      "key": "workeraaicustomersuccessassociatetechnicalimplementationmexicoorcolombia"
+      "last_seen_at": "2026-12-29T13:34:15.290666+00:00",
+      "title": "Trust & Safety Policy - Senior User Rights Policy Senior Specialist (IE)",
+      "company": "Reddit",
+      "url": "https://remoteOK.com/remote-jobs/remote-trust-safety-policy-senior-user-rights-policy-senior-specialist-ie-reddit-1139395",
+      "source": "Remote OK",
+      "not_listed_since": "2026-12-30T12:50:38.129848+00:00",
+      "key": "reddittrustsafetypolicysenioruserrightspolicyseniorspecialistie"
     },
     {
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "title": "Administrative & Support Agent",
-      "company": "Gopuff",
-      "url": "https://jobicy.com/jobs/171153-administrative-support-agent",
+      "last_seen_at": "2026-12-29T13:34:15.290666+00:00",
+      "title": "Shift Operations Coordinator - US Remote",
+      "company": "PerfectServe",
+      "url": "https://jobicy.com/jobs/171211-shift-operations-coordinator-us-remote",
       "source": "Jobicy",
-      "not_listed_since": "2026-12-29T13:34:15.290666+00:00",
-      "key": "gopuffadministrativesupportagent"
+      "not_listed_since": "2026-12-30T12:50:38.129848+00:00",
+      "key": "perfectserveshiftoperationscoordinatorusremote"
     },
     {
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "title": "Technical Support Representative Night shift",
-      "company": "CGS Nexus",
-      "url": "https://jobicy.com/jobs/171146-technical-support-representative-night-shift-2",
+      "last_seen_at": "2026-12-29T13:34:15.290666+00:00",
+      "title": "Systems Administrator / Solutions Architect",
+      "company": "van den Boom &#038; Associates",
+      "url": "https://jobicy.com/jobs/170829-systems-administrator-solutions-architect",
       "source": "Jobicy",
-      "not_listed_since": "2026-12-29T13:34:15.290666+00:00",
-      "key": "cgsnexustechnicalsupportrepresentativenightshift"
+      "not_listed_since": "2026-12-30T12:50:38.129848+00:00",
+      "key": "vandenboom038associatessystemsadministratorsolutionsarchitect"
     },
     {
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "first_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "title": "Customer Service Representative",
-      "company": "CGS Nexus",
-      "url": "https://jobicy.com/jobs/171139-customer-service-representative-7",
+      "last_seen_at": "2026-12-29T13:34:15.290666+00:00",
+      "title": "Support Engineer - EMEA - FTC",
+      "company": "Kinsta",
+      "url": "https://jobicy.com/jobs/171364-support-engineer-emea-ftc",
       "source": "Jobicy",
-      "not_listed_since": "2026-12-29T13:34:15.290666+00:00",
-      "key": "cgsnexuscustomerservicerepresentative"
+      "not_listed_since": "2026-12-30T12:50:38.129848+00:00",
+      "key": "kinstasupportengineeremeaftc"
     },
     {
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "first_seen_at": "2026-12-25T12:09:20.045908+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "title": "Support Specialist",
-      "company": "Vesta Innovations Inc.",
-      "url": "https://jobicy.com/jobs/170954-support-specialist",
+      "last_seen_at": "2026-12-29T13:34:15.290666+00:00",
+      "title": "Technical Onboarding Specialist (Night Shift)",
+      "company": "Nextiva",
+      "url": "https://jobicy.com/jobs/171334-technical-onboarding-specialist-night-shift-3",
       "source": "Jobicy",
-      "not_listed_since": "2026-12-29T13:34:15.290666+00:00",
-      "key": "vestainnovationsincsupportspecialist"
+      "not_listed_since": "2026-12-30T12:50:38.129848+00:00",
+      "key": "nextivatechnicalonboardingspecialistnightshift"
     },
     {
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "first_seen_at": "2026-12-26T11:41:33.061241+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "title": "Associate Publisher Support Manager (EMEA or LATAM only)",
-      "company": "Freestar",
-      "url": "https://jobicy.com/jobs/170935-associate-publisher-support-manager-emea-or-latam-only-2",
+      "last_seen_at": "2026-12-29T13:34:15.290666+00:00",
+      "title": "Director, Global Customer Support (Remote Eligible - Costa Rica)",
+      "company": "Smartsheet",
+      "url": "https://jobicy.com/jobs/171543-director-global-customer-support-remote-eligible-costa-rica",
       "source": "Jobicy",
-      "not_listed_since": "2026-12-29T13:34:15.290666+00:00",
-      "key": "freestarassociatepublishersupportmanageremeaorlatamonly"
+      "not_listed_since": "2026-12-30T12:50:38.129848+00:00",
+      "key": "smartsheetdirectorglobalcustomersupportremoteeligiblecostarica"
     },
     {
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "first_seen_at": "2026-12-26T11:41:33.061241+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "title": "Technical Account Manager (Public Sector)",
-      "company": "Recorded Future, Inc.",
-      "url": "https://jobicy.com/jobs/170842-technical-account-manager-public-sector",
+      "last_seen_at": "2026-12-29T13:34:15.290666+00:00",
+      "title": "Technical Support Engineer II – Channel Data Management (CDM)",
+      "company": "Vendavo",
+      "url": "https://jobicy.com/jobs/171505-technical-support-engineer-ii-channel-data-management-cdm",
       "source": "Jobicy",
-      "not_listed_since": "2026-12-29T13:34:15.290666+00:00",
-      "key": "recordedfutureinctechnicalaccountmanagerpublicsector"
+      "not_listed_since": "2026-12-30T12:50:38.129848+00:00",
+      "key": "vendavotechnicalsupportengineeriichanneldatamanagementcdm"
     },
     {
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "first_seen_at": "2026-12-26T11:41:33.061241+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "title": "Platform Operations Engineer",
-      "company": "Anovia",
-      "url": "https://weworkremotely.com/remote-jobs/anovia-platform-operations-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "not_listed_since": "2026-12-29T13:34:15.290666+00:00",
-      "key": "anoviaplatformoperationsengineer"
-    },
-    {
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "status": "not_listed",
-      "last_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "title": "IT Support - Remote",
-      "company": "Müller`s Solutions",
-      "url": "https://himalayas.app/companies/muller-s-solutions/jobs/it-support-remote?utm_source=api",
-      "source": "Himalayas",
-      "not_listed_since": "2026-12-29T13:34:15.290666+00:00",
-      "key": "mllerssolutionsitsupportremote"
-    },
-    {
-      "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "status": "not_listed",
-      "last_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "title": "Strategy & Operations Associate",
-      "company": "BJAK",
-      "url": "https://jobicy.com/jobs/172441-strategy-operations-associate-2",
+      "last_seen_at": "2026-12-29T13:34:15.290666+00:00",
+      "title": "Senior Technical Account Manager - Strategic Services (EMEA)",
+      "company": "ClickUp",
+      "url": "https://jobicy.com/jobs/171485-senior-technical-account-manager-strategic-services-emea-2",
       "source": "Jobicy",
-      "not_listed_since": "2026-12-29T13:34:15.290666+00:00",
-      "key": "bjakstrategyoperationsassociate"
+      "not_listed_since": "2026-12-30T12:50:38.129848+00:00",
+      "key": "clickupseniortechnicalaccountmanagerstrategicservicesemea"
     },
     {
-      "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
+      "first_seen_at": "2026-12-26T11:41:33.061241+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "title": "Workforce Management Planning Analyst (pooling)",
-      "company": "Thumbtack",
-      "url": "https://jobicy.com/jobs/172368-workforce-management-planning-analyst-pooling",
+      "last_seen_at": "2026-12-29T13:34:15.290666+00:00",
+      "title": "Bilingual Member Services Representative (English/Spanish)",
+      "company": "Twin Health",
+      "url": "https://jobicy.com/jobs/171463-bilingual-member-services-representative-english-spanish",
       "source": "Jobicy",
-      "not_listed_since": "2026-12-29T13:34:15.290666+00:00",
-      "key": "thumbtackworkforcemanagementplanninganalystpooling"
+      "not_listed_since": "2026-12-30T12:50:38.129848+00:00",
+      "key": "twinhealthbilingualmemberservicesrepresentativeenglishspanish"
     },
     {
-      "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
+      "first_seen_at": "2026-12-29T13:34:15.290666+00:00",
       "status": "not_listed",
-      "last_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "title": "Workforce Management - Real Time Analyst",
-      "company": "Clipboard",
-      "url": "https://jobicy.com/jobs/172367-workforce-management-real-time-analyst-4",
+      "last_seen_at": "2026-12-29T13:34:15.290666+00:00",
+      "title": "Implementation Support Specialist",
+      "company": "SmithRx",
+      "url": "https://jobicy.com/jobs/168408-implementation-support-specialist",
       "source": "Jobicy",
-      "not_listed_since": "2026-12-29T13:34:15.290666+00:00",
-      "key": "clipboardworkforcemanagementrealtimeanalyst"
+      "not_listed_since": "2026-12-30T12:50:38.129848+00:00",
+      "key": "smithrximplementationsupportspecialist"
     }
   ],
   "source_errors": [],

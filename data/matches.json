@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-29T13:34:15.290666+00:00",
+  "fetched_at": "2026-12-30T12:50:38.129848+00:00",
   "note": "Check the shared application ledger before applying: one application per job, whatever the CV.",
-  "count": 33,
+  "count": 35,
   "by_field": {
-    "it_support": 22,
-    "customer_support": 11,
+    "it_support": 23,
+    "customer_support": 12,
     "cloud_support": 0
   },
   "jobs": [
@@ -107,6 +107,25 @@
       ]
     },
     {
+      "id": "himalayas-customer-service-specialist",
+      "title": "Customer Service Specialist",
+      "company": "Hire Hangar",
+      "field": "customer_support",
+      "location": "Egypt and 9 other countries",
+      "url": "https://himalayas.app/companies/hire-hangar/jobs/customer-service-specialist?utm_source=api",
+      "source": "Himalayas",
+      "published_at": "2026-12-30T02:34:00+00:00",
+      "first_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "is_new": true,
+      "eligibility": "Egypt accepted",
+      "eligibility_evidence": "Location names Egypt: “Egypt and 9 other countries”.",
+      "salary_text": "$ 800 - $ 1800 monthly",
+      "salary_monthly_usd": 800.0,
+      "qualified": true,
+      "match_score": 56,
+      "missing_skills": []
+    },
+    {
       "id": "himalayas-it-operations-engineer",
       "title": "IT Operations Engineer",
       "company": "micro1",
@@ -123,25 +142,6 @@
       "salary_monthly_usd": 16666.67,
       "qualified": true,
       "match_score": 48,
-      "missing_skills": []
-    },
-    {
-      "id": "himalayas-senior-systems-administrator",
-      "title": "Senior Systems Administrator",
-      "company": "Consensys",
-      "field": "it_support",
-      "location": "Egypt and 194 other countries",
-      "url": "https://himalayas.app/companies/consensys-io/jobs/senior-systems-administrator?utm_source=api",
-      "source": "Himalayas",
-      "published_at": "2026-11-19T17:00:02+00:00",
-      "first_seen_at": "2026-12-17T11:41:30.213545+00:00",
-      "is_new": false,
-      "eligibility": "Egypt accepted",
-      "eligibility_evidence": "Location names Egypt: “Egypt and 194 other countries”.",
-      "salary_text": "$ 138745 - $ 202336 yearly",
-      "salary_monthly_usd": 11562.08,
-      "qualified": true,
-      "match_score": 44,
       "missing_skills": []
     },
     {
@@ -234,7 +234,7 @@
       "source": "Himalayas",
       "published_at": "2026-12-28T22:17:06+00:00",
       "first_seen_at": "2026-12-29T13:34:15.290666+00:00",
-      "is_new": true,
+      "is_new": false,
       "eligibility": "Egypt accepted",
       "eligibility_evidence": "Location names Egypt: “Egypt and 147 other countries”.",
       "salary_text": "",
@@ -361,6 +361,25 @@
         "API / REST debugging",
         "SSO / SAML"
       ]
+    },
+    {
+      "id": "himalayas-technical-support-team-lead",
+      "title": "Technical Support Team Lead",
+      "company": "COGNNA",
+      "field": "it_support",
+      "location": "Egypt",
+      "url": "https://himalayas.app/companies/cognna/jobs/technical-support-team-lead?utm_source=api",
+      "source": "Himalayas",
+      "published_at": "2026-12-30T07:07:45+00:00",
+      "first_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "is_new": true,
+      "eligibility": "Egypt accepted",
+      "eligibility_evidence": "Location names Egypt: “Egypt”.",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "qualified": false,
+      "match_score": 50,
+      "missing_skills": []
     },
     {
       "id": "we-work-remotely-dropbox-senior-developer-support-engineer-object-storage-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -517,6 +536,25 @@
       "missing_skills": [
         "Salesforce"
       ]
+    },
+    {
+      "id": "himalayas-it-support-remote",
+      "title": "IT Support - Remote",
+      "company": "Müller`s Solutions",
+      "field": "it_support",
+      "location": "Egypt",
+      "url": "https://himalayas.app/companies/muller-s-solutions/jobs/it-support-remote?utm_source=api",
+      "source": "Himalayas",
+      "published_at": "2026-12-29T23:29:02+00:00",
+      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
+      "is_new": false,
+      "eligibility": "Egypt accepted",
+      "eligibility_evidence": "Location names Egypt: “Egypt”.",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "qualified": false,
+      "match_score": 46,
+      "missing_skills": []
     },
     {
       "id": "himalayas-senior-customer-support-engineer-emea-remote-3117024698",
