@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "fetched_at": "2026-12-30T12:50:38.129848+00:00",
-  "job_count": 174,
-  "qualified_count": 8,
-  "new_count": 11,
+  "fetched_at": "2026-12-31T13:06:20.626162+00:00",
+  "job_count": 173,
+  "qualified_count": 9,
+  "new_count": 12,
   "sources": [
     {
       "name": "Remotive",
@@ -89,7 +89,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -147,7 +147,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -205,7 +205,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -265,7 +265,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -328,7 +328,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -386,8 +386,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": false
     },
     {
       "id": "himalayas-it-operations-engineer",
@@ -443,7 +443,61 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": false
+    },
+    {
+      "id": "himalayas-senior-systems-administrator",
+      "title": "Senior Systems Administrator",
+      "company": "Consensys",
+      "location": "Egypt and 194 other countries",
+      "salary_text": "$ 138745 - $ 202336 yearly",
+      "salary_monthly_usd": 11562.08,
+      "work": "Fully remote",
+      "eligibility": "Egypt accepted",
+      "published_at": "2026-12-30T19:32:41+00:00",
+      "url": "https://himalayas.app/companies/consensys-io/jobs/senior-systems-administrator?utm_source=api",
+      "source": "Himalayas",
+      "source_home": "https://himalayas.app/jobs",
+      "source_id": "senior-systems-administrator",
+      "description_excerpt": "Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions in cumulative transaction volume, it's the most trusted self-custodial financial platform on the internet. Now we're building the o",
+      "tags": [
+        "Operations",
+        "Developer",
+        "Full Time"
+      ],
+      "eligibility_evidence": "Location names Egypt: “Egypt and 194 other countries”.",
+      "salary_range_monthly_usd": {
+        "min": 11562.08,
+        "max": 16861.33
+      },
+      "salary_assumption": "Annual salary ÷ 12.",
+      "field": "it_support",
+      "qualification": {
+        "qualified": true,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": true,
+          "salary_ok": true
+        },
+        "reasons": []
+      },
+      "match": {
+        "score": 44,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family.",
+          "Location eligibility: Egypt accepted.",
+          "Published pay ≈ $11,562/month."
+        ],
+        "weaknesses": [],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-17T11:41:30.213545+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -501,7 +555,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -577,7 +631,74 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": false
+    },
+    {
+      "id": "primexbt-customer-service-representative-english",
+      "title": "Customer Service Representative (English)",
+      "company": "PrimeXBT",
+      "location": "Remote — no country restriction stated",
+      "salary_text": "Not published (employer: competitive salary; form asks expected monthly USD)",
+      "salary_monthly_usd": null,
+      "salary_range_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "eligibility_evidence": "Official Greenhouse posting says Remote and '100% remote job at any place you wish'. No explicit country list.",
+      "published_at": "2026-10-08T00:00:00+00:00",
+      "url": "https://job-boards.greenhouse.io/primexbt/jobs/5000283101",
+      "source": "PrimeXBT — Official Greenhouse ATS",
+      "source_home": "https://job-boards.greenhouse.io/primexbt",
+      "source_id": "5000283101",
+      "description_excerpt": "Customer support for a crypto/forex trading platform via email, chat and phone. Requires forex/crypto fintech experience and 1+ year online support. Shifts 2/2, 4am–4pm GMT.",
+      "tags": [
+        "Customer Support",
+        "Forex",
+        "Crypto",
+        "FinTech",
+        "Greenhouse"
+      ],
+      "review_reason": "Very strong background match, but pay is not published so it does not meet the ≥600 USD verified-salary rule.",
+      "salary_assumption": "Manually reviewed listing; see salary_text.",
+      "field": "customer_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Unverified.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 70,
+        "decision": "Strong Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support, fintech, forex / cfd, crypto, live chat, email support.",
+          "FinTech / trading / crypto / payments sector matches your 8+ years."
+        ],
+        "weaknesses": [
+          "Egypt eligibility is not confirmed.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support",
+          "fintech",
+          "forex / cfd",
+          "crypto",
+          "live chat",
+          "email support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -646,7 +767,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -705,128 +826,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "himalayas-technical-support-engineer-remote-mena",
-      "title": "Technical Support Engineer | [Remote | MENA]",
-      "company": "MoneyHash",
-      "location": "Egypt and 147 other countries",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Egypt accepted",
-      "published_at": "2026-12-04T17:01:13+00:00",
-      "url": "https://himalayas.app/companies/moneyhash/jobs/technical-support-engineer-remote-mena?utm_source=api",
-      "source": "Himalayas",
-      "source_home": "https://himalayas.app/jobs",
-      "source_id": "technical-support-engineer-remote-mena",
-      "description_excerpt": "About MoneyHash MoneyHash is building the future of API-based payment infrastructure. Our easy-install APIs consolidate the revenue cycle across geographies, functions, and use cases. We're saving our clients time and money, boosting product performance, unlocking new business opportunities, and reducing tech debt. We're one of the fastest-growing payment infrastructure companies in emerging markets, and we know that building the right team is crucial to realizing our potential. At MoneyHash ,",
-      "tags": [
-        "Developer",
-        "Customer Service",
-        "Contractor"
-      ],
-      "eligibility_evidence": "Location names Egypt: “Egypt and 147 other countries”.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "it_support",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": true,
-          "salary_ok": false
-        },
-        "reasons": [
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 63,
-        "decision": "Possible Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: customer support, technical support, fintech.",
-          "FinTech / trading / crypto / payments sector matches your 8+ years.",
-          "Location eligibility: Egypt accepted."
-        ],
-        "weaknesses": [
-          "Salary not published."
-        ],
-        "missing_skills": [
-          "API / REST debugging"
-        ],
-        "matched_skills": [
-          "customer support",
-          "technical support",
-          "fintech"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "himalayas-customer-onboarding-specialist-emea",
-      "title": "Customer Onboarding Specialist - EMEA",
-      "company": "Respond.io",
-      "location": "Egypt and 147 other countries",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Egypt accepted",
-      "published_at": "2026-11-19T17:00:02+00:00",
-      "url": "https://himalayas.app/companies/respond-io/jobs/customer-onboarding-specialist-emea?utm_source=api",
-      "source": "Himalayas",
-      "source_home": "https://himalayas.app/jobs",
-      "source_id": "customer-onboarding-specialist-emea",
-      "description_excerpt": "Department: Customer Success, Onboarding Team Role: Customer Onboarding Specialist About Respond.io Founded in Hong Kong in early 2017, is an AI-powered business messaging platform that helps companies manage customer conversations across chat, calls and email, all in one place. Trusted by businesses in over 127 countries and recognized by G2 and SME100, enables fast-growing companies around the world to capture, convert, and retain customers at scale. We operate as a globally distributed team",
-      "tags": [
-        "Customer Service",
-        "Full Time"
-      ],
-      "eligibility_evidence": "Location names Egypt: “Egypt and 147 other countries”.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "other",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": true,
-          "salary_ok": false
-        },
-        "reasons": [
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 58,
-        "decision": "Possible Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: customer support, kyc / aml, live chat, email support.",
-          "Location eligibility: Egypt accepted."
-        ],
-        "weaknesses": [
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "customer support",
-          "kyc / aml",
-          "live chat",
-          "email support"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -885,7 +885,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-29T13:34:15.290666+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -944,7 +944,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -1003,7 +1003,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -1061,7 +1061,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -1122,7 +1122,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -1180,7 +1180,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -1250,8 +1250,65 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
+    },
+    {
+      "id": "we-work-remotely-modsquad-basque-euskara-english-remote-customer-support-phone-email?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "title": "Basque (Euskara) & English | Remote Customer Support | Phone & Email",
+      "company": "Modsquad",
+      "location": "Worldwide",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Worldwide",
+      "published_at": "2026-12-30T19:11:10+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/modsquad-basque-euskara-english-remote-customer-support-phone-email?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "source": "We Work Remotely",
+      "source_home": "https://weworkremotely.com",
+      "source_id": "modsquad-basque-euskara-english-remote-customer-support-phone-email?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "description_excerpt": "Headquarters: USA URL: https://modsquad.com/ We Could Use Someone Like You in Our Crew. Note: Candidates may reside in any country, provided they are legally authorized to work in their country of residence. ModSquad has partnered with a leading music streaming platform and is looking for experienced Customer Support Advisors to join our fully remote team! We're seeking individuals with full professional proficiency in Basque/Euskara and English to support customers through inbound phone calls",
+      "tags": [
+        "Customer Support",
+        "Contract"
+      ],
+      "eligibility_evidence": "Location is “Worldwide” with no country restriction.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "customer_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": true,
+          "salary_ok": false
+        },
+        "reasons": [
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 50,
+        "decision": "Possible Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support, email support.",
+          "Location eligibility: Worldwide."
+        ],
+        "weaknesses": [
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support",
+          "email support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": true
     },
     {
       "id": "himalayas-technical-support-team-lead",
@@ -1307,8 +1364,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-dropbox-senior-developer-support-engineer-object-storage-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -1364,7 +1421,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -1422,7 +1479,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -1480,7 +1537,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -1537,67 +1594,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "ats-greenhouse-5000283101",
-      "title": "Customer Service Representative (English)",
-      "company": "PrimeXBT",
-      "location": "Remote",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "Listing says remote but does not state which countries are eligible.",
-      "published_at": "2026-10-08T01:58:22-04:00",
-      "url": "https://job-boards.eu.greenhouse.io/primexbt/jobs/5000283101",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.eu.greenhouse.io/primexbt/jobs/5000283101",
-      "source_id": "5000283101",
-      "description_excerpt": "How you are going to make an impact 🛠 Respond to customer queries promptly and efficiently through emails, live chat and phone calls. Work together with various departments to address complex problems and escalate issues when necessary. Conduct follow-ups with customers to ensure their concerns are resolved. Perform troubleshooting using different diagnostic techniques. Record and document repetitive issues to contribute to process improvement. Generate pertinent informational materials, including FAQ articles, user manuals, and tutorials. Provide guidance to current and prospective clients regarding the acquisition of additional products and services offered by the company. Identify and exe",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ],
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "customer_support",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Unverified.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 50,
-        "decision": "Possible Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: customer support, technical support, live chat, email support."
-        ],
-        "weaknesses": [
-          "Egypt eligibility is not confirmed.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "customer support",
-          "technical support",
-          "live chat",
-          "email support"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-09T21:24:33.584507+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -1656,7 +1653,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-23T12:16:13.049064+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -1715,7 +1712,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -1774,7 +1771,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -1829,7 +1826,74 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": false
+    },
+    {
+      "id": "remote-ok-1139468",
+      "title": "$6K Monthly Customer Service Agent",
+      "company": "LaBottega USA",
+      "location": "Remote — location not specified",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Unverified",
+      "published_at": "2026-12-23T16:19:41+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1139468",
+      "description_excerpt": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. We are looking for a reliable, customer-focused Customer Service Representative to join our team. In this role, you will serve as the voice of our company, helping customers navigate products, resolve issues, and leave every interaction with a positive impression. SALARY:Â $3K Bi-Weekly (Every 2 Weeks) Responsibilities â¢ Customer Communication: Answer inbound phone calls, emails, live chats, or social media messages",
+      "tags": [
+        "customer support",
+        "exec",
+        "sales",
+        "marketing",
+        "finance",
+        "full time",
+        "accounting",
+        "virtual assistant",
+        "admin",
+        "front end"
+      ],
+      "eligibility_evidence": "Listing says remote but does not state which countries are eligible.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "customer_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Unverified.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 46,
+        "decision": "Possible Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support, live chat, email support."
+        ],
+        "weaknesses": [
+          "Egypt eligibility is not confirmed.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support",
+          "live chat",
+          "email support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-29T13:34:15.290666+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -1886,7 +1950,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -1942,7 +2006,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -1998,7 +2062,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2054,7 +2118,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2111,7 +2175,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2167,7 +2231,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2229,7 +2293,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2290,7 +2354,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2347,7 +2411,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2407,7 +2471,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2464,7 +2528,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2520,72 +2584,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "remote-ok-1139468",
-      "title": "$6K Monthly Customer Service Agent",
-      "company": "LaBottega USA",
-      "location": "Remote — location not specified",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "published_at": "2026-12-23T16:19:41+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
-      "source": "Remote OK",
-      "source_home": "https://remoteok.com",
-      "source_id": "1139468",
-      "description_excerpt": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. La Bottega USA is looking for a customer-oriented service representative that is available to work from home FT or PT. The target is to ensure excellent service standards, respond efficiently to customer inquiries and maintain high customer satisfaction.Â Click the company career webpage to read the work from home position and submit the req",
-      "tags": [
-        "customer support",
-        "sales",
-        "virtual assistant",
-        "admin",
-        "marketing",
-        "finance",
-        "exec",
-        "full time",
-        "accounting",
-        "front end"
-      ],
-      "eligibility_evidence": "Listing says remote but does not state which countries are eligible.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "customer_support",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Unverified.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 38,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: customer support."
-        ],
-        "weaknesses": [
-          "Egypt eligibility is not confirmed.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "customer support"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-29T13:34:15.290666+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2643,7 +2642,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-12T20:43:08.540178+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2704,7 +2703,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2758,7 +2757,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2812,7 +2811,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2866,7 +2865,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2928,7 +2927,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-29T13:34:15.290666+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -2985,7 +2984,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -3044,7 +3043,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-29T13:34:15.290666+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -3100,121 +3099,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "ats-greenhouse-8334532",
-      "title": "Senior Systems Administrator",
-      "company": "Consensys",
-      "location": "UNITED STATES - Remote, EMEA - Remote, LATAM - Remote, CANADA - Remote",
-      "salary_text": "pay range (not including bonus, equity or other benefits) $138,745 — $202,336 USD In the rapidly evolving Web3 space, we believe that everyone is a builder",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Unverified",
-      "eligibility_evidence": "Region “UNITED STATES - Remote, EMEA - Remote, LATAM - Remote, CANADA - Remote” may include Egypt; confirm with the employer.",
-      "published_at": "2026-12-10T04:58:38-05:00",
-      "url": "https://job-boards.greenhouse.io/consensys/jobs/8334532",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/consensys/jobs/8334532",
-      "source_id": "8334532",
-      "description_excerpt": "Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions in cumulative transaction volume, it's the most trusted self-custodial financial platform on the internet. Now we're building the operating system for your money: one place to hold, move, grow, and use anything you own. Join a remote-first, global team rebuilding how money works: a problem that touches everyone, every day. About t",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ],
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary is not in USD or has no clear pay period; not converted.",
-      "field": "it_support",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Unverified.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 26,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family."
-        ],
-        "weaknesses": [
-          "Egypt eligibility is not confirmed.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-17T11:41:30.213545+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "jobicy-171815",
-      "title": "Senior Technical Support Engineer",
-      "company": "Zscaler",
-      "location": "Australia",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-26T11:30:31+00:00",
-      "url": "https://jobicy.com/jobs/171815-senior-technical-support-engineer-4",
-      "source": "Jobicy",
-      "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "171815",
-      "description_excerpt": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. We believe",
-      "tags": [
-        "Technical Support",
-        "Full-Time",
-        "Senior"
-      ],
-      "eligibility_evidence": "Location is restricted to “Australia”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "it_support",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 25,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: technical support, crypto.",
-          "FinTech / trading / crypto / payments sector matches your 8+ years."
-        ],
-        "weaknesses": [
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "technical support",
-          "crypto"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-27T11:49:17.690341+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -3272,7 +3157,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -3331,7 +3216,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -3390,7 +3275,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -3449,7 +3334,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -3502,7 +3387,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -3556,8 +3441,69 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
+    },
+    {
+      "id": "jobicy-173774",
+      "title": "Web Integrations Support Engineer",
+      "company": "Smartling",
+      "location": "USA",
+      "salary_text": "$ 90000 - $ 110000 yearly",
+      "salary_monthly_usd": 7500.0,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-31T07:51:36+00:00",
+      "url": "https://jobicy.com/jobs/173774-web-integrations-support-engineer-2",
+      "source": "Jobicy",
+      "source_home": "https://jobicy.com/remote-jobs",
+      "source_id": "173774",
+      "description_excerpt": "Overview Smartling is an AI-native translation platform that’s redefining how the world’s biggest brands go global, ranked #3 on Fast Company’s Most Innovative Companies list. We’re growing rapidly at scale and are backed by Vitruvian Partners, a global technology-focused investment firm. While most companies are still figuring out how to use AI, we’ve spent years building it into the core of our platform, and we’re just getting started. The Web Integrations Support Engineer is part of the Prof",
+      "tags": [
+        "Technical Support",
+        "Full-Time",
+        "Any"
+      ],
+      "eligibility_evidence": "Location is restricted to “USA”, which does not include Egypt.",
+      "salary_range_monthly_usd": {
+        "min": 7500.0,
+        "max": 9166.67
+      },
+      "salary_assumption": "Annual salary ÷ 12.",
+      "field": "it_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": true
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible."
+        ]
+      },
+      "match": {
+        "score": 23,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: technical support, sla / kpi.",
+          "Published pay ≈ $7,500/month."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "technical support",
+          "sla / kpi"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": true
     },
     {
       "id": "jobicy-172406",
@@ -3617,7 +3563,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -3677,7 +3623,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-18T11:14:57.164910+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -3738,8 +3684,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-diaconia-llc-help-desk-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -3798,7 +3744,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-29T13:34:15.290666+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -3855,7 +3801,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -3913,7 +3859,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -3970,7 +3916,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -4028,7 +3974,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -4085,7 +4031,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -4141,7 +4087,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -4197,7 +4143,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -4255,8 +4201,68 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-29T13:34:15.290666+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
+    },
+    {
+      "id": "jobicy-173782",
+      "title": "Client Support Specialist",
+      "company": "Lyra Health",
+      "location": "USA",
+      "salary_text": "$ 24 - $ 24 hourly",
+      "salary_monthly_usd": 4160.0,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-31T07:55:14+00:00",
+      "url": "https://jobicy.com/jobs/173782-client-support-specialist",
+      "source": "Jobicy",
+      "source_home": "https://jobicy.com/remote-jobs",
+      "source_id": "173782",
+      "description_excerpt": "About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has delivered more than 15 million sessions of mental health care, published more than 35 peer-reviewed studies, and delivered unmatched outcomes in terms of access, clinical effectiveness, and cost efficiency. Extensive peer-reviewed research confi",
+      "tags": [
+        "Customer Support & Success",
+        "Full-Time",
+        "Any"
+      ],
+      "eligibility_evidence": "Location is restricted to “USA”, which does not include Egypt.",
+      "salary_range_monthly_usd": {
+        "min": 4160.0,
+        "max": 4160.0
+      },
+      "salary_assumption": "Hourly rate × 173.33 h/month (40 h/week full-time).",
+      "field": "customer_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": true
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible."
+        ]
+      },
+      "match": {
+        "score": 19,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support.",
+          "Published pay ≈ $4,160/month."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": true
     },
     {
       "id": "jobicy-172063",
@@ -4315,7 +4321,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-27T11:49:17.690341+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -4374,7 +4380,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T18:57:41.531329+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -4439,69 +4445,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "jobicy-171654",
-      "title": "Senior Technical Account Manager",
-      "company": "Teleport",
-      "location": "USA",
-      "salary_text": "$ 173700 - $ 211500 yearly",
-      "salary_monthly_usd": 14475.0,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-25T22:20:49+00:00",
-      "url": "https://jobicy.com/jobs/171654-senior-technical-account-manager-7",
-      "source": "Jobicy",
-      "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "171654",
-      "description_excerpt": "About Teleport Don't wait for the future of infrastructure. Be part of it. Teleport is the AI Infrastructure Identity Company. We're solving one of the hardest problems in security: giving every human, machine, workload, and AI agent a cryptographically secured identity, improving engineering velocity while maintaining security. We make trusted computing simple. This gives you the freedom, power, and autonomy to build and innovate with confidence. Remote-first and globally distributed, we work",
-      "tags": [
-        "Technical Support",
-        "Full-Time",
-        "Senior"
-      ],
-      "eligibility_evidence": "Location is restricted to “USA”, which does not include Egypt.",
-      "salary_range_monthly_usd": {
-        "min": 14475.0,
-        "max": 17625.0
-      },
-      "salary_assumption": "Annual salary ÷ 12.",
-      "field": "other",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": true
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible."
-        ]
-      },
-      "match": {
-        "score": 17,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: technical support, crypto.",
-          "FinTech / trading / crypto / payments sector matches your 8+ years.",
-          "Published pay ≈ $14,475/month."
-        ],
-        "weaknesses": [
-          "Not open to Egypt-based candidates."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "technical support",
-          "crypto"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -4557,45 +4501,43 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
-      "id": "jobicy-173333",
-      "title": "Performance Strategist (Technical Account Manager)",
-      "company": "Liftoff",
+      "id": "jobicy-173586",
+      "title": "Customer Support Specialist",
+      "company": "HighlightTA",
       "location": "USA",
-      "salary_text": "$ 76000 - $ 109000 yearly",
-      "salary_monthly_usd": 6333.33,
+      "salary_text": "",
+      "salary_monthly_usd": null,
       "work": "Fully remote",
       "eligibility": "Not eligible",
-      "published_at": "2026-12-30T03:16:27+00:00",
-      "url": "https://jobicy.com/jobs/173333-performance-strategist-technical-account-manager",
+      "published_at": "2026-12-30T21:41:56+00:00",
+      "url": "https://jobicy.com/jobs/173586-customer-support-specialist",
       "source": "Jobicy",
       "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "173333",
-      "description_excerpt": "Liftoff is a leading AI-powered performance marketing platform for the mobile app economy. Our end-to-end technology stack helps app marketers acquire and retain high-value users, while enabling publishers to maximize revenue across programmatic and direct demand. Liftoff’s solutions, including Accelerate, Direct, Monetize, Intelligence, and Vungle Exchange, support over 6,600 mobile businesses across 74 countries in sectors such as gaming, social, finance, ecommerce, and entertainment. Founded",
+      "source_id": "173586",
+      "description_excerpt": "About Neon One At Neon One, we believe that technology is the key to building vibrant communities of generosity. As a leader in nonprofit software since 2004, we create intuitive solutions that help small and mid-sized nonprofits connect with people, build trust, and make good happen every day. Our culture is powered by empathy, innovation, and a shared mission to empower organizations making a difference. We operate with a customer-first mindset, take pride in extraordinary results, and grow t",
       "tags": [
-        "Marketing & Sales",
-        "Full-Time",
-        "Senior"
+        "Technical Support",
+        "Part-Time",
+        "Any"
       ],
       "eligibility_evidence": "Location is restricted to “USA”, which does not include Egypt.",
-      "salary_range_monthly_usd": {
-        "min": 6333.33,
-        "max": 9083.33
-      },
-      "salary_assumption": "Annual salary ÷ 12.",
-      "field": "other",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "customer_support",
       "qualification": {
         "qualified": false,
         "checks": {
           "fully_remote": true,
           "egypt_eligible": false,
-          "salary_ok": true
+          "salary_ok": false
         },
         "reasons": [
-          "Egypt eligibility: Not eligible."
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
         ]
       },
       "match": {
@@ -4604,21 +4546,78 @@
         "other_language": null,
         "strengths": [
           "Job title matches a target role family.",
-          "Skills in listing that match your CV: crypto.",
-          "FinTech / trading / crypto / payments sector matches your 8+ years.",
-          "Published pay ≈ $6,333/month."
+          "Skills in listing that match your CV: customer support, technical support."
         ],
         "weaknesses": [
-          "Not open to Egypt-based candidates."
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
         ],
         "missing_skills": [],
         "matched_skills": [
-          "crypto"
+          "customer support",
+          "technical support"
         ]
       },
       "listing_status": "open",
-      "first_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "first_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": true
+    },
+    {
+      "id": "remote-ok-1139585",
+      "title": "Senior Technical Support Lead (6 Month Fixed-Term)",
+      "company": "ÅURA",
+      "location": "US Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-30T00:00:03+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-support-lead-6-month-fixed-term-oura-1139585",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1139585",
+      "description_excerpt": "Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world starts with living our values and empowering our team. As a quickly growing comp",
+      "tags": [
+        "customer support"
+      ],
+      "eligibility_evidence": "Location is restricted to “US Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "it_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 13,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support, technical support."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support",
+          "technical support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": true
     },
     {
@@ -4677,66 +4676,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-29T13:34:15.290666+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "jobicy-171594",
-      "title": "Onboarding Specialist (Remote - Mexico)",
-      "company": "Housecall Pro",
-      "location": "Mexico",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-25T17:21:07+00:00",
-      "url": "https://jobicy.com/jobs/171594-onboarding-specialist-remote-mexico-2",
-      "source": "Jobicy",
-      "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "171594",
-      "description_excerpt": "Why Housecall Pro ? Help us build solutions that build better lives. At Housecall Pro, we show up to work every day to make a difference for real people: the home service professionals that support America’s 100 million homes. We’re all about the Pro, and dedicate our days to helping them streamline operations, scale their businesses, and—ultimately—save time so they can be with their families and live well. While our headquarters are based in Denver, Colorado, our team spans the globe, with te",
-      "tags": [
-        "Customer Support & Success",
-        "Contract",
-        "Any"
-      ],
-      "eligibility_evidence": "Location is restricted to “Mexico”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "other",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 13,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: customer support, kyc / aml."
-        ],
-        "weaknesses": [
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "customer support",
-          "kyc / aml"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -4794,7 +4734,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -4852,7 +4792,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -4910,7 +4850,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -4968,7 +4908,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -5026,7 +4966,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -5084,7 +5024,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -5142,7 +5082,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -5200,7 +5140,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -5257,7 +5197,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -5315,7 +5255,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -5375,8 +5315,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-172398",
@@ -5435,7 +5375,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -5494,7 +5434,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -5555,8 +5495,122 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-27T11:49:17.690341+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
+    },
+    {
+      "id": "we-work-remotely-medical-guardian-member-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "title": "Member Support Specialist",
+      "company": "Medical Guardian",
+      "location": "USA Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-31T00:30:03+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/medical-guardian-member-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "source": "We Work Remotely",
+      "source_home": "https://weworkremotely.com",
+      "source_id": "medical-guardian-member-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "description_excerpt": "Headquarters: United States URL: https://jobs.workable.com/company/ge1MGQt8ftKeS8LPwGNfzV/jobs-at-medical-guardian At Medical Guardian, we empower our members to live a life without limits. We do this by offering best-in-class service for members who own our medical alert devices. As a Member Support Specialist, you will play a critical role by working directly with our members and their loved ones. We guide them through product activa",
+      "tags": [
+        "Customer Support",
+        "Full-Time"
+      ],
+      "eligibility_evidence": "Location is restricted to “USA Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "customer_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 9,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": true
+    },
+    {
+      "id": "we-work-remotely-halo-collar-customer-support-agent?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "title": "Customer Support Agent",
+      "company": "Halo Collar",
+      "location": "USA Only",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-31T00:15:02+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/halo-collar-customer-support-agent?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "source": "We Work Remotely",
+      "source_home": "https://weworkremotely.com",
+      "source_id": "halo-collar-customer-support-agent?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "description_excerpt": "Headquarters: URL: http://www.halocollar.com About Halo At Halo, we're building technology that strengthens the bond between people and their pets. Our connected ecosystem of smart collars, mobile apps, and digital services helps pet owners create safe environments, build positive habits, and share more adventures with their dogs. Our Priorities: customers first, ownership & accountability, focus & intention, and collaboration led growth. The Opportunity As a Customer Support Agen",
+      "tags": [
+        "Customer Support",
+        "Full-Time"
+      ],
+      "eligibility_evidence": "Location is restricted to “USA Only”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "customer_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 9,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": true
     },
     {
       "id": "jobicy-172447",
@@ -5613,7 +5667,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -5671,7 +5725,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -5729,7 +5783,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -5787,7 +5841,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-27T11:49:17.690341+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -5845,65 +5899,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-27T11:49:17.690341+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "jobicy-171699",
-      "title": "Senior Technical Support Engineer, EMEA",
-      "company": "Horizon3.ai",
-      "location": "UK",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-26T02:21:23+00:00",
-      "url": "https://jobicy.com/jobs/171699-senior-technical-support-engineer-emea-2",
-      "source": "Jobicy",
-      "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "171699",
-      "description_excerpt": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find, fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud, and hybrid cloud environments. NodeZero has been adopted by organizations of all sizes, from smal",
-      "tags": [
-        "Technical Support",
-        "Full-Time",
-        "Senior"
-      ],
-      "eligibility_evidence": "Location is restricted to “UK”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "it_support",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 9,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: technical support."
-        ],
-        "weaknesses": [
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "technical support"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -5970,7 +5966,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -6027,7 +6023,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -6084,7 +6080,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -6141,7 +6137,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -6195,7 +6191,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -6252,7 +6248,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -6309,7 +6305,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -6363,8 +6359,71 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
+    },
+    {
+      "id": "jobicy-173548",
+      "title": "Customer Service Representative ( French & English)",
+      "company": "Binance",
+      "location": "Portugal, Türkiye",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-30T19:02:44+00:00",
+      "url": "https://jobicy.com/jobs/173548-customer-service-representative-french-english-2",
+      "source": "Jobicy",
+      "source_home": "https://jobicy.com/remote-jobs",
+      "source_id": "173548",
+      "description_excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the free",
+      "tags": [
+        "Customer Support & Success",
+        "Full-Time",
+        "Any"
+      ],
+      "eligibility_evidence": "Location is restricted to “Portugal, Türkiye”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "customer_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 8,
+        "decision": "Weak Match",
+        "other_language": "french",
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support, fintech, forex / cfd, crypto.",
+          "FinTech / trading / crypto / payments sector matches your 8+ years."
+        ],
+        "weaknesses": [
+          "Requires another language: “french”.",
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support",
+          "fintech",
+          "forex / cfd",
+          "crypto"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": true
     },
     {
       "id": "jobicy-172268",
@@ -6420,7 +6479,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -6476,7 +6535,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -6532,7 +6591,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -6593,7 +6652,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -6649,7 +6708,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -6705,8 +6764,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-173337",
@@ -6765,8 +6824,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": false
     },
     {
       "id": "we-work-remotely-prestige-veteran-medical-consulting-client-relations-support-coordinator-crsc-temp-to-permanent?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -6823,61 +6882,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-25T12:09:20.045908+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "ats-greenhouse-8701290002",
-      "title": "Senior Assigned Support Engineer (EMEA)",
-      "company": "GitLab",
-      "location": "Remote, United Kingdom",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "eligibility_evidence": "Location is restricted to “Remote, United Kingdom”, which does not include Egypt.",
-      "published_at": "2026-12-22T11:46:30-05:00",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8701290002",
-      "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8701290002",
-      "source_id": "8701290002",
-      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is",
-      "tags": [
-        "ATS",
-        "Greenhouse"
-      ],
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "it_support",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 5,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family."
-        ],
-        "weaknesses": [
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -6931,7 +6936,61 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": false
+    },
+    {
+      "id": "ats-greenhouse-8701290002",
+      "title": "Senior Assigned Support Engineer (EMEA)",
+      "company": "GitLab",
+      "location": "Remote, United Kingdom",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "eligibility_evidence": "Location is restricted to “Remote, United Kingdom”, which does not include Egypt.",
+      "published_at": "2026-12-22T11:46:30-05:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8701290002",
+      "source": "Greenhouse — Official ATS",
+      "source_home": "https://job-boards.greenhouse.io/gitlab/jobs/8701290002",
+      "source_id": "8701290002",
+      "description_excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is",
+      "tags": [
+        "ATS",
+        "Greenhouse"
+      ],
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "it_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 5,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -6985,7 +7044,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-17T11:41:30.213545+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -7039,7 +7098,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -7093,7 +7152,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -7147,7 +7206,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -7201,7 +7260,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -7255,7 +7314,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -7309,7 +7368,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -7363,7 +7422,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -7417,7 +7476,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -7470,7 +7529,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T22:29:17.536115+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -7526,8 +7585,66 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
+    },
+    {
+      "id": "jobicy-173665",
+      "title": "Customer Success Specialist",
+      "company": "LevelUp",
+      "location": "Philippines",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-31T01:12:04+00:00",
+      "url": "https://jobicy.com/jobs/173665-customer-success-specialist-2",
+      "source": "Jobicy",
+      "source_home": "https://jobicy.com/remote-jobs",
+      "source_id": "173665",
+      "description_excerpt": "Company Overview LevelUp is a specialist agency that provides outsourcing solutions to agencies, software vendors, and website owners. For over seven years, we have successfully collaborated with a variety of companies, providing valuable technical, operational, and back-office support. We have a large team of skilled and passionate professionals who are committed to delivering high-quality work for our clients. Position Overview The Customer Success Specialist is a key member of our team, resp",
+      "tags": [
+        "Customer Support & Success",
+        "Full-Time",
+        "Director"
+      ],
+      "eligibility_evidence": "Location is restricted to “Philippines”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "customer_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 1,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support."
+        ],
+        "weaknesses": [
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": true
     },
     {
       "id": "remote-ok-1139482",
@@ -7582,7 +7699,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -7639,8 +7756,120 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
+    },
+    {
+      "id": "jobicy-173747",
+      "title": "Operations Coordinator",
+      "company": "Upchurch",
+      "location": "USA",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-31T05:52:01+00:00",
+      "url": "https://jobicy.com/jobs/173747-operations-coordinator",
+      "source": "Jobicy",
+      "source_home": "https://jobicy.com/remote-jobs",
+      "source_id": "173747",
+      "description_excerpt": "Company Overview Upchurch is a rapidly growing , full-service building engineering company providing mechanical, plumbing, HVAC, and electrical services across the southeastern United States. Founded in 1970 and headquartered in Horn Lake, MS, Upchurch has grown through both organic expansion and strategic acquisitions , establishing a strong reputation for quality, reliability, and service excellence. We offer end-to-end solutions—from design and installation to ongoing maintenance and emergen",
+      "tags": [
+        "Admin & Virtual Assistance",
+        "Full-Time",
+        "Any"
+      ],
+      "eligibility_evidence": "Location is restricted to “USA”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "other",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [],
+        "weaknesses": [
+          "Job title is outside the target role families.",
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": true
+    },
+    {
+      "id": "jobicy-173719",
+      "title": "Senior Kafka/AWS Integration Engineer",
+      "company": "Oowlish Technology",
+      "location": "Argentina, Brazil, Mexico",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-31T04:56:14+00:00",
+      "url": "https://jobicy.com/jobs/173719-senior-kafka-aws-integration-engineer-2",
+      "source": "Jobicy",
+      "source_home": "https://jobicy.com/remote-jobs",
+      "source_id": "173719",
+      "description_excerpt": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work environment is recognized by our certification as a Great Place to Work, where you will have opportunities for profe",
+      "tags": [
+        "Software Engineering",
+        "Full-Time",
+        "Senior"
+      ],
+      "eligibility_evidence": "Location is restricted to “Argentina, Brazil, Mexico”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "cloud_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family."
+        ],
+        "weaknesses": [
+          "Senior cloud / DevOps level; your cloud experience is junior.",
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [
+          "AWS"
+        ],
+        "matched_skills": []
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": true
     },
     {
       "id": "jobicy-173406",
@@ -7695,8 +7924,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-173405",
@@ -7751,8 +7980,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-173276",
@@ -7810,7 +8039,75 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": false
+    },
+    {
+      "id": "remote-ok-1139577",
+      "title": "Staff DevOps Eng",
+      "company": "Ad Hoc",
+      "location": "Mc Lean",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "work": "Fully remote",
+      "eligibility": "Not eligible",
+      "published_at": "2026-12-29T16:00:59+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+      "source": "Remote OK",
+      "source_home": "https://remoteok.com",
+      "source_id": "1139577",
+      "description_excerpt": "Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government. Work on things that matter Our collaborations have shaped some of the defining moments in public-sector service delivery. Weâve helped build products that connect Veterans to tailored services, help millions access affordable health care, and support important",
+      "tags": [
+        "design",
+        "ansible",
+        "sys admin",
+        "infosec",
+        "technical",
+        "customer support",
+        "dev",
+        "travel",
+        "devops",
+        "education",
+        "cloud",
+        "exec"
+      ],
+      "eligibility_evidence": "Location is restricted to “Mc Lean”, which does not include Egypt.",
+      "salary_range_monthly_usd": null,
+      "salary_assumption": "Salary not published.",
+      "field": "cloud_support",
+      "qualification": {
+        "qualified": false,
+        "checks": {
+          "fully_remote": true,
+          "egypt_eligible": false,
+          "salary_ok": false
+        },
+        "reasons": [
+          "Egypt eligibility: Not eligible.",
+          "No published USD salary."
+        ]
+      },
+      "match": {
+        "score": 0,
+        "decision": "Weak Match",
+        "other_language": null,
+        "strengths": [
+          "Job title matches a target role family.",
+          "Skills in listing that match your CV: customer support."
+        ],
+        "weaknesses": [
+          "Senior cloud / DevOps level; your cloud experience is junior.",
+          "Not open to Egypt-based candidates.",
+          "Salary not published."
+        ],
+        "missing_skills": [],
+        "matched_skills": [
+          "customer support"
+        ]
+      },
+      "listing_status": "open",
+      "first_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": true
     },
     {
@@ -7871,8 +8168,8 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": true
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
+      "is_new": false
     },
     {
       "id": "jobicy-173079",
@@ -7927,7 +8224,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-29T13:34:15.290666+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -7987,7 +8284,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-29T13:34:15.290666+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -8045,7 +8342,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-29T13:34:15.290666+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -8105,7 +8402,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -8164,7 +8461,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -8221,7 +8518,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-22T12:39:56.202700+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -8281,7 +8578,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-28T14:10:16.567888+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -8340,181 +8637,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-27T11:49:17.690341+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "jobicy-171798",
-      "title": "Technical Account Manager (Mexico)",
-      "company": "Samsara",
-      "location": "Mexico",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-26T09:26:25+00:00",
-      "url": "https://jobicy.com/jobs/171798-technical-account-manager-mexico-2",
-      "source": "Jobicy",
-      "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "171798",
-      "description_excerpt": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, i",
-      "tags": [
-        "Technical Support",
-        "Full-Time",
-        "Director"
-      ],
-      "eligibility_evidence": "Location is restricted to “Mexico”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "other",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: technical support."
-        ],
-        "weaknesses": [
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "technical support"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-27T11:49:17.690341+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "jobicy-171564",
-      "title": "Technical Account Manager - C-UAS",
-      "company": "Axon",
-      "location": "Belgium",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-25T15:22:16+00:00",
-      "url": "https://jobicy.com/jobs/171564-technical-account-manager-c-uas-2",
-      "source": "Jobicy",
-      "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "171564",
-      "description_excerpt": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other. Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work",
-      "tags": [
-        "Technical Support",
-        "Full-Time",
-        "Director"
-      ],
-      "eligibility_evidence": "Location is restricted to “Belgium”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "other",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: technical support."
-        ],
-        "weaknesses": [
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "technical support"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "jobicy-171563",
-      "title": "Technical Account Manager",
-      "company": "Axon",
-      "location": "Germany",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-25T15:22:14+00:00",
-      "url": "https://jobicy.com/jobs/171563-technical-account-manager-18",
-      "source": "Jobicy",
-      "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "171563",
-      "description_excerpt": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other. Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work",
-      "tags": [
-        "Technical Support",
-        "Full-Time",
-        "Director"
-      ],
-      "eligibility_evidence": "Location is restricted to “Germany”, which does not include Egypt.",
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "other",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Skills in listing that match your CV: technical support."
-        ],
-        "weaknesses": [
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "technical support"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-26T11:41:33.061241+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -8572,65 +8695,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "jobicy-171090",
-      "title": "Director, DevOps",
-      "company": "Inizio Evoke",
-      "location": "USA",
-      "salary_text": "$ 100000 - $ 145000 yearly",
-      "salary_monthly_usd": 8333.33,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "published_at": "2026-12-24T08:10:41+00:00",
-      "url": "https://jobicy.com/jobs/171090-director-devops",
-      "source": "Jobicy",
-      "source_home": "https://jobicy.com/remote-jobs",
-      "source_id": "171090",
-      "description_excerpt": "In the journey of your life, your career should make a difference. At Inizio Evoke , we come together—to do the best work, in the best possible place. We're all in. Because it's everyone's role to make health more human™. About the Role We're looking for a DevOps engineer who takes genuine pride in keeping production systems healthy, secure, and humming. You'll own the infrastructure behind a cutting-edge agentic AI platform — from day-to-day operations to architectural decisions — and operate",
-      "tags": [
-        "DevOps & Infrastructure",
-        "Full-Time",
-        "Director"
-      ],
-      "eligibility_evidence": "Location is restricted to “USA”, which does not include Egypt.",
-      "salary_range_monthly_usd": {
-        "min": 8333.33,
-        "max": 12083.33
-      },
-      "salary_assumption": "Annual salary ÷ 12.",
-      "field": "cloud_support",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": true
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family.",
-          "Published pay ≈ $8,333/month."
-        ],
-        "weaknesses": [
-          "Seniority (director / architect / lead) is above the profile.",
-          "Not open to Egypt-based candidates."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-24T12:24:10.407569+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -8683,7 +8748,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-25T12:09:20.045908+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -8741,7 +8806,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -8794,7 +8859,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -8847,7 +8912,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -8906,7 +8971,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T12:24:10.407569+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -8964,7 +9029,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -9021,61 +9086,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "ats-ashby-64ebe2e9-3a86-4efe-96af-b53f734907cb",
-      "title": "Vendor Operations Specialist",
-      "company": "Oyster",
-      "location": "Spain",
-      "salary_text": "PLN 128K - PLN 160K",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "eligibility_evidence": "Location is restricted to “Spain”, which does not include Egypt.",
-      "published_at": "2026-12-09T06:39:29.016+00:00",
-      "url": "https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb",
-      "source": "Ashby — Official ATS",
-      "source_home": "https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb",
-      "source_id": "64ebe2e9-3a86-4efe-96af-b53f734907cb",
-      "description_excerpt": "✨ ONE PLATFORM, A WHOLE WORLD OF OPPORTUNITY The best jobs have always clustered in a handful of the world's wealthiest cities. But talent is everywhere. Oyster set out to close that gap - building a global employment platform that lets companies hire, pay, and care for brilliant people anywhere. We're proof that a high-performing culture doesn't need an office. Distributed across 60+ countries since 2020, we've built something the industry keeps noticing: - Ranked #10 of 250 on TIME and Statista's 2026 list of America's Top WorkTech Companies https://www.oysterhr.com/library/oyster-hr-named-10-of-americas-top-worktech-companies-of-2026-by-time - Named one of America's Greatest Startup Workp",
-      "tags": [
-        "ATS",
-        "Ashby"
-      ],
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary is not in USD or has no clear pay period; not converted.",
-      "field": "other",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Job title matches a target role family."
-        ],
-        "weaknesses": [
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": []
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -9132,7 +9143,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -9188,7 +9199,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -9244,7 +9255,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -9299,7 +9310,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -9355,24 +9366,24 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
-      "id": "ats-greenhouse-8324476",
+      "id": "ats-greenhouse-8324482",
       "title": "Contract Senior Data Analyst, Firefox",
       "company": "Mozilla",
-      "location": "Remote UK",
+      "location": "Remote Germany",
       "salary_text": "",
       "salary_monthly_usd": null,
       "work": "Fully remote",
       "eligibility": "Not eligible",
-      "eligibility_evidence": "Location is restricted to “Remote UK”, which does not include Egypt.",
+      "eligibility_evidence": "Location is restricted to “Remote Germany”, which does not include Egypt.",
       "published_at": "2026-12-01T15:08:40-05:00",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
+      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
       "source": "Greenhouse — Official ATS",
-      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
-      "source_id": "8324476",
+      "source_home": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
+      "source_id": "8324482",
       "description_excerpt": "The Gecko platform is the core engine of our product experience. To maintain competitiveness and user satisfaction, we must move beyond surface-level metrics to understand the deep correlations between engine performance and real-world user behavior. We currently face challenges with data quality, such as bot contamination in nightly telemetry, which obscures our understanding of true performance trends. A dedicated analyst is required to bridge the gap between engineering telemetry and actionable product strategy, ensuring that leadership has high-fidelity data to prioritize performance guardrails and technical budgets. Engineering Deliverables Automated Dashboards: Create and maintain high",
       "tags": [
         "ATS",
@@ -9409,67 +9420,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-09T20:48:42.214474+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
-      "is_new": false
-    },
-    {
-      "id": "ats-ashby-1644123f-c20c-4e1e-a55e-d8c81a8bfa47",
-      "title": "Sr. AML Compliance Associate",
-      "company": "Kraken",
-      "location": "Ireland",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "work": "Fully remote",
-      "eligibility": "Not eligible",
-      "eligibility_evidence": "Location is restricted to “Ireland”, which does not include Egypt.",
-      "published_at": "2026-12-01T00:25:14.759+00:00",
-      "url": "https://jobs.ashbyhq.com/kraken.com/1644123f-c20c-4e1e-a55e-d8c81a8bfa47",
-      "source": "Ashby — Official ATS",
-      "source_home": "https://jobs.ashbyhq.com/kraken.com/1644123f-c20c-4e1e-a55e-d8c81a8bfa47",
-      "source_id": "1644123f-c20c-4e1e-a55e-d8c81a8bfa47",
-      "description_excerpt": "BUILDING THE FUTURE OF OPEN FINANCE Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. THE TEAM Founded in 2011, Kraken is one of the world's longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients. Our Compliance team plays a key role in accelerating th",
-      "tags": [
-        "ATS",
-        "Ashby"
-      ],
-      "salary_range_monthly_usd": null,
-      "salary_assumption": "Salary not published.",
-      "field": "other",
-      "qualification": {
-        "qualified": false,
-        "checks": {
-          "fully_remote": true,
-          "egypt_eligible": false,
-          "salary_ok": false
-        },
-        "reasons": [
-          "Egypt eligibility: Not eligible.",
-          "No published USD salary."
-        ]
-      },
-      "match": {
-        "score": 0,
-        "decision": "Weak Match",
-        "other_language": null,
-        "strengths": [
-          "Skills in listing that match your CV: forex / cfd, crypto, kyc / aml.",
-          "FinTech / trading / crypto / payments sector matches your 8+ years."
-        ],
-        "weaknesses": [
-          "Job title is outside the target role families.",
-          "Not open to Egypt-based candidates.",
-          "Salary not published."
-        ],
-        "missing_skills": [],
-        "matched_skills": [
-          "forex / cfd",
-          "crypto",
-          "kyc / aml"
-        ]
-      },
-      "listing_status": "open",
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -9525,7 +9476,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -9579,7 +9530,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -9635,7 +9586,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -9692,7 +9643,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-12T20:43:08.540178+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -9747,7 +9698,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-10T06:09:12.662827+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -9804,7 +9755,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -9860,7 +9811,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -9917,7 +9868,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -9973,7 +9924,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -10029,7 +9980,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     },
     {
@@ -10085,7 +10036,7 @@
       },
       "listing_status": "open",
       "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "last_seen_at": "2026-12-30T12:50:38.129848+00:00",
+      "last_seen_at": "2026-12-31T13:06:20.626162+00:00",
       "is_new": false
     }
   ]
