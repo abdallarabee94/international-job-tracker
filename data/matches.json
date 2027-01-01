@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-31T13:06:20.626162+00:00",
+  "fetched_at": "2027-01-01T13:38:09.151777+00:00",
   "note": "Check the shared application ledger before applying: one application per job, whatever the CV.",
   "count": 37,
   "by_field": {
-    "it_support": 23,
-    "customer_support": 14,
+    "it_support": 22,
+    "customer_support": 15,
     "cloud_support": 0
   },
   "jobs": [
@@ -301,25 +301,6 @@
       "missing_skills": []
     },
     {
-      "id": "we-work-remotely-smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "title": "Technical Support Specialist II (12 month FTC)",
-      "company": "Smartsheet",
-      "field": "it_support",
-      "location": "Worldwide",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "published_at": "2026-12-09T18:34:35+00:00",
-      "first_seen_at": "2026-12-24T20:45:25.013845+00:00",
-      "is_new": false,
-      "eligibility": "Worldwide",
-      "eligibility_evidence": "Location is “Worldwide” with no country restriction.",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "qualified": false,
-      "match_score": 54,
-      "missing_skills": []
-    },
-    {
       "id": "boosta-brainer-support-agent-freelance",
       "title": "Support Agent (Freelance, Evening Shifts) | Brainer",
       "company": "Boosta",
@@ -380,6 +361,25 @@
       ]
     },
     {
+      "id": "himalayas-english-c1-customer-support-consultant-emea-remote",
+      "title": "(English C1) Customer Support Consultant (EMEA, Remote)",
+      "company": "SupportYourApp",
+      "field": "customer_support",
+      "location": "Egypt and 147 other countries",
+      "url": "https://himalayas.app/companies/supportyourapp/jobs/english-c1-customer-support-consultant-emea-remote?utm_source=api",
+      "source": "Himalayas",
+      "published_at": "2027-01-01T08:13:39+00:00",
+      "first_seen_at": "2027-01-01T13:38:09.151777+00:00",
+      "is_new": true,
+      "eligibility": "Egypt accepted",
+      "eligibility_evidence": "Location names Egypt: “Egypt and 147 other countries”.",
+      "salary_text": "",
+      "salary_monthly_usd": null,
+      "qualified": false,
+      "match_score": 50,
+      "missing_skills": []
+    },
+    {
       "id": "we-work-remotely-modsquad-basque-euskara-english-remote-customer-support-phone-email?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "title": "Basque (Euskara) & English | Remote Customer Support | Phone & Email",
       "company": "Modsquad",
@@ -389,7 +389,7 @@
       "source": "We Work Remotely",
       "published_at": "2026-12-30T19:11:10+00:00",
       "first_seen_at": "2026-12-31T13:06:20.626162+00:00",
-      "is_new": true,
+      "is_new": false,
       "eligibility": "Worldwide",
       "eligibility_evidence": "Location is “Worldwide” with no country restriction.",
       "salary_text": "",
