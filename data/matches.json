@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "fetched_at": "2027-01-01T13:38:09.151777+00:00",
+  "fetched_at": "2027-01-02T12:10:05.425542+00:00",
   "note": "Check the shared application ledger before applying: one application per job, whatever the CV.",
-  "count": 37,
+  "count": 36,
   "by_field": {
     "it_support": 22,
-    "customer_support": 15,
+    "customer_support": 14,
     "cloud_support": 0
   },
   "jobs": [
@@ -359,25 +359,6 @@
         "API / REST debugging",
         "SSO / SAML"
       ]
-    },
-    {
-      "id": "himalayas-english-c1-customer-support-consultant-emea-remote",
-      "title": "(English C1) Customer Support Consultant (EMEA, Remote)",
-      "company": "SupportYourApp",
-      "field": "customer_support",
-      "location": "Egypt and 147 other countries",
-      "url": "https://himalayas.app/companies/supportyourapp/jobs/english-c1-customer-support-consultant-emea-remote?utm_source=api",
-      "source": "Himalayas",
-      "published_at": "2027-01-01T08:13:39+00:00",
-      "first_seen_at": "2027-01-01T13:38:09.151777+00:00",
-      "is_new": true,
-      "eligibility": "Egypt accepted",
-      "eligibility_evidence": "Location names Egypt: “Egypt and 147 other countries”.",
-      "salary_text": "",
-      "salary_monthly_usd": null,
-      "qualified": false,
-      "match_score": 50,
-      "missing_skills": []
     },
     {
       "id": "we-work-remotely-modsquad-basque-euskara-english-remote-customer-support-phone-email?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
